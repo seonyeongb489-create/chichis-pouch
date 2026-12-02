@@ -1864,6 +1864,98 @@
     "url": "https://x.com/aesturaofficial/status/2127304047862678009"
    },
    "listed": "2026-12-02"
+  },
+  {
+   "id": "ev-cosnori-lash-award-2nd",
+   "brand": "코스노리",
+   "handle": "@cosnori",
+   "platform": "x",
+   "category": "skin",
+   "kind": "comment",
+   "product": "아이래쉬 세럼 올영 어워즈 5회 수상 기념 2차 — 아이래쉬 세럼 프리미엄 EX 한정기획 5명",
+   "start": "2026-12-02",
+   "end": "2026-12-07",
+   "announce": "2026-12-07",
+   "winners": 5,
+   "keywords": [
+    "팔로우 + 인용",
+    "어워즈 수상 축하 인용",
+    "개별 DM 발표"
+   ],
+   "origin": "https://x.com/cosnori/status/2127991151378469227",
+   "apply": {
+    "url": "https://x.com/cosnori/status/2127991151378469227"
+   },
+   "listed": "2026-12-02"
+  },
+  {
+   "id": "ev-cetaphil-note",
+   "brand": "세타필",
+   "handle": "@Cetaphil_Korea",
+   "platform": "x",
+   "category": "skin",
+   "kind": "comment",
+   "product": "세타필 활용 노트 OPEN — 모이스춰라이징 로션 1L 어워즈 한정기획 3명",
+   "start": "2026-12-02",
+   "end": "2026-12-06",
+   "announce": "2026-12-07",
+   "winners": 3,
+   "keywords": [
+    "팔로우 + RT",
+    "나만의 세타필 활용법 댓글",
+    "개별 DM 발표"
+   ],
+   "origin": "https://x.com/Cetaphil_Korea/status/2128016089678516400",
+   "apply": {
+    "url": "https://x.com/Cetaphil_Korea/status/2128016089678516400"
+   },
+   "listed": "2026-12-02"
+  },
+  {
+   "id": "ev-thelab-oy-giftcard",
+   "brand": "더랩바이블랑두",
+   "handle": "@thelab_official",
+   "platform": "x",
+   "category": "multi",
+   "kind": "comment",
+   "product": "12월 올영세일 딥토너 초성 퀴즈 — 올리브영 기프트카드 1만원권 15명",
+   "start": "2026-12-02",
+   "end": "2026-12-04",
+   "announce": "2026-12-04",
+   "winners": 15,
+   "keywords": [
+    "팔로우 + RT",
+    "답멘으로 초성 정답(ㄷㅌㄴ)",
+    "당발 12/4 오후 5시"
+   ],
+   "origin": "https://x.com/thelab_official/status/2127946037105152386",
+   "apply": {
+    "url": "https://x.com/thelab_official/status/2127946037105152386"
+   },
+   "listed": "2026-12-02"
+  },
+  {
+   "id": "ev-chwi-xmas-snowball",
+   "brand": "취",
+   "handle": "@ChwiSeoul",
+   "platform": "x",
+   "category": "fragrance",
+   "kind": "gift",
+   "product": "취 크리스마스 스노우볼 에디션 — 핸드크림 + 보자기 선물 포장 + 스노우볼 오너먼트 카드 3명",
+   "start": "2026-12-02",
+   "end": "2026-12-08",
+   "announce": null,
+   "winners": 3,
+   "keywords": [
+    "팔로우 + RT",
+    "비공개 계정 제외",
+    "당첨 발표일 미표기"
+   ],
+   "origin": "https://x.com/ChwiSeoul/status/2127945856330416506",
+   "apply": {
+    "url": "https://x.com/ChwiSeoul/status/2127945856330416506"
+   },
+   "listed": "2026-12-02"
   }
  ]
 }
