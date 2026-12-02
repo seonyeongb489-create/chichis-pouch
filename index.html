@@ -521,9 +521,7 @@
     });
     el.tabs.querySelectorAll('[data-count]').forEach(function(node){
       var key = node.getAttribute('data-count');
-      var n = p[key] || 0;
-      node.textContent = n;
-      if(key !== 'all') node.parentNode.hidden = n === 0;
+      node.textContent = p[key] || 0;
     });
     el.cats.querySelectorAll('.cat').forEach(function(node){
       var key = node.getAttribute('data-category');
