@@ -480,6 +480,31 @@
     "url": "https://x.com/3waau_kr/status/2127690687210795392"
    },
    "listed": "2026-12-01"
+  },
+  {
+   "id": "skinnlab-barrierderm-cream-10",
+   "brand": "스킨앤랩",
+   "handle": "@skinnlab_twt",
+   "platform": "x",
+   "category": "skin",
+   "product": "베리어덤 인텐시브 크림 50ml — 체험단 10인 (베스트 리뷰어 3인은 링거 앰플 70ml + 컴포트 선크림 50ml 추가)",
+   "start": "2026-12-02",
+   "end": "2026-12-09",
+   "announce": "2026-12-11",
+   "winners": 10,
+   "keywords": [
+    "팔로우",
+    "맘찍",
+    "RT",
+    "구글폼 제출",
+    "후기 업로드 ~12/20",
+    "필수 해시태그 #제품제공 #스킨앤랩 #인텐시브크림 #장벽크림"
+   ],
+   "origin": "https://x.com/skinnlab_twt/status/2128036363400544286",
+   "apply": {
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSdLkElL35c1TERhQYScg5mvg2vw1wtGheUGyI8EDBq8vXeJBg/viewform"
+   },
+   "listed": "2026-12-02"
   }
  ],
  "events": [
@@ -1954,6 +1979,77 @@
    "origin": "https://x.com/ChwiSeoul/status/2127945856330416506",
    "apply": {
     "url": "https://x.com/ChwiSeoul/status/2127945856330416506"
+   },
+   "listed": "2026-12-02"
+  },
+  {
+   "id": "ev-anua-warmtone-color-rt",
+   "brand": "아누아",
+   "handle": "@anua_kr",
+   "platform": "x",
+   "category": "lip",
+   "kind": "gift",
+   "product": "웜톤 색조 이벤트 — 글로우밤 + 결쿠션 전컬러 + 웜톤 립 조합 5명, 팔로우+RT",
+   "start": "2026-12-02",
+   "end": "2026-12-10",
+   "announce": "2026-12-10",
+   "winners": 5,
+   "keywords": [
+    "팔로우",
+    "RT",
+    "#웜톤",
+    "마감일 미표기·당발 12/10"
+   ],
+   "origin": "https://x.com/anua_kr/status/2128029536088625533",
+   "apply": {
+    "url": "https://x.com/anua_kr/status/2128029536088625533"
+   },
+   "listed": "2026-12-02"
+  },
+  {
+   "id": "ev-romand-beargrape-award-rt",
+   "brand": "롬앤",
+   "handle": "@romand_kr",
+   "platform": "x",
+   "category": "lip",
+   "kind": "comment",
+   "product": "올영 어워즈 기획 — 베어 그레이프 어워즈 기획(본품 사이즈 리퀴드 치크 기획세트) 5명, RT+멘션",
+   "start": "2026-12-02",
+   "end": "2026-12-09",
+   "announce": "2026-12-09",
+   "winners": 5,
+   "keywords": [
+    "RT",
+    "#멘션으로 베어 그레이프 외치기",
+    "발표 12/9(수)"
+   ],
+   "origin": "https://x.com/romand_kr/status/2128060448667021618",
+   "apply": {
+    "url": "https://x.com/romand_kr/status/2128060448667021618"
+   },
+   "listed": "2026-12-02"
+  },
+  {
+   "id": "ev-abib-hyaluronic-rt",
+   "brand": "아비브",
+   "handle": "@Abib_official",
+   "platform": "x",
+   "category": "skin",
+   "kind": "gift",
+   "product": "히알루로닉 붐 세럼 RT 이벤트 — 10명, 팔로우+RT",
+   "start": "2026-12-02",
+   "end": "2026-12-06",
+   "announce": "2026-12-07",
+   "winners": 10,
+   "keywords": [
+    "팔로우",
+    "RT",
+    "게시 16:10(16시 회차 경계 누락분)",
+    "당발 12/7 개별 DM"
+   ],
+   "origin": "https://x.com/Abib_official/status/2128023924747407592",
+   "apply": {
+    "url": "https://x.com/Abib_official/status/2128023924747407592"
    },
    "listed": "2026-12-02"
   }
