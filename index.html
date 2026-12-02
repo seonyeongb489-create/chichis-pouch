@@ -453,6 +453,7 @@
 
   function num(it){
     if(typeof it.winners === 'number') return it.winners;
+    if(it.winners === '전원' || it.winners === '선착순') return 99999;
     if(it.winners) return parseInt(it.winners, 10) || 0;
     return 0;
   }
