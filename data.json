@@ -1655,6 +1655,215 @@
     "url": "https://x.com/biodance_korea/status/2127915657584955766"
    },
    "listed": "2026-12-02"
+  },
+  {
+   "id": "ev-tiptoe-migam",
+   "brand": "팁토우",
+   "handle": "@tiptoe_kr",
+   "platform": "x",
+   "category": "lip",
+   "kind": "comment",
+   "product": "천하제일 미감 대회 꾸미기 인증 이벤트 — NEW 블러셔 6종 세트 (신제품 런칭 후 발송) 5명",
+   "start": "2026-12-02",
+   "end": "2026-12-06",
+   "announce": "2026-12-07",
+   "winners": 5,
+   "keywords": [
+    "팔로우 필수",
+    "미감 대회 꾸미기 참여",
+    "인용 RT 인증",
+    "개별 DM 발표"
+   ],
+   "origin": "https://x.com/tiptoe_kr/status/2127961394700222866",
+   "apply": {
+    "url": "https://tiptoe-promo.vercel.app/"
+   },
+   "listed": "2026-12-02"
+  },
+  {
+   "id": "ev-byur-pompompurin",
+   "brand": "바이유어",
+   "handle": "@ByUR_Official",
+   "platform": "x",
+   "category": "multi",
+   "kind": "gift",
+   "product": "바이유어X폼폼푸린 에디션 전 라인업 (각 1종씩 랜덤) — 1명",
+   "start": "2026-11-27",
+   "end": "2026-12-05",
+   "announce": "2026-12-08",
+   "winners": 1,
+   "keywords": [
+    "팔로우 + 맘찍 + 인용",
+    "에디션 출시 홍보",
+    "비공개 계정 제외",
+    "개별 DM 발표"
+   ],
+   "origin": "https://x.com/ByUR_Official/status/2126120031373459733",
+   "apply": {
+    "url": "https://x.com/ByUR_Official/status/2126120031373459733"
+   },
+   "listed": "2026-12-02"
+  },
+  {
+   "id": "ev-hince-raebam-otuk",
+   "brand": "힌스",
+   "handle": "@hince_official",
+   "platform": "x",
+   "category": "lip",
+   "kind": "comment",
+   "product": "래디언스 밤 오특 기념 — 어워즈 기획세트 중 컬러 택 1 (2명)",
+   "start": "2026-12-02",
+   "end": "2026-12-02",
+   "announce": "2026-12-03",
+   "winners": 2,
+   "keywords": [
+    "팔로우 + RT",
+    "원하는 컬러·갖고 싶은 이유 댓글",
+    "개별 DM 발표"
+   ],
+   "origin": "https://x.com/hince_official/status/2127950654647960016",
+   "apply": {
+    "url": "https://x.com/hince_official/status/2127950654647960016"
+   },
+   "listed": "2026-12-02"
+  },
+  {
+   "id": "ev-naming-haidu-otuk",
+   "brand": "네이밍",
+   "handle": "@naming_cosmetic",
+   "platform": "x",
+   "category": "lip",
+   "kind": "comment",
+   "product": "하이 듀 오특 기념 — 하이 듀 글레이즈 기획세트 (컬러 선택) 2명",
+   "start": "2026-12-02",
+   "end": "2026-12-02",
+   "announce": "2026-12-03",
+   "winners": 2,
+   "keywords": [
+    "팔로우 + RT",
+    "멘션에 #하이듀오특",
+    "개별 DM 발표"
+   ],
+   "origin": "https://x.com/naming_cosmetic/status/2127961072611238199",
+   "apply": {
+    "url": "https://x.com/naming_cosmetic/status/2127961072611238199"
+   },
+   "listed": "2026-12-02"
+  },
+  {
+   "id": "ev-laka-twinlip-kakao",
+   "brand": "라카",
+   "handle": "@laka_kr",
+   "platform": "x",
+   "category": "lip",
+   "kind": "comment",
+   "product": "퍼펙트 트윈립 홀리데이 단독 기획 — 퍼펙트 트윈립 911·912 컬러 10명",
+   "start": "2026-12-01",
+   "end": "2026-12-04",
+   "announce": null,
+   "winners": 10,
+   "keywords": [
+    "팔로우 + RT",
+    "카카오 선물하기 찜 캡처 인용",
+    "이름·프로필 가림"
+   ],
+   "origin": "https://x.com/laka_kr/status/2127737054281044114",
+   "apply": {
+    "url": "https://x.com/laka_kr/status/2127737054281044114"
+   },
+   "listed": "2026-12-02"
+  },
+  {
+   "id": "ev-clio-awards-seedkit",
+   "brand": "클리오",
+   "handle": "@official_CLIO",
+   "platform": "x",
+   "category": "multi",
+   "kind": "comment",
+   "product": "올영 어워즈 7년 연속 수상 기념 — 어워즈 시딩키트 3명",
+   "start": "2026-11-30",
+   "end": "2026-12-05",
+   "announce": "2026-12-08",
+   "winners": 3,
+   "keywords": [
+    "팔로우 + RT",
+    "댓글에 나의 클리오 정착템",
+    "#돌고돌아클리오 필수"
+   ],
+   "origin": "https://x.com/official_CLIO/status/2127326792331440265",
+   "apply": {
+    "url": "https://x.com/official_CLIO/status/2127326792331440265"
+   },
+   "listed": "2026-12-02"
+  },
+  {
+   "id": "ev-fwee-gloss-award",
+   "brand": "퓌",
+   "handle": "@fwee_makeup",
+   "platform": "x",
+   "category": "lip",
+   "kind": "comment",
+   "product": "3D 볼류밍 글로스 올영 어워즈 MD's PICK 수상 기념 — 윈터 바닐라 기획 (로즈 코코아 글로스·컬러 선택) 3명",
+   "start": "2026-11-30",
+   "end": "2026-12-03",
+   "announce": "2026-12-03",
+   "winners": 3,
+   "keywords": [
+    "RT + 댓글",
+    "축하 한 마디",
+    "당발 12/3"
+   ],
+   "origin": "https://x.com/fwee_makeup/status/2127281474898387305",
+   "apply": {
+    "url": "https://x.com/fwee_makeup/status/2127281474898387305"
+   },
+   "listed": "2026-12-02"
+  },
+  {
+   "id": "ev-cosnori-lash-award",
+   "brand": "코스노리",
+   "handle": "@cosnori",
+   "platform": "x",
+   "category": "skin",
+   "kind": "gift",
+   "product": "속눈썹 영양제 올영 어워즈 수상 기념 — 아이래쉬 세럼 EX 기획세트 3명",
+   "start": "2026-11-30",
+   "end": "2026-12-04",
+   "announce": "2026-12-04",
+   "winners": 3,
+   "keywords": [
+    "RT + 팔로우",
+    "추첨 3명",
+    "타래에서 당발"
+   ],
+   "origin": "https://x.com/cosnori/status/2127266373994746042",
+   "apply": {
+    "url": "https://x.com/cosnori/status/2127266373994746042"
+   },
+   "listed": "2026-12-02"
+  },
+  {
+   "id": "ev-aestura-atobarrier",
+   "brand": "에스트라",
+   "handle": "@aesturaofficial",
+   "platform": "x",
+   "category": "skin",
+   "kind": "comment",
+   "product": "아토베리어365 크림·하이드로 수딩크림·로션 중 택 1종 — 5명",
+   "start": "2026-11-30",
+   "end": "2026-12-04",
+   "announce": "2026-12-04",
+   "winners": 5,
+   "keywords": [
+    "팔로우 + 답글/인용",
+    "써보고 싶은 아토베리어 제품",
+    "개별 DM 발표"
+   ],
+   "origin": "https://x.com/aesturaofficial/status/2127304047862678009",
+   "apply": {
+    "url": "https://x.com/aesturaofficial/status/2127304047862678009"
+   },
+   "listed": "2026-12-02"
   }
  ]
 }
