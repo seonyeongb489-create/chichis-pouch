@@ -437,6 +437,28 @@
         "url": "https://docs.google.com/forms/d/e/1FAIpQLSdLkElL35c1TERhQYScg5mvg2vw1wtGheUGyI8EDBq8vXeJBg/viewform"
       },
       "listed": "2026-12-02"
+    },
+    {
+      "id": "studio17-bubble-serum-60",
+      "brand": "스튜디오17",
+      "handle": "@studio17_kr",
+      "platform": "x",
+      "category": "skin",
+      "product": "PDRN 캄셀 버블세럼 3종(글로우샷·타이트닝샷·쿨링샷) 체험단 60명",
+      "start": "2026-12-03",
+      "end": "2026-12-06",
+      "announce": "2026-12-07",
+      "winners": 60,
+      "keywords": [
+        "팔로우",
+        "인용 RT + 원하는 컬러 기대평",
+        "구글폼"
+      ],
+      "origin": "https://x.com/studio17_kr/status/2128316140820771313",
+      "apply": {
+        "url": "https://forms.gle/KjSE5QTJJpmcL8"
+      },
+      "listed": "2026-12-03"
     }
   ],
   "events": [
@@ -2053,6 +2075,52 @@
       "origin": "https://x.com/fwee_makeup/status/2128293147709174110",
       "apply": {
         "url": "https://x.com/fwee_makeup/status/2128293147709174110"
+      },
+      "listed": "2026-12-03"
+    },
+    {
+      "id": "ev-laka-pearlgloss-name",
+      "brand": "라카",
+      "handle": "@Laka_kr",
+      "platform": "x",
+      "category": "lip",
+      "kind": "comment",
+      "product": "신제품 펄글로스 이름 맞히기(#스포 #이벤트, 초성 ㄷㄱㄹㅇㅈ) — 베스트 웜·쿨 2컬러 1명",
+      "start": "2026-12-03",
+      "end": "2026-12-04",
+      "announce": null,
+      "winners": 1,
+      "keywords": [
+        "제품명 정답 댓글",
+        "12/4까지",
+        "당첨 발표 미표기"
+      ],
+      "origin": "https://x.com/Laka_kr/status/2128353535586918654",
+      "apply": {
+        "url": "https://x.com/Laka_kr/status/2128353535586918654"
+      },
+      "listed": "2026-12-03"
+    },
+    {
+      "id": "ev-curesona-capsule-game",
+      "brand": "큐어소나",
+      "handle": "@CURESONA_korea",
+      "platform": "x",
+      "category": "skin",
+      "kind": "gift",
+      "product": "PDRN 캡슐 세럼 미니게임 인용RT 이벤트 — 리쥬코드·쿨링코드 시딩키트 3명 + 리쥬코드 캡슐 세럼 3명 (총 6명)",
+      "start": "2026-12-03",
+      "end": "2026-12-11",
+      "announce": "2026-12-11",
+      "winners": 6,
+      "keywords": [
+        "팔로우",
+        "미니게임 결과 이미지",
+        "인용 RT"
+      ],
+      "origin": "https://x.com/CURESONA_korea/status/2128373138908205211",
+      "apply": {
+        "url": "https://curesona-capsule-game.pages.dev"
       },
       "listed": "2026-12-03"
     }
