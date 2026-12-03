@@ -1,2057 +1,2060 @@
 {
- "updated": "2026-12-02",
- "items": [
-  {
-   "id": "sbedt-greentomato",
-   "brand": "성분에디터",
-   "handle": "@sbedt_kr",
-   "platform": "x",
-   "category": "skin",
-   "product": "그린토마토 모공 앰플 아이디어 챌린지 — 참가 전원 더블기획 증정 + 1~3등 상금 10/5/3만원",
-   "start": "2026-11-23",
-   "end": "2026-12-23",
-   "announce": "2027-01-20",
-   "winners": "전원",
-   "keywords": [
-    "SNS 콘텐츠 업로드",
-    "#나만의그토앰플챌린지",
-    "구글폼",
-    "참가상 전원 증정"
-   ],
-   "origin": "https://x.com/sbedt_kr/status/2124669263063511504",
-   "apply": {
-    "url": "https://forms.gle/jGkrWe84BVoSKJtF8"
-   },
-   "listed": "2026-11-23"
-  },
-  {
-   "id": "dweather-allweather",
-   "brand": "디웨더",
-   "handle": "",
-   "platform": "glowpick",
-   "category": "skin",
-   "product": "'올 웨더 에센셜 키트' 샘플링 (레스쿠쿨 아이시 크림 10ml + 레스큐리프 스팀 크림 10ml + 문듀 리커버리 밤 10g + 레스큐리프 블루 레인 드롭 20ml + 키링)",
-   "start": "2026-11-24",
-   "end": "2026-12-01",
-   "announce": "2026-11-30",
-   "winners": 500,
-   "keywords": [
-    "회원 누구나 응모",
-    "기대평 댓글",
-    "샘플링 500명"
-   ],
-   "origin": "https://www.glowpick.com/events/15429",
-   "apply": {
-    "url": "https://www.glowpick.com/events/15429"
-   },
-   "listed": "2026-11-24"
-  },
-  {
-   "id": "laundryou-bodyscrub-15427",
-   "brand": "런드리유",
-   "handle": "",
-   "platform": "glowpick",
-   "category": "hair",
-   "product": "소프트 바디 레드 글러브 클린 5ea (23ml×5, 18,000원) — 바디스크럽 평가단 30명",
-   "start": "2026-11-23",
-   "end": "2026-11-30",
-   "announce": "2026-11-30",
-   "winners": 30,
-   "keywords": [
-    "리뷰 10개 작성 후 응모",
-    "사진·텍스트 리뷰",
-    "리뷰 마감 12/15"
-   ],
-   "origin": "https://www.glowpick.com/events/15427",
-   "apply": {
-    "url": "https://www.glowpick.com/events/15427"
-   },
-   "listed": "2026-11-25"
-  },
-  {
-   "id": "glowpick-15435",
-   "brand": "로우키",
-   "handle": null,
-   "platform": "glowpick",
-   "category": "hair",
-   "product": "트루 바이오 인티메이트 리커버리 겔 세럼 30ml (34,000원) — 신제품 평가단",
-   "start": "2026-11-26",
-   "end": "2026-12-03",
-   "announce": "2026-12-02",
-   "winners": 50,
-   "keywords": [
-    "리뷰 10개 작성 후 응모",
-    "사진·텍스트 리뷰",
-    "리뷰 마감 12/16"
-   ],
-   "origin": "https://www.glowpick.com/events/15435",
-   "apply": {
-    "url": "https://www.glowpick.com/events/15435"
-   },
-   "listed": "2026-11-26"
-  },
-  {
-   "id": "glowpick-15436",
-   "brand": "카미브",
-   "handle": null,
-   "platform": "glowpick",
-   "category": "skin",
-   "product": "PDRN 카밍 크림 80ml (35,000원) — 신제품 평가단",
-   "start": "2026-11-26",
-   "end": "2026-12-03",
-   "announce": "2026-12-02",
-   "winners": 30,
-   "keywords": [
-    "리뷰 10개 작성 후 응모",
-    "사진·텍스트 리뷰",
-    "리뷰 마감 12/16"
-   ],
-   "origin": "https://www.glowpick.com/events/15436",
-   "apply": {
-    "url": "https://www.glowpick.com/events/15436"
-   },
-   "listed": "2026-11-26"
-  },
-  {
-   "id": "glowpick-15437",
-   "brand": "간소",
-   "handle": null,
-   "platform": "glowpick",
-   "category": "hair",
-   "product": "부드러운 손모아 때장갑 2ea + 천연 바디솝 20g (13,000원) — 신제품 평가단",
-   "start": "2026-11-26",
-   "end": "2026-12-03",
-   "announce": "2026-12-02",
-   "winners": 30,
-   "keywords": [
-    "리뷰 10개 작성 후 응모",
-    "사진·텍스트 리뷰",
-    "리뷰 마감 12/16"
-   ],
-   "origin": "https://www.glowpick.com/events/15437",
-   "apply": {
-    "url": "https://www.glowpick.com/events/15437"
-   },
-   "listed": "2026-11-26"
-  },
-  {
-   "id": "glowpick-15438",
-   "brand": "투슬래시포",
-   "handle": null,
-   "platform": "glowpick",
-   "category": "lip",
-   "product": "이레이징 커버 쿠션 [SPF40/PA++] 15g (29,000원) — 신제품 평가단",
-   "start": "2026-11-26",
-   "end": "2026-12-03",
-   "announce": "2026-12-02",
-   "winners": 30,
-   "keywords": [
-    "파운데이션 리뷰 1개 작성 후 응모",
-    "사진·텍스트 리뷰",
-    "리뷰 마감 12/16"
-   ],
-   "origin": "https://www.glowpick.com/events/15438",
-   "apply": {
-    "url": "https://www.glowpick.com/events/15438"
-   },
-   "listed": "2026-11-26"
-  },
-  {
-   "id": "glowpick-15439",
-   "brand": "다소다",
-   "handle": null,
-   "platform": "glowpick",
-   "category": "lip",
-   "product": "베리 글래시 틴트 4g 12컬러 (18,000원) — 신제품 평가단",
-   "start": "2026-11-26",
-   "end": "2026-12-03",
-   "announce": "2026-12-02",
-   "winners": 50,
-   "keywords": [
-    "리뷰 10개 작성 후 응모",
-    "사진·텍스트 리뷰",
-    "리뷰 마감 12/16"
-   ],
-   "origin": "https://www.glowpick.com/events/15439",
-   "apply": {
-    "url": "https://www.glowpick.com/events/15439"
-   },
-   "listed": "2026-11-26"
-  },
-  {
-   "id": "tfit-best4-200",
-   "brand": "티핏",
-   "handle": "@TFIT_KR",
-   "platform": "x",
-   "category": "multi",
-   "product": "티핏 베스트 4종 중 원하는 1종 — 체험단 200명 대모집",
-   "start": "2026-11-26",
-   "end": "2026-12-01",
-   "announce": "2026-12-02",
-   "winners": 200,
-   "keywords": [
-    "팔로우",
-    "인용(제품 1종+한마디)",
-    "구글폼 필수",
-    "발송 12/4",
-    "X 리뷰 12/18까지"
-   ],
-   "origin": "https://x.com/TFIT_KR/status/2125786653130371150",
-   "apply": {
-    "url": "https://forms.gle/zUEtVBtRdnnQcuLu7"
-   },
-   "listed": "2026-11-26"
-  },
-  {
-   "id": "glowpick-15441",
-   "brand": "네시픽",
-   "handle": null,
-   "platform": "glowpick",
-   "category": "skin",
-   "product": "라이스 펩타 콜라겐 글로우 버블 토너 100ml (38,000원) — 인스타 릴스 리뷰어",
-   "start": "2026-11-27",
-   "end": "2026-12-02",
-   "announce": "2026-12-01",
-   "winners": 10,
-   "keywords": [
-    "인스타 릴스 20초↑",
-    "텍스트 리뷰 필수",
-    "리뷰 마감 12/08"
-   ],
-   "origin": "https://www.glowpick.com/events/15441",
-   "apply": {
-    "url": "https://www.glowpick.com/events/15441"
-   },
-   "listed": "2026-11-27"
-  },
-  {
-   "id": "glowpick-15442",
-   "brand": "투슬래시포",
-   "handle": null,
-   "platform": "glowpick",
-   "category": "lip",
-   "product": "(스페셜 듀오 에디션) 올 오버 페이스 블러쉬 1종 5.5g (25,000원) — 인스타 리뷰어",
-   "start": "2026-11-27",
-   "end": "2026-12-02",
-   "announce": "2026-12-01",
-   "winners": 20,
-   "keywords": [
-    "인스타그램",
-    "사진 3장↑",
-    "텍스트 리뷰 필수",
-    "리뷰 마감 12/08"
-   ],
-   "origin": "https://www.glowpick.com/events/15442",
-   "apply": {
-    "url": "https://www.glowpick.com/events/15442"
-   },
-   "listed": "2026-11-27"
-  },
-  {
-   "id": "glowpick-15444",
-   "brand": "바이오더마",
-   "handle": null,
-   "platform": "glowpick",
-   "category": "skin",
-   "product": "하이드라비오 에센스 로션 200ml (38,000원) — 인스타 리뷰어",
-   "start": "2026-11-27",
-   "end": "2026-12-02",
-   "announce": "2026-12-01",
-   "winners": 20,
-   "keywords": [
-    "인스타그램",
-    "사진 3장↑",
-    "텍스트 리뷰 필수",
-    "리뷰 마감 12/08"
-   ],
-   "origin": "https://www.glowpick.com/events/15444",
-   "apply": {
-    "url": "https://www.glowpick.com/events/15444"
-   },
-   "listed": "2026-11-27"
-  },
-  {
-   "id": "sum37-secret-essence",
-   "brand": "숨37",
-   "handle": "",
-   "platform": "powderroom",
-   "category": "skin",
-   "product": "시크릿 에센스 — 인스타그램 체험단 200명",
-   "start": "2026-11-27",
-   "end": "2026-11-30",
-   "announce": "2026-12-02",
-   "winners": 200,
-   "keywords": [
-    "파우더룸 응모",
-    "인스타그램 후기",
-    "미션 12/05~12/10"
-   ],
-   "origin": "https://www.powderroom.co.kr/event/87912353",
-   "apply": {
-    "url": "https://www.powderroom.co.kr/event/87912353"
-   },
-   "listed": "2026-11-27"
-  },
-  {
-   "id": "ariul-gelmask-tester",
-   "brand": "아리얼",
-   "handle": "@ariul_mdteam",
-   "platform": "x",
-   "category": "skin",
-   "product": "겔마스크 3종 체험단 (펩타이드·그린세라·엑소좀 중 택1) — 21명",
-   "start": "2026-11-27",
-   "end": "2026-11-30",
-   "announce": "2026-11-30",
-   "winners": 21,
-   "keywords": [
-    "팔로우",
-    "RT",
-    "구글폼",
-    "X 리뷰 필수 12/7~12/8",
-    "제품 발송 12/1"
-   ],
-   "origin": "https://x.com/ariul_mdteam/status/2126194436887720181",
-   "apply": {
-    "url": "https://forms.gle/rCVcULkXUcHwXbfV8"
-   },
-   "listed": "2026-11-27"
-  },
-  {
-   "id": "dalba-truffle-patch-curator",
-   "brand": "달바",
-   "handle": "",
-   "platform": "powderroom",
-   "category": "skin",
-   "product": "시그니처 화이트 트러플 10% 모공 앤 주름 와이드 엠보 패치 (올리브영 큐레이터 · 카페·블로그 후기)",
-   "start": "2026-11-28",
-   "end": "2026-12-01",
-   "announce": "2026-12-03",
-   "winners": 100,
-   "keywords": [
-    "파우더룸 응모",
-    "올영 큐레이터 링크",
-    "카페·블로그 후기",
-    "미션 12/07~12/12",
-    "우수 후기 10명"
-   ],
-   "origin": "https://www.powderroom.co.kr/event/87912355",
-   "apply": {
-    "url": "https://www.powderroom.co.kr/event/87912355"
-   },
-   "listed": "2026-11-28"
-  },
-  {
-   "id": "bbia-overglaze-yearend-x",
-   "brand": "삐아",
-   "handle": "@bbia_official",
-   "platform": "x",
-   "category": "lip",
-   "product": "2026 연말결산 BEST 오버 글레이즈 기획세트 (NEW 카라멜 시리즈 미니 포함) — 40명",
-   "start": "2026-11-29",
-   "end": "2026-12-03",
-   "announce": "2026-12-04",
-   "winners": 40,
-   "keywords": [
-    "팔로우",
-    "RT",
-    "구글폼",
-    "당발 12/04 개별 문자"
-   ],
-   "origin": "https://x.com/bbia_official/status/2126871490369040509",
-   "apply": {
-    "url": "https://docs.google.com/forms/d/e/1FAIpQLScyWhwYNISklQT4GEPNKonDFzN6QfxHctg_5SEaD8nErw7Zsw/viewform"
-   },
-   "listed": "2026-11-29"
-  },
-  {
-   "id": "sum37-secret-essence-blog",
-   "brand": "숨37",
-   "handle": "",
-   "platform": "powderroom",
-   "category": "skin",
-   "product": "시크릿 에센스 — 카페·블로그 체험단 200명",
-   "start": "2026-12-01",
-   "end": "2026-12-04",
-   "announce": "2026-12-08",
-   "winners": 200,
-   "keywords": [
-    "파우더룸 응모",
-    "카페·블로그 후기",
-    "미션 12/10~12/15"
-   ],
-   "origin": "https://www.powderroom.co.kr/event/87912361",
-   "apply": {
-    "url": "https://www.powderroom.co.kr/event/87912361"
-   },
-   "listed": "2026-12-01"
-  },
-  {
-   "id": "mudion-ooha-crew02",
-   "brand": "뮤디온",
-   "handle": "@MUDION_official",
-   "platform": "x",
-   "category": "multi",
-   "product": "OOHA CREW 02 — WAVE ONE DAY 컬러렌즈 4종 체험단 20인 (팔로우+RT+마음+신청 폼, 컬러 선택)",
-   "start": "2026-12-01",
-   "end": "2026-12-07",
-   "announce": "2026-12-10",
-   "winners": 20,
-   "keywords": [
-    "팔로우",
-    "RT",
-    "마음",
-    "신청 폼 작성",
-    "당발 12/10 개별 안내"
-   ],
-   "origin": "https://x.com/MUDION_official/status/2127628766054646059",
-   "apply": {
-    "url": "https://forms.gle/4kUKj5RbR8wqPj"
-   },
-   "listed": "2026-12-01"
-  },
-  {
-   "id": "3ce-shine-reflector-honeyrice",
-   "brand": "3CE",
-   "handle": "@3CE_kr_official",
-   "platform": "x",
-   "category": "lip",
-   "product": "샤인 리플렉터 꿀떡코어 에디션 올영 기획세트 체험단 100명 (웜톤 NEW 언필터드+BEST 넥타 50명 / 쿨톤 NEW 스머지드 핑크+BEST 레인 오어 샤인 50명)",
-   "start": "2026-12-01",
-   "end": "2026-12-06",
-   "announce": "2026-12-07",
-   "winners": 100,
-   "keywords": [
-    "RT",
-    "팔로우",
-    "구글폼 제출",
-    "당발 12/7 개별 DM",
-    "후기 12/13까지"
-   ],
-   "origin": "https://x.com/3CE_kr_official/status/2127696741214691360",
-   "apply": {
-    "url": "https://x.com/3CE_kr_official/status/2127696741214691360"
-   },
-   "listed": "2026-12-01"
-  },
-  {
-   "id": "colorgram-newstudent-50",
-   "brand": "컬러그램",
-   "handle": "@colorgramtok",
-   "platform": "x",
-   "category": "lip",
-   "product": "컬러그램 신입생 체험단 50인 — NEW 제품 4종(누디 블러 틴트·젤리 레이어링 글로스·올인원 애교살 메이커·포켓링 블러 팩트)+한정 증정품",
-   "start": "2026-12-01",
-   "end": "2026-12-04",
-   "announce": "2026-12-07",
-   "winners": 50,
-   "keywords": [
-    "구글폼 신청",
-    "발표 12/7 개별 메일",
-    "제품 발송 12/8",
-    "후기 12/16까지",
-    "업로드 12/25~"
-   ],
-   "origin": "https://x.com/colorgramtok/status/2127691185787687220",
-   "apply": {
-    "url": "https://docs.google.com/forms/d/e/1FAIpQLSf-dsY3ZJxxtxIsBZHt6ywX06Md9k-vslqMZ4tetzOIb84UNw/viewform"
-   },
-   "listed": "2026-12-01"
-  },
-  {
-   "id": "3waau-custom-shampoo-20",
-   "brand": "쓰리와우",
-   "handle": "@3waau_kr",
-   "platform": "x",
-   "category": "hair",
-   "product": "1:1 맞춤 샴푸&트리트먼트 체험단 20명 (모발 맞춤 생산)",
-   "start": "2026-12-01",
-   "end": "2026-12-06",
-   "announce": "2026-12-07",
-   "winners": 20,
-   "keywords": [
-    "팔로우",
-    "맘찍",
-    "RT",
-    "선정 12/7 DM",
-    "업로드 12/21~12/23"
-   ],
-   "origin": "https://x.com/3waau_kr/status/2127690687210795392",
-   "apply": {
-    "url": "https://x.com/3waau_kr/status/2127690687210795392"
-   },
-   "listed": "2026-12-01"
-  },
-  {
-   "id": "skinnlab-barrierderm-cream-10",
-   "brand": "스킨앤랩",
-   "handle": "@skinnlab_twt",
-   "platform": "x",
-   "category": "skin",
-   "product": "베리어덤 인텐시브 크림 50ml — 체험단 10인 (베스트 리뷰어 3인은 링거 앰플 70ml + 컴포트 선크림 50ml 추가)",
-   "start": "2026-12-02",
-   "end": "2026-12-09",
-   "announce": "2026-12-11",
-   "winners": 10,
-   "keywords": [
-    "팔로우",
-    "맘찍",
-    "RT",
-    "구글폼 제출",
-    "후기 업로드 ~12/20",
-    "필수 해시태그 #제품제공 #스킨앤랩 #인텐시브크림 #장벽크림"
-   ],
-   "origin": "https://x.com/skinnlab_twt/status/2128036363400544286",
-   "apply": {
-    "url": "https://docs.google.com/forms/d/e/1FAIpQLSdLkElL35c1TERhQYScg5mvg2vw1wtGheUGyI8EDBq8vXeJBg/viewform"
-   },
-   "listed": "2026-12-02"
-  }
- ],
- "events": [
-  {
-   "id": "ev-colorgram-suneung",
-   "brand": "컬러그램",
-   "handle": "@colorgram.official",
-   "platform": "instagram",
-   "category": "lip",
-   "kind": "comment",
-   "product": "수능 기념 댓글 이벤트 — 젤리 레이어링 글로스 (컬러 랜덤)",
-   "start": "2026-11-19",
-   "end": "2026-11-23",
-   "announce": "2026-11-24",
-   "winners": 20,
-   "keywords": [
-    "팔로우 필수",
-    "댓글 참여",
-    "DM 발표"
-   ],
-   "origin": "https://www.instagram.com/colorgram.official/",
-   "apply": {
-    "url": "https://www.instagram.com/colorgram.official/"
-   },
-   "listed": "2026-11-20"
-  },
-  {
-   "id": "ev-laka-seongsu",
-   "brand": "라카",
-   "handle": "@laka.official",
-   "platform": "instagram",
-   "category": "lip",
-   "kind": "visit",
-   "product": "성수 플래그십 오픈 — 방문 인증 추첨 (키스프루프 글로스 8색 세트 + 원통 파우치)",
-   "start": "2026-11-19",
-   "end": "2026-12-02",
-   "announce": null,
-   "winners": 5,
-   "keywords": [
-    "성수 방문",
-    "SNS 인증",
-    "방문 증정"
-   ],
-   "origin": "https://www.instagram.com/laka.official/",
-   "apply": {
-    "url": "https://www.instagram.com/laka.official/"
-   },
-   "listed": "2026-11-20"
-  },
-  {
-   "id": "ev-heartpercent-seongsu",
-   "brand": "하트퍼센트",
-   "handle": "@heartpercent",
-   "platform": "instagram",
-   "category": "lip",
-   "kind": "visit",
-   "product": "성수 매장 방문 인증 — 립스킨 본품 증정 (하트퍼센트 × inimini)",
-   "start": null,
-   "end": "2026-11-26",
-   "announce": null,
-   "winners": null,
-   "keywords": [
-    "성수 방문",
-    "방문 인증",
-    "구매 기프트"
-   ],
-   "origin": "https://www.instagram.com/heartpercent/",
-   "apply": {
-    "url": "https://www.instagram.com/heartpercent/"
-   },
-   "listed": "2026-11-20"
-  },
-  {
-   "id": "ev-bbia-scoop",
-   "brand": "삐아",
-   "handle": "@bbia_official",
-   "platform": "x",
-   "category": "lip",
-   "kind": "visit",
-   "product": "수능 기념 스쿱 이벤트 — 성수 플래그십 방문 (수험표 지참)",
-   "start": "2026-11-19",
-   "end": "2026-11-22",
-   "announce": null,
-   "winners": null,
-   "keywords": [
-    "수험표 지참",
-    "성수 플래그십",
-    "스쿱 이벤트"
-   ],
-   "origin": "https://x.com/bbia_official/status/2122882263981723745",
-   "apply": {
-    "url": "https://x.com/bbia_official/status/2122882263981723745"
-   },
-   "listed": "2026-11-20"
-  },
-  {
-   "id": "ev-youngwonhee-bubble",
-   "brand": "영원희",
-   "handle": "@youngwonhee_kr",
-   "platform": "x",
-   "category": "skin",
-   "kind": "gift",
-   "product": "버블팩 1개 (🩵수분진정 / 🩷탄력광채 중 택1) RT 이벤트",
-   "start": "2026-11-17",
-   "end": "2026-11-24",
-   "announce": "2026-11-26",
-   "winners": "5~10명",
-   "keywords": [
-    "팔로우",
-    "RT",
-    "답글"
-   ],
-   "origin": "https://x.com/youngwonhee_kr/status/2122558270347022410",
-   "apply": {
-    "url": "https://x.com/youngwonhee_kr/status/2122558270347022410"
-   },
-   "listed": "2026-11-20"
-  },
-  {
-   "id": "ev-naming-suneung",
-   "brand": "네이밍",
-   "handle": "@naming_cosmetic",
-   "platform": "x",
-   "category": "multi",
-   "kind": "comment",
-   "product": "수능 기념 인용 RT 이벤트 — 네이밍 BEST 메이크업 박스 (수험생 대상)",
-   "start": "2026-11-19",
-   "end": "2026-11-24",
-   "announce": "2026-11-25",
-   "winners": 2,
-   "keywords": [
-    "팔로우",
-    "인용 RT",
-    "수험생 대상"
-   ],
-   "origin": "https://x.com/naming_cosmetic/status/2123371083537551770",
-   "apply": {
-    "url": "https://x.com/naming_cosmetic/status/2123371083537551770"
-   },
-   "listed": "2026-11-20"
-  },
-  {
-   "id": "ev-isoi-sauna-goods",
-   "brand": "아이소이",
-   "handle": "@isoi_official",
-   "platform": "instagram",
-   "category": "multi",
-   "kind": "comment",
-   "product": "장수진 사우나런 굿즈 세트 — 갖고 싶은 굿즈 댓글 추첨 (가방·수건·칫솔·때밀이)",
-   "start": "2026-11-20",
-   "end": "2026-11-25",
-   "announce": "2026-11-26",
-   "winners": 5,
-   "keywords": [
-    "댓글",
-    "갖고 싶은 굿즈"
-   ],
-   "origin": "https://www.instagram.com/p/Df8WU88Tx-E/",
-   "apply": {
-    "url": "https://www.instagram.com/p/Df8WU88Tx-E/"
-   },
-   "listed": "2026-11-20"
-  },
-  {
-   "id": "ev-nuse-quiz",
-   "brand": "누즈",
-   "handle": "@nuse_official",
-   "platform": "x",
-   "category": "skin",
-   "kind": "comment",
-   "product": "리쥬 토닝 선 쿠션 본품 숨은 위치 찾기 인용 이벤트 (색상 랜덤)",
-   "start": "2026-11-19",
-   "end": "2026-11-22",
-   "announce": "2026-11-23",
-   "winners": 1,
-   "keywords": [
-    "팔로우",
-    "인용 RT",
-    "정답 표시"
-   ],
-   "origin": "https://x.com/nuse_official/status/2123372037020471469",
-   "apply": {
-    "url": "https://x.com/nuse_official/status/2123372037020471469"
-   },
-   "listed": "2026-11-21"
-  },
-  {
-   "id": "ev-milktouch-prep-quiz",
-   "brand": "밀크터치",
-   "handle": "@milktouch_skin_official",
-   "platform": "instagram",
-   "category": "skin",
-   "kind": "comment",
-   "product": "아티스트 시크릿 프렙 스킨팩 초성 퀴즈 — 본품 1종 (진정 카밍 / 모공 포어 중 택1)",
-   "start": "2026-11-22",
-   "end": "2026-11-25",
-   "announce": "2026-11-27",
-   "winners": 4,
-   "keywords": [
-    "팔로우 필수",
-    "정답 댓글",
-    "제품 선택",
-    "친구에게 공유"
-   ],
-   "origin": "https://www.instagram.com/p/DgByhiIHdUu/",
-   "apply": {
-    "url": "https://www.instagram.com/p/DgByhiIHdUu/"
-   },
-   "listed": "2026-11-22"
-  },
-  {
-   "id": "ev-huxley-monchichi",
-   "brand": "헉슬리",
-   "handle": "@huxleykorea",
-   "platform": "x",
-   "category": "skin",
-   "kind": "comment",
-   "product": "몬치치 홀리데이 스페셜 기프트 (올리브영 몬치치홀리데이 에디션 전 제품 구성)",
-   "start": "2026-11-23",
-   "end": "2026-11-25",
-   "announce": "2026-11-26",
-   "winners": 2,
-   "keywords": [
-    "팔로우",
-    "좋아요",
-    "위시리스트 댓글"
-   ],
-   "origin": "https://x.com/huxleykorea/status/2124743658629206500",
-   "apply": {
-    "url": "https://x.com/huxleykorea/status/2124743658629206500"
-   },
-   "listed": "2026-11-24"
-  },
-  {
-   "id": "ev-bringgreen-mandoo",
-   "brand": "브링그린",
-   "handle": "@bringgreen_kr",
-   "platform": "x",
-   "category": "skin",
-   "kind": "comment",
-   "product": "안경만두 기대평 EVENT — 안경만두 시딩키트 + 안경만두 한정판 양면 담요 (5명)",
-   "start": "2026-11-23",
-   "end": "2026-11-28",
-   "announce": "2026-12-08",
-   "winners": 5,
-   "keywords": [
-    "해시태그 5종 필수",
-    "기대평 댓글",
-    "X"
-   ],
-   "origin": "https://x.com/bringgreen_kr/status/2124786279137390606",
-   "apply": {
-    "url": "https://x.com/bringgreen_kr/status/2124786279137390606"
-   },
-   "listed": "2026-11-24"
-  },
-  {
-   "id": "ev-hince-glitangel-comment",
-   "brand": "힌스",
-   "handle": "@hince_official",
-   "platform": "instagram",
-   "category": "multi",
-   "kind": "comment",
-   "product": "홀리데이 글릿 엔젤 컬렉션 리미티드 제품 전부 증정 — 갖고 싶은 제품 댓글 (5명)",
-   "start": "2026-11-23",
-   "end": "2026-11-30",
-   "announce": "2026-12-01",
-   "winners": 5,
-   "keywords": [
-    "팔로우+좋아요",
-    "갖고 싶은 제품 댓글",
-    "개별 DM 발표",
-    "국내 거주자"
-   ],
-   "origin": "https://www.instagram.com/hince_official/",
-   "apply": {
-    "url": "https://www.instagram.com/hince_official/"
-   },
-   "listed": "2026-11-25"
-  },
-  {
-   "id": "ev-glyf-glyfcerin-comment",
-   "brand": "글맆",
-   "handle": "@glyfing",
-   "platform": "instagram",
-   "category": "lip",
-   "kind": "comment",
-   "product": "글맆세린 컬러 립 세럼 전 스페셜 PR 패키지 — 사랑 마음 댓글 (5명) · ~11/27 낮 12시",
-   "start": null,
-   "end": "2026-11-27",
-   "announce": "2026-11-27",
-   "winners": 5,
-   "keywords": [
-    "팔로우+좋아요",
-    "글맆세린 사랑 댓글",
-    "개별 DM 발표"
-   ],
-   "origin": "https://www.instagram.com/glyfing/",
-   "apply": {
-    "url": "https://www.instagram.com/glyfing/"
-   },
-   "listed": "2026-11-25"
-  },
-  {
-   "id": "ev-bringgreen-mandoo-ig",
-   "brand": "브링그린",
-   "handle": "@bringgreen_official",
-   "platform": "instagram",
-   "category": "skin",
-   "kind": "comment",
-   "product": "브링그린X산타 안경만두 시딩키트 + 안경만두 담요 — 기대평 댓글 (5명)",
-   "start": "2026-11-23",
-   "end": "2026-11-29",
-   "announce": "2026-12-07",
-   "winners": 5,
-   "keywords": [
-    "브링그린·안경만두 팔로우",
-    "기대평 댓글",
-    "개별 DM 발표",
-    "국내 한정"
-   ],
-   "origin": "https://www.instagram.com/bringgreen_official/",
-   "apply": {
-    "url": "https://www.instagram.com/bringgreen_official/"
-   },
-   "listed": "2026-11-25"
-  },
-  {
-   "id": "ev-naming-haidu-newcolor",
-   "brand": "네이밍",
-   "handle": "@naming_cosmetic",
-   "platform": "x",
-   "category": "lip",
-   "kind": "comment",
-   "product": "하이 듀 NEW 컬러 (뮤티드·유얼·언더톤) 인용 RT 이벤트 — NEW 하이 듀 립 글레이즈 기획세트 1종",
-   "start": "2026-11-27",
-   "end": "2026-11-29",
-   "announce": "2026-11-30",
-   "winners": 3,
-   "keywords": [
-    "팔로우",
-    "인용 RT",
-    "원하는 컬러 남기기"
-   ],
-   "origin": "https://x.com/naming_cosmetic/status/2126203614045889007",
-   "apply": {
-    "url": "https://x.com/naming_cosmetic/status/2126203614045889007"
-   },
-   "listed": "2026-11-27"
-  },
-  {
-   "id": "ev-hince-awards-vote",
-   "brand": "힌스",
-   "handle": "@hince_official",
-   "platform": "x",
-   "category": "lip",
-   "kind": "comment",
-   "product": "올영 어워즈 물먹광(래디언스 밤) 투표 이벤트 — 1위 컬러 본품",
-   "start": "2026-11-27",
-   "end": "2026-11-29",
-   "announce": "2026-11-30",
-   "winners": 2,
-   "keywords": [
-    "팔로우",
-    "RT",
-    "멘션으로 투표"
-   ],
-   "origin": "https://x.com/hince_official/status/2126149028584816745",
-   "apply": {
-    "url": "https://x.com/hince_official/status/2126149028584816745"
-   },
-   "listed": "2026-11-27"
-  },
-  {
-   "id": "ev-toocool-protage-rt",
-   "brand": "투쿨포스쿨",
-   "handle": "@too_cool_md",
-   "platform": "x",
-   "category": "multi",
-   "kind": "gift",
-   "product": "프로타주 펜슬 10호·18호 + 전용 샤프너 — RT+팔로우 이벤트 (도비 픽)",
-   "start": "2026-11-28",
-   "end": "2026-11-30",
-   "announce": null,
-   "winners": 1,
-   "keywords": [
-    "팔로우",
-    "RT"
-   ],
-   "origin": "https://x.com/too_cool_md/status/2126565430156464342",
-   "apply": {
-    "url": "https://x.com/too_cool_md/status/2126565430156464342"
-   },
-   "listed": "2026-11-28"
-  },
-  {
-   "id": "ev-holika-awards-limited",
-   "brand": "홀리카홀리카",
-   "handle": "@holikaholikakr",
-   "platform": "x",
-   "category": "multi",
-   "kind": "gift",
-   "product": "2026 올영 어워즈 MD's PICK 기념 — 어워즈 한정 기획세트 2종(레터 프롬 스프링 & 클래식 포터리, 미출시 습식 블러셔 증정) 팔로우+인용 이벤트",
-   "start": "2026-11-28",
-   "end": "2026-12-04",
-   "announce": "2026-12-04",
-   "winners": 5,
-   "keywords": [
-    "팔로우",
-    "인용 소문내기",
-    "당발 12/4"
-   ],
-   "origin": "https://x.com/holikaholikakr/status/2126511396850717002",
-   "apply": {
-    "url": "https://x.com/holikaholikakr/status/2126511396850717002"
-   },
-   "listed": "2026-11-28"
-  },
-  {
-   "id": "ev-hince-raebam-award",
-   "brand": "힌스",
-   "handle": "@hince_official",
-   "platform": "x",
-   "category": "lip",
-   "kind": "gift",
-   "product": "래디언스 밤 올영 어워즈 수상 기념 — 래디언스 밤 2명 (어워즈 기획세트 중 컬러 택 1), 팔로우+RT+해시태그",
-   "start": "2026-11-29",
-   "end": "2026-12-01",
-   "announce": "2026-12-02",
-   "winners": 2,
-   "keywords": [
-    "팔로우",
-    "RT",
-    "#래밤수상축하해"
-   ],
-   "origin": "https://x.com/hince_official/status/2126843585593057673",
-   "apply": {
-    "url": "https://x.com/hince_official/status/2126843585593057673"
-   },
-   "listed": "2026-11-29"
-  },
-  {
-   "id": "ev-tangleangel-blackcupid",
-   "brand": "탱글엔젤",
-   "handle": "@TANGLEANGEL_KR",
-   "platform": "x",
-   "category": "hair",
-   "kind": "comment",
-   "product": "블랙 큐피드&베이비 홀리데이 세트 10명 — 팔로우+댓글(올영 장바구니 캡처 or 매장 사진), RT 시 확률 UP",
-   "start": "2026-11-29",
-   "end": "2026-12-06",
-   "announce": "2026-12-09",
-   "winners": 10,
-   "keywords": [
-    "팔로우",
-    "댓글 인증",
-    "RT(확률 UP)"
-   ],
-   "origin": "https://x.com/TANGLEANGEL_KR/status/2126847097521701149",
-   "apply": {
-    "url": "https://x.com/TANGLEANGEL_KR/status/2126847097521701149"
-   },
-   "listed": "2026-11-29"
-  },
-  {
-   "id": "ev-dasique-oysale-shadow",
-   "brand": "데이지크",
-   "handle": "@dasiquekr",
-   "platform": "x",
-   "category": "multi",
-   "kind": "gift",
-   "product": "12월 올영세일 기념 — 섀도우 팔레트 어워즈 한정 기획 랜덤 4명, 팔로우+RT",
-   "start": "2026-11-29",
-   "end": "2026-12-01",
-   "announce": "2026-12-02",
-   "winners": 4,
-   "keywords": [
-    "팔로우",
-    "RT",
-    "랜덤 발송"
-   ],
-   "origin": "https://x.com/dasiquekr/status/2126873802386911592",
-   "apply": {
-    "url": "https://x.com/dasiquekr/status/2126873802386911592"
-   },
-   "listed": "2026-11-29"
-  },
-  {
-   "id": "ev-naverbeauty-sityea-rt",
-   "brand": "네이버 뷰티",
-   "handle": "@NAVERBEAUTY",
-   "platform": "x",
-   "category": "multi",
-   "kind": "comment",
-   "product": "시튜에아 뷰티데이 기념 — 에어리 무스 벨벳·글린트 립 글레이즈·클라우드 클레이 중 택1, 제품별 5명(총 15명)",
-   "start": "2026-11-29",
-   "end": "2026-12-05",
-   "announce": "2026-12-08",
-   "winners": 15,
-   "keywords": [
-    "팔로우",
-    "RT",
-    "댓글(희망 제품 필수)",
-    "인용 시 확률 UP"
-   ],
-   "origin": "https://x.com/NAVERBEAUTY/status/2126873794018955328",
-   "apply": {
-    "url": "https://x.com/NAVERBEAUTY/status/2126873794018955328"
-   },
-   "listed": "2026-11-29"
-  },
-  {
-   "id": "ev-anua-eoseongcho-rt",
-   "brand": "아누아",
-   "handle": "@anua_kr",
-   "platform": "x",
-   "category": "skin",
-   "kind": "gift",
-   "product": "어성초 라인 30만원 상당 구성 — 5명, 팔로우+RT",
-   "start": "2026-11-29",
-   "end": "2026-12-07",
-   "announce": "2026-12-07",
-   "winners": 5,
-   "keywords": [
-    "팔로우",
-    "RT",
-    "마감일 미표기·당발 12/07"
-   ],
-   "origin": "https://x.com/anua_kr/status/2126858687407100124",
-   "apply": {
-    "url": "https://x.com/anua_kr/status/2126858687407100124"
-   },
-   "listed": "2026-11-29"
-  },
-  {
-   "id": "ev-skin1004-sunserum-rt",
-   "brand": "스킨1004",
-   "handle": "@SKIN1004_KOR",
-   "platform": "x",
-   "category": "skin",
-   "kind": "gift",
-   "product": "워터핏 선세럼 올영 어워즈 수상 기념 한정 기획 출시 — 선세럼 & 센텔라 앰플 본품 5명, RT",
-   "start": "2026-11-29",
-   "end": "2026-12-03",
-   "announce": "2026-12-03",
-   "winners": 5,
-   "keywords": [
-    "RT",
-    "마감일 미표기·당발 12/03 오후"
-   ],
-   "origin": "https://x.com/SKIN1004_KOR/status/2126895428193128815",
-   "apply": {
-    "url": "https://x.com/SKIN1004_KOR/status/2126895428193128815"
-   },
-   "listed": "2026-11-29"
-  },
-  {
-   "id": "ev-celimax-txa-oy",
-   "brand": "셀리맥스",
-   "handle": "@Celimax_twt",
-   "platform": "x",
-   "category": "skin",
-   "kind": "comment",
-   "product": "올영세일 × TXA 라인 — 코코아 기프트박스 5명(마음+팔로우) + 티 기프트박스 5명(정답 댓글)",
-   "start": "2026-11-29",
-   "end": "2026-12-07",
-   "announce": "2026-12-07",
-   "winners": 10,
-   "keywords": [
-    "좋아요+팔로우",
-    "정답 댓글",
-    "마감일 미표기·당발 12/07"
-   ],
-   "origin": "https://x.com/Celimax_twt/status/2126858686169588123",
-   "apply": {
-    "url": "https://x.com/Celimax_twt/status/2126858686169588123"
-   },
-   "listed": "2026-11-29"
-  },
-  {
-   "id": "ev-mude-dreamhug-rt",
-   "brand": "뮤드",
-   "handle": "@mude_kr",
-   "platform": "x",
-   "category": "multi",
-   "kind": "gift",
-   "product": "드림 허그 블러쉬 NEW 컬러 출시 기념 — 전 컬러 3명, RT+팔로우",
-   "start": "2026-11-28",
-   "end": "2026-12-02",
-   "announce": "2026-12-02",
-   "winners": 3,
-   "keywords": [
-    "RT",
-    "팔로우",
-    "마감일 미표기·당발 12/02"
-   ],
-   "origin": "https://x.com/mude_kr/status/2126599761860182372",
-   "apply": {
-    "url": "https://x.com/mude_kr/status/2126599761860182372"
-   },
-   "listed": "2026-11-29"
-  },
-  {
-   "id": "ev-hanskin-minami-bday",
-   "brand": "한스킨",
-   "handle": "@hanskin_official",
-   "platform": "instagram",
-   "category": "skin",
-   "kind": "comment",
-   "product": "미나미(리센느) 생일 기념 — 핑크볼 광채세럼 + 미나미 포꾸 1종 3명, 팔로우+좋아요+축하 댓글",
-   "start": "2026-11-29",
-   "end": "2026-12-03",
-   "announce": "2026-12-04",
-   "winners": 3,
-   "keywords": [
-    "팔로우",
-    "좋아요",
-    "축하 댓글"
-   ],
-   "origin": "https://www.instagram.com/p/DgShzNjkdA_/",
-   "apply": {
-    "url": "https://www.instagram.com/p/DgShzNjkdA_/"
-   },
-   "listed": "2026-11-29"
-  },
-  {
-   "id": "ev-cnp-ampoule-rt",
-   "brand": "CNP 차앤박",
-   "handle": "@CNP_Laboratory",
-   "platform": "x",
-   "category": "skin",
-   "kind": "comment",
-   "product": "12월 올영세일 기념 베스트 앰플 깜짝 선물 — 프로폴리스/PDRN/TXA 앰플 중 원하는 앰플 추첨, 팔로우+RT+댓글",
-   "start": "2026-11-29",
-   "end": "2026-12-05",
-   "announce": "2026-12-05",
-   "winners": null,
-   "keywords": [
-    "팔로우",
-    "RT",
-    "원하는 앰플 댓글",
-    "인원 미표기"
-   ],
-   "origin": "https://x.com/CNP_Laboratory/status/2126970060388663345",
-   "apply": {
-    "url": "https://x.com/CNP_Laboratory/status/2126970060388663345"
-   },
-   "listed": "2026-11-29"
-  },
-  {
-   "id": "ev-mediheal-pad-doctor",
-   "brand": "메디힐",
-   "handle": "@mediheal_kr",
-   "platform": "x",
-   "category": "skin",
-   "kind": "gift",
-   "product": "마데카소사이드 흔적 패드 나만의 활용법 인용RT — 패드 박사상 1명(상장+1등키트) + 패드 석사상 3명(1등 패드 본품)",
-   "start": "2026-11-29",
-   "end": "2026-12-13",
-   "announce": "2026-12-14",
-   "winners": 4,
-   "keywords": [
-    "팔로우",
-    "인용RT",
-    "필수 해시태그"
-   ],
-   "origin": "https://x.com/mediheal_kr/status/2126919083698638921",
-   "apply": {
-    "url": "https://x.com/mediheal_kr/status/2126919083698638921"
-   },
-   "listed": "2026-11-29"
-  },
-  {
-   "id": "ev-anua-dry-box-rt",
-   "brand": "아누아",
-   "handle": "@anua_kr",
-   "platform": "x",
-   "category": "skin",
-   "kind": "gift",
-   "product": "아누아박스 건성 타입(30만원 상당 PDRN 구성) — 5명, 팔로우+RT",
-   "start": "2026-11-28",
-   "end": "2026-12-04",
-   "announce": "2026-12-04",
-   "winners": 5,
-   "keywords": [
-    "팔로우",
-    "RT",
-    "마감일 미표기·당발 12/04"
-   ],
-   "origin": "https://x.com/anua_kr/status/2126496298971091373",
-   "apply": {
-    "url": "https://x.com/anua_kr/status/2126496298971091373"
-   },
-   "listed": "2026-11-30"
-  },
-  {
-   "id": "ev-essentera-rt",
-   "brand": "에센테라",
-   "handle": "@essentera_kr",
-   "platform": "x",
-   "category": "hair",
-   "kind": "gift",
-   "product": "브랜드 계정 복구 기념 — 에센테라 탈모 샴푸 5명, 팔로우+RT",
-   "start": "2026-11-30",
-   "end": "2026-12-07",
-   "announce": "2026-12-07",
-   "winners": 5,
-   "keywords": [
-    "팔로우",
-    "RT",
-    "마감일 미표기·당발 12/07 오전"
-   ],
-   "origin": "https://x.com/essentera_kr/status/2127295538668372005",
-   "apply": {
-    "url": "https://x.com/essentera_kr/status/2127295538668372005"
-   },
-   "listed": "2026-11-30"
-  },
-  {
-   "id": "ev-biodance-advent-day1",
-   "brand": "바이오던스",
-   "handle": "@biodance_korea",
-   "platform": "x",
-   "category": "skin",
-   "kind": "gift",
-   "product": "어드벤트 캘린더 DAY 1 — 올영 어워즈 콜라겐 겔마스크 기획세트 7명, RT+하트",
-   "start": "2026-11-30",
-   "end": "2026-12-04",
-   "announce": null,
-   "winners": 7,
-   "keywords": [
-    "RT",
-    "하트",
-    "당발 12월 둘째 주",
-    "데일리 라운드 진행"
-   ],
-   "origin": "https://x.com/biodance_korea/status/2127190876917268559",
-   "apply": {
-    "url": "https://x.com/biodance_korea/status/2127190876917268559"
-   },
-   "listed": "2026-11-30"
-  },
-  {
-   "id": "ev-pongdang-oysale",
-   "brand": "퐁당",
-   "handle": "@pongdang_kr",
-   "platform": "x",
-   "category": "skin",
-   "kind": "comment",
-   "product": "올영세일 인기셀러 3종 중 택1 — 3명, RT+제품 선택 댓글",
-   "start": "2026-11-29",
-   "end": "2026-12-07",
-   "announce": "2026-12-07",
-   "winners": 3,
-   "keywords": [
-    "RT",
-    "제품 선택 댓글",
-    "마감일 미표기·당발 12/07"
-   ],
-   "origin": "https://x.com/pongdang_kr/status/2126888889688244375",
-   "apply": {
-    "url": "https://x.com/pongdang_kr/status/2126888889688244375"
-   },
-   "listed": "2026-11-30"
-  },
-  {
-   "id": "ev-herbloom-combucha-rt",
-   "brand": "허블룸",
-   "handle": "@herbloom_kr",
-   "platform": "x",
-   "category": "skin",
-   "kind": "gift",
-   "product": "12월 올영세일 — 겨울 속건조 필수템 콤부차 세럼 5명, 팔로우+RT",
-   "start": "2026-11-30",
-   "end": "2026-12-03",
-   "announce": "2026-12-04",
-   "winners": 5,
-   "keywords": [
-    "팔로우",
-    "RT",
-    "올영세일"
-   ],
-   "origin": "https://x.com/herbloom_kr/status/2127222067720503767",
-   "apply": {
-    "url": "https://x.com/herbloom_kr/status/2127222067720503767"
-   },
-   "listed": "2026-11-30"
-  },
-  {
-   "id": "ev-kakaogift-tangleangel",
-   "brand": "탱글엔젤",
-   "handle": "@kakaotalkgift",
-   "platform": "x",
-   "category": "hair",
-   "kind": "gift",
-   "product": "카카오톡 선물하기 × 탱글엔젤 블랙에디션 브러쉬 정품 5명, RT+팔로우",
-   "start": "2026-11-30",
-   "end": "2026-12-06",
-   "announce": "2026-12-07",
-   "winners": 5,
-   "keywords": [
-    "RT",
-    "팔로우",
-    "시즌 한정"
-   ],
-   "origin": "https://x.com/kakaotalkgift/status/2127221073410146806",
-   "apply": {
-    "url": "https://x.com/kakaotalkgift/status/2127221073410146806"
-   },
-   "listed": "2026-11-30"
-  },
-  {
-   "id": "ev-etude-awards-kit",
-   "brand": "에뛰드",
-   "handle": "@etudeplay",
-   "platform": "x",
-   "category": "multi",
-   "kind": "comment",
-   "product": "2026 올영 어워즈 기념 기획 키트 이벤트 — 에뛰드 BEST 제품 구성 키트 7명, 팔로우+RT+댓글 '2027년도 에뛰드와 함께🩷'",
-   "start": "2026-11-30",
-   "end": "2026-12-06",
-   "announce": "2026-12-07",
-   "winners": 7,
-   "keywords": [
-    "팔로우",
-    "RT",
-    "댓글 '2027년도 에뛰드와 함께🩷'",
-    "국내 주소 한정",
-    "당발 12/7 개별 DM"
-   ],
-   "origin": "https://x.com/etudeplay/status/2127310194585772295",
-   "apply": {
-    "url": "https://x.com/etudeplay/status/2127310194585772295"
-   },
-   "listed": "2026-11-30"
-  },
-  {
-   "id": "ev-anua-baekmi-box-rt",
-   "brand": "아누아",
-   "handle": "@anua_kr",
-   "platform": "x",
-   "category": "skin",
-   "kind": "gift",
-   "product": "아누아박스 미백 타입(복숭아 라인 + TXA 구성·마스크팩 20장) — 5명, 팔로우+RT",
-   "start": "2026-11-30",
-   "end": "2026-12-08",
-   "announce": "2026-12-08",
-   "winners": 5,
-   "keywords": [
-    "팔로우",
-    "RT",
-    "아누아박스 미백 타입",
-    "마감일 미표기·당발 12/8"
-   ],
-   "origin": "https://x.com/anua_kr/status/2127319432213201118",
-   "apply": {
-    "url": "https://x.com/anua_kr/status/2127319432213201118"
-   },
-   "listed": "2026-11-30"
-  },
-  {
-   "id": "ev-toun28-unplug-rt",
-   "brand": "톤28",
-   "handle": "@toun28_official",
-   "platform": "x",
-   "category": "skin",
-   "kind": "gift",
-   "product": "언플러그 캠페인 소문내기 — 블루 펩타이드 고체 세럼 1개 10명, 팔로우+RT+맘찍",
-   "start": "2026-11-30",
-   "end": "2026-12-03",
-   "announce": "2026-12-04",
-   "winners": 10,
-   "keywords": [
-    "팔로우",
-    "RT",
-    "맘찍",
-    "당발 12/4 개별 DM"
-   ],
-   "origin": "https://x.com/toun28_official/status/2127334039740969208",
-   "apply": {
-    "url": "https://x.com/toun28_official/status/2127334039740969208"
-   },
-   "listed": "2026-11-30"
-  },
-  {
-   "id": "ev-growus-damage-shampoo-rt",
-   "brand": "그로우어스",
-   "handle": "@growus_official",
-   "platform": "x",
-   "category": "hair",
-   "kind": "gift",
-   "product": "데미지 테라피 샴푸 5명, RT+팔로우",
-   "start": "2026-11-25",
-   "end": "2026-12-02",
-   "announce": "2026-12-03",
-   "winners": 5,
-   "keywords": [
-    "RT",
-    "팔로우",
-    "당발 12/3 개별 안내"
-   ],
-   "origin": "https://x.com/growus_official/status/2126229224524832852",
-   "apply": {
-    "url": "https://x.com/growus_official/status/2126229224524832852"
-   },
-   "listed": "2026-11-30"
-  },
-  {
-   "id": "ev-lowlize-airydue-rt",
-   "brand": "로우라이즈",
-   "handle": "@lowlize_kr",
-   "platform": "x",
-   "category": "skin",
-   "kind": "gift",
-   "product": "파우더룸 뷰티어워드 1위 기념 — 에어리 듀 선세럼 60mL 30명, 팔로우+RT(+축하 댓글 시 확률 UP)",
-   "start": "2026-11-27",
-   "end": "2026-12-02",
-   "announce": "2026-12-04",
-   "winners": 30,
-   "keywords": [
-    "팔로우",
-    "RT",
-    "좋아요",
-    "축하 댓글",
-    "당발 12/4 개별 DM"
-   ],
-   "origin": "https://x.com/lowlize_kr/status/2126182197317247022",
-   "apply": {
-    "url": "https://x.com/lowlize_kr/status/2126182197317247022"
-   },
-   "listed": "2026-11-30"
-  },
-  {
-   "id": "ev-bibiang-holiday-set",
-   "brand": "비비앙",
-   "handle": "@Bibiangofficial",
-   "platform": "x",
-   "category": "fragrance",
-   "kind": "gift",
-   "product": "홀리데이 스페셜 패키지 — 홀리데이 기프트 세트 3명, RT + 카톡 선물하기 '비비앙 핸드크림' 찜 후 캡처 인증 답멘",
-   "start": "2026-11-27",
-   "end": "2026-12-01",
-   "announce": "2026-12-02",
-   "winners": 3,
-   "keywords": [
-    "RT",
-    "선물하기 찜",
-    "캡처 인증 답멘",
-    "구매 불필요"
-   ],
-   "origin": "https://x.com/Bibiangofficial/status/2126180340352078156",
-   "apply": {
-    "url": "https://x.com/Bibiangofficial/status/2126180340352078156"
-   },
-   "listed": "2026-11-30"
-  },
-  {
-   "id": "ev-bibiang-oysale-rt",
-   "brand": "비비앙",
-   "handle": "@Bibiangofficial",
-   "platform": "x",
-   "category": "fragrance",
-   "kind": "gift",
-   "product": "올영 빅세일 기념 — 비비앙 섬유향수 3명, RT 또는 RT+팔로우",
-   "start": "2026-11-29",
-   "end": "2026-12-05",
-   "announce": "2026-12-07",
-   "winners": 3,
-   "keywords": [
-    "RT",
-    "팔로우",
-    "올영세일"
-   ],
-   "origin": "https://x.com/Bibiangofficial/status/2126858693987750294",
-   "apply": {
-    "url": "https://x.com/Bibiangofficial/status/2126858693987750294"
-   },
-   "listed": "2026-11-30"
-  },
-  {
-   "id": "ev-biodance-advent-day2",
-   "brand": "바이오던스",
-   "handle": "@biodance_korea",
-   "platform": "x",
-   "category": "skin",
-   "kind": "gift",
-   "product": "어드벤트 캘린더 DAY 2 — 올영 어워즈 수상 기념 스페셜 키트(콜라겐 겔마스크 어워즈 한정 기획세트) 3명, RT+하트+멘션",
-   "start": "2026-12-01",
-   "end": "2026-12-04",
-   "announce": null,
-   "winners": 3,
-   "keywords": [
-    "RT",
-    "하트",
-    "멘션 #올영어워즈 #원조겔마스크",
-    "당발 12월 둘째 주 중",
-    "인스타 중복 당첨 불가"
-   ],
-   "origin": "https://x.com/biodance_korea/status/2127553267433456023",
-   "apply": {
-    "url": "https://x.com/biodance_korea/status/2127553267433456023"
-   },
-   "listed": "2026-12-01"
-  },
-  {
-   "id": "ev-celimax-retinal-oy",
-   "brand": "셀리맥스",
-   "handle": "@Celimax_twt",
-   "platform": "x",
-   "category": "skin",
-   "kind": "comment",
-   "product": "올영세일 × 레티날 라인 이벤트 — 랜덤 기프트박스 10명 (마음+팔로우 5명 · 사진 속 레티날 라인 제품 3종 정답 댓글 5명)",
-   "start": "2026-12-01",
-   "end": "2026-12-08",
-   "announce": "2026-12-08",
-   "winners": 10,
-   "keywords": [
-    "마음",
-    "팔로우",
-    "정답 댓글",
-    "당발 12/8(화)",
-    "마감일 미표기·당발 12/8"
-   ],
-   "origin": "https://x.com/Celimax_twt/status/2127639012903100457",
-   "apply": {
-    "url": "https://x.com/Celimax_twt/status/2127639012903100457"
-   },
-   "listed": "2026-12-01"
-  },
-  {
-   "id": "ev-giverny-milchak-oy",
-   "brand": "지베르니",
-   "handle": "@giverny_korea",
-   "platform": "x",
-   "category": "lip",
-   "kind": "comment",
-   "product": "올영세일 밀착 풀세트 기획세트 출시 기념 — 밀착 톤업 베이스 01 밀키프렙 본품 5명 (팔로우 + 기획세트 장바구니 담은 캡처 댓글, RT 시 확률 UP)",
-   "start": "2026-12-01",
-   "end": "2026-12-03",
-   "announce": "2026-12-03",
-   "winners": 5,
-   "keywords": [
-    "팔로우",
-    "장바구니 담기 인증샷 댓글",
-    "RT",
-    "당발 12/3(목) 개별 DM",
-    "마감일 미표기"
-   ],
-   "origin": "https://x.com/giverny_korea/status/2127658933313732681",
-   "apply": {
-    "url": "https://x.com/giverny_korea/status/2127658933313732681"
-   },
-   "listed": "2026-12-01"
-  },
-  {
-   "id": "ev-heartpercent-lipen-oy",
-   "brand": "하트퍼센트",
-   "handle": "@heartpercent_",
-   "platform": "x",
-   "category": "lip",
-   "kind": "comment",
-   "product": "올영세일 립 펜슬 오늘의 특가 — 립 펜슬 기획세트 2종 5명 (팔로우+맘찍+RT+원하는 컬러 답글)",
-   "start": "2026-12-01",
-   "end": "2026-12-03",
-   "announce": "2026-12-04",
-   "winners": 5,
-   "keywords": [
-    "팔로우",
-    "맘찍",
-    "RT",
-    "원하는 컬러 답글",
-    "당발 12/4"
-   ],
-   "origin": "https://x.com/heartpercent_/status/2127551505888854024",
-   "apply": {
-    "url": "https://x.com/heartpercent_/status/2127551505888854024"
-   },
-   "listed": "2026-12-01"
-  },
-  {
-   "id": "ev-anua-blur-balm-rt",
-   "brand": "아누아",
-   "handle": "@anua_kr",
-   "platform": "x",
-   "category": "lip",
-   "kind": "gift",
-   "product": "블러밤 RT 이벤트 — 블러밤 10명 (팔로우+RT)",
-   "start": "2026-12-01",
-   "end": "2026-12-09",
-   "announce": "2026-12-09",
-   "winners": 10,
-   "keywords": [
-    "팔로우",
-    "RT",
-    "당발 12/9(수)",
-    "마감일 미표기·당발 12/9"
-   ],
-   "origin": "https://x.com/anua_kr/status/2127704259894366701",
-   "apply": {
-    "url": "https://x.com/anua_kr/status/2127704259894366701"
-   },
-   "listed": "2026-12-01"
-  },
-  {
-   "id": "ev-editb-ample-bb-cart",
-   "brand": "에딧비",
-   "handle": "@editb_official",
-   "platform": "x",
-   "category": "lip",
-   "kind": "comment",
-   "product": "올영세일 앰플 비비 장바구니 담기 인증 이벤트 — 앰플 비비 기획(본품+토끼퍼프 1매+핑거퍼프 2매) 5명",
-   "start": "2026-12-01",
-   "end": "2026-12-07",
-   "announce": "2026-12-07",
-   "winners": 5,
-   "keywords": [
-    "팔로우",
-    "인용 + 장바구니 캡처 인증",
-    "당발 12/7 개별 연락",
-    "마감일 미표기·당발 12/7"
-   ],
-   "origin": "https://x.com/editb_official/status/2127699994279051673",
-   "apply": {
-    "url": "https://x.com/editb_official/status/2127699994279051673"
-   },
-   "listed": "2026-12-01"
-  },
-  {
-   "id": "ev-youngwonhee-wadiz-sign",
-   "brand": "영원희",
-   "handle": "@youngwonhee_kr",
-   "platform": "x",
-   "category": "skin",
-   "kind": "comment",
-   "product": "와디즈 오픈 알림신청·지지서명 인증 추첨 — 본품 1명 (12/11 와디즈 오픈, 제품 미표기)",
-   "start": "2026-12-01",
-   "end": "2026-12-10",
-   "announce": null,
-   "winners": 1,
-   "keywords": [
-    "와디즈 알림신청",
-    "지지서명",
-    "인증 캡처 답글",
-    "12/10까지",
-    "당발 미표기"
-   ],
-   "origin": "https://x.com/youngwonhee_kr/status/2127701598365495771",
-   "apply": {
-    "url": "https://x.com/youngwonhee_kr/status/2127701598365495771"
-   },
-   "listed": "2026-12-01"
-  },
-  {
-   "id": "ev-biodance-advent-day3",
-   "brand": "바이오던스",
-   "handle": "@biodance_korea",
-   "platform": "x",
-   "category": "skin",
-   "kind": "gift",
-   "product": "어드벤트 캘린더 DAY 3 — 콜라겐 세럼 1+1 리필 기획세트 7명, RT+하트+멘션",
-   "start": "2026-12-02",
-   "end": "2026-12-05",
-   "announce": null,
-   "winners": 7,
-   "keywords": [
-    "RT",
-    "하트",
-    "멘션 #올영세일 #바이오던스 + 최애 콜라겐 제품",
-    "당발 12월 둘째 주 중"
-   ],
-   "origin": "https://x.com/biodance_korea/status/2127915657584955766",
-   "apply": {
-    "url": "https://x.com/biodance_korea/status/2127915657584955766"
-   },
-   "listed": "2026-12-02"
-  },
-  {
-   "id": "ev-tiptoe-migam",
-   "brand": "팁토우",
-   "handle": "@tiptoe_kr",
-   "platform": "x",
-   "category": "lip",
-   "kind": "comment",
-   "product": "천하제일 미감 대회 꾸미기 인증 이벤트 — NEW 블러셔 6종 세트 (신제품 런칭 후 발송) 5명",
-   "start": "2026-12-02",
-   "end": "2026-12-06",
-   "announce": "2026-12-07",
-   "winners": 5,
-   "keywords": [
-    "팔로우 필수",
-    "미감 대회 꾸미기 참여",
-    "인용 RT 인증",
-    "개별 DM 발표"
-   ],
-   "origin": "https://x.com/tiptoe_kr/status/2127961394700222866",
-   "apply": {
-    "url": "https://tiptoe-promo.vercel.app/"
-   },
-   "listed": "2026-12-02"
-  },
-  {
-   "id": "ev-byur-pompompurin",
-   "brand": "바이유어",
-   "handle": "@ByUR_Official",
-   "platform": "x",
-   "category": "multi",
-   "kind": "gift",
-   "product": "바이유어X폼폼푸린 에디션 전 라인업 (각 1종씩 랜덤) — 1명",
-   "start": "2026-11-27",
-   "end": "2026-12-05",
-   "announce": "2026-12-08",
-   "winners": 1,
-   "keywords": [
-    "팔로우 + 맘찍 + 인용",
-    "에디션 출시 홍보",
-    "비공개 계정 제외",
-    "개별 DM 발표"
-   ],
-   "origin": "https://x.com/ByUR_Official/status/2126120031373459733",
-   "apply": {
-    "url": "https://x.com/ByUR_Official/status/2126120031373459733"
-   },
-   "listed": "2026-12-02"
-  },
-  {
-   "id": "ev-hince-raebam-otuk",
-   "brand": "힌스",
-   "handle": "@hince_official",
-   "platform": "x",
-   "category": "lip",
-   "kind": "comment",
-   "product": "래디언스 밤 오특 기념 — 어워즈 기획세트 중 컬러 택 1 (2명)",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "announce": "2026-12-03",
-   "winners": 2,
-   "keywords": [
-    "팔로우 + RT",
-    "원하는 컬러·갖고 싶은 이유 댓글",
-    "개별 DM 발표"
-   ],
-   "origin": "https://x.com/hince_official/status/2127950654647960016",
-   "apply": {
-    "url": "https://x.com/hince_official/status/2127950654647960016"
-   },
-   "listed": "2026-12-02"
-  },
-  {
-   "id": "ev-naming-haidu-otuk",
-   "brand": "네이밍",
-   "handle": "@naming_cosmetic",
-   "platform": "x",
-   "category": "lip",
-   "kind": "comment",
-   "product": "하이 듀 오특 기념 — 하이 듀 글레이즈 기획세트 (컬러 선택) 2명",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "announce": "2026-12-03",
-   "winners": 2,
-   "keywords": [
-    "팔로우 + RT",
-    "멘션에 #하이듀오특",
-    "개별 DM 발표"
-   ],
-   "origin": "https://x.com/naming_cosmetic/status/2127961072611238199",
-   "apply": {
-    "url": "https://x.com/naming_cosmetic/status/2127961072611238199"
-   },
-   "listed": "2026-12-02"
-  },
-  {
-   "id": "ev-laka-twinlip-kakao",
-   "brand": "라카",
-   "handle": "@laka_kr",
-   "platform": "x",
-   "category": "lip",
-   "kind": "comment",
-   "product": "퍼펙트 트윈립 홀리데이 단독 기획 — 퍼펙트 트윈립 911·912 컬러 10명",
-   "start": "2026-12-01",
-   "end": "2026-12-04",
-   "announce": null,
-   "winners": 10,
-   "keywords": [
-    "팔로우 + RT",
-    "카카오 선물하기 찜 캡처 인용",
-    "이름·프로필 가림"
-   ],
-   "origin": "https://x.com/laka_kr/status/2127737054281044114",
-   "apply": {
-    "url": "https://x.com/laka_kr/status/2127737054281044114"
-   },
-   "listed": "2026-12-02"
-  },
-  {
-   "id": "ev-clio-awards-seedkit",
-   "brand": "클리오",
-   "handle": "@official_CLIO",
-   "platform": "x",
-   "category": "multi",
-   "kind": "comment",
-   "product": "올영 어워즈 7년 연속 수상 기념 — 어워즈 시딩키트 3명",
-   "start": "2026-11-30",
-   "end": "2026-12-05",
-   "announce": "2026-12-08",
-   "winners": 3,
-   "keywords": [
-    "팔로우 + RT",
-    "댓글에 나의 클리오 정착템",
-    "#돌고돌아클리오 필수"
-   ],
-   "origin": "https://x.com/official_CLIO/status/2127326792331440265",
-   "apply": {
-    "url": "https://x.com/official_CLIO/status/2127326792331440265"
-   },
-   "listed": "2026-12-02"
-  },
-  {
-   "id": "ev-fwee-gloss-award",
-   "brand": "퓌",
-   "handle": "@fwee_makeup",
-   "platform": "x",
-   "category": "lip",
-   "kind": "comment",
-   "product": "3D 볼류밍 글로스 올영 어워즈 MD's PICK 수상 기념 — 윈터 바닐라 기획 (로즈 코코아 글로스·컬러 선택) 3명",
-   "start": "2026-11-30",
-   "end": "2026-12-03",
-   "announce": "2026-12-03",
-   "winners": 3,
-   "keywords": [
-    "RT + 댓글",
-    "축하 한 마디",
-    "당발 12/3"
-   ],
-   "origin": "https://x.com/fwee_makeup/status/2127281474898387305",
-   "apply": {
-    "url": "https://x.com/fwee_makeup/status/2127281474898387305"
-   },
-   "listed": "2026-12-02"
-  },
-  {
-   "id": "ev-cosnori-lash-award",
-   "brand": "코스노리",
-   "handle": "@cosnori",
-   "platform": "x",
-   "category": "skin",
-   "kind": "gift",
-   "product": "속눈썹 영양제 올영 어워즈 수상 기념 — 아이래쉬 세럼 EX 기획세트 3명",
-   "start": "2026-11-30",
-   "end": "2026-12-04",
-   "announce": "2026-12-04",
-   "winners": 3,
-   "keywords": [
-    "RT + 팔로우",
-    "추첨 3명",
-    "타래에서 당발"
-   ],
-   "origin": "https://x.com/cosnori/status/2127266373994746042",
-   "apply": {
-    "url": "https://x.com/cosnori/status/2127266373994746042"
-   },
-   "listed": "2026-12-02"
-  },
-  {
-   "id": "ev-aestura-atobarrier",
-   "brand": "에스트라",
-   "handle": "@aesturaofficial",
-   "platform": "x",
-   "category": "skin",
-   "kind": "comment",
-   "product": "아토베리어365 크림·하이드로 수딩크림·로션 중 택 1종 — 5명",
-   "start": "2026-11-30",
-   "end": "2026-12-04",
-   "announce": "2026-12-04",
-   "winners": 5,
-   "keywords": [
-    "팔로우 + 답글/인용",
-    "써보고 싶은 아토베리어 제품",
-    "개별 DM 발표"
-   ],
-   "origin": "https://x.com/aesturaofficial/status/2127304047862678009",
-   "apply": {
-    "url": "https://x.com/aesturaofficial/status/2127304047862678009"
-   },
-   "listed": "2026-12-02"
-  },
-  {
-   "id": "ev-cosnori-lash-award-2nd",
-   "brand": "코스노리",
-   "handle": "@cosnori",
-   "platform": "x",
-   "category": "skin",
-   "kind": "comment",
-   "product": "아이래쉬 세럼 올영 어워즈 5회 수상 기념 2차 — 아이래쉬 세럼 프리미엄 EX 한정기획 5명",
-   "start": "2026-12-02",
-   "end": "2026-12-07",
-   "announce": "2026-12-07",
-   "winners": 5,
-   "keywords": [
-    "팔로우 + 인용",
-    "어워즈 수상 축하 인용",
-    "개별 DM 발표"
-   ],
-   "origin": "https://x.com/cosnori/status/2127991151378469227",
-   "apply": {
-    "url": "https://x.com/cosnori/status/2127991151378469227"
-   },
-   "listed": "2026-12-02"
-  },
-  {
-   "id": "ev-cetaphil-note",
-   "brand": "세타필",
-   "handle": "@Cetaphil_Korea",
-   "platform": "x",
-   "category": "skin",
-   "kind": "comment",
-   "product": "세타필 활용 노트 OPEN — 모이스춰라이징 로션 1L 어워즈 한정기획 3명",
-   "start": "2026-12-02",
-   "end": "2026-12-06",
-   "announce": "2026-12-07",
-   "winners": 3,
-   "keywords": [
-    "팔로우 + RT",
-    "나만의 세타필 활용법 댓글",
-    "개별 DM 발표"
-   ],
-   "origin": "https://x.com/Cetaphil_Korea/status/2128016089678516400",
-   "apply": {
-    "url": "https://x.com/Cetaphil_Korea/status/2128016089678516400"
-   },
-   "listed": "2026-12-02"
-  },
-  {
-   "id": "ev-thelab-oy-giftcard",
-   "brand": "더랩바이블랑두",
-   "handle": "@thelab_official",
-   "platform": "x",
-   "category": "multi",
-   "kind": "comment",
-   "product": "12월 올영세일 딥토너 초성 퀴즈 — 올리브영 기프트카드 1만원권 15명",
-   "start": "2026-12-02",
-   "end": "2026-12-04",
-   "announce": "2026-12-04",
-   "winners": 15,
-   "keywords": [
-    "팔로우 + RT",
-    "답멘으로 초성 정답(ㄷㅌㄴ)",
-    "당발 12/4 오후 5시"
-   ],
-   "origin": "https://x.com/thelab_official/status/2127946037105152386",
-   "apply": {
-    "url": "https://x.com/thelab_official/status/2127946037105152386"
-   },
-   "listed": "2026-12-02"
-  },
-  {
-   "id": "ev-chwi-xmas-snowball",
-   "brand": "취",
-   "handle": "@ChwiSeoul",
-   "platform": "x",
-   "category": "fragrance",
-   "kind": "gift",
-   "product": "취 크리스마스 스노우볼 에디션 — 핸드크림 + 보자기 선물 포장 + 스노우볼 오너먼트 카드 3명",
-   "start": "2026-12-02",
-   "end": "2026-12-08",
-   "announce": null,
-   "winners": 3,
-   "keywords": [
-    "팔로우 + RT",
-    "비공개 계정 제외",
-    "당첨 발표일 미표기"
-   ],
-   "origin": "https://x.com/ChwiSeoul/status/2127945856330416506",
-   "apply": {
-    "url": "https://x.com/ChwiSeoul/status/2127945856330416506"
-   },
-   "listed": "2026-12-02"
-  },
-  {
-   "id": "ev-anua-warmtone-color-rt",
-   "brand": "아누아",
-   "handle": "@anua_kr",
-   "platform": "x",
-   "category": "lip",
-   "kind": "gift",
-   "product": "웜톤 색조 이벤트 — 글로우밤 + 결쿠션 전컬러 + 웜톤 립 조합 5명, 팔로우+RT",
-   "start": "2026-12-02",
-   "end": "2026-12-10",
-   "announce": "2026-12-10",
-   "winners": 5,
-   "keywords": [
-    "팔로우",
-    "RT",
-    "#웜톤",
-    "마감일 미표기·당발 12/10"
-   ],
-   "origin": "https://x.com/anua_kr/status/2128029536088625533",
-   "apply": {
-    "url": "https://x.com/anua_kr/status/2128029536088625533"
-   },
-   "listed": "2026-12-02"
-  },
-  {
-   "id": "ev-romand-beargrape-award-rt",
-   "brand": "롬앤",
-   "handle": "@romand_kr",
-   "platform": "x",
-   "category": "lip",
-   "kind": "comment",
-   "product": "올영 어워즈 기획 — 베어 그레이프 어워즈 기획(본품 사이즈 리퀴드 치크 기획세트) 5명, RT+멘션",
-   "start": "2026-12-02",
-   "end": "2026-12-09",
-   "announce": "2026-12-09",
-   "winners": 5,
-   "keywords": [
-    "RT",
-    "#멘션으로 베어 그레이프 외치기",
-    "발표 12/9(수)"
-   ],
-   "origin": "https://x.com/romand_kr/status/2128060448667021618",
-   "apply": {
-    "url": "https://x.com/romand_kr/status/2128060448667021618"
-   },
-   "listed": "2026-12-02"
-  },
-  {
-   "id": "ev-abib-hyaluronic-rt",
-   "brand": "아비브",
-   "handle": "@Abib_official",
-   "platform": "x",
-   "category": "skin",
-   "kind": "gift",
-   "product": "히알루로닉 붐 세럼 RT 이벤트 — 10명, 팔로우+RT",
-   "start": "2026-12-02",
-   "end": "2026-12-06",
-   "announce": "2026-12-07",
-   "winners": 10,
-   "keywords": [
-    "팔로우",
-    "RT",
-    "게시 16:10(16시 회차 경계 누락분)",
-    "당발 12/7 개별 DM"
-   ],
-   "origin": "https://x.com/Abib_official/status/2128023924747407592",
-   "apply": {
-    "url": "https://x.com/Abib_official/status/2128023924747407592"
-   },
-   "listed": "2026-12-02"
-  }
- ]
+  "updated": "2026-12-03",
+  "items": [
+    {
+      "id": "sbedt-greentomato",
+      "brand": "성분에디터",
+      "handle": "@sbedt_kr",
+      "platform": "x",
+      "category": "skin",
+      "product": "그린토마토 모공 앰플 아이디어 챌린지 — 참가 전원 더블기획 증정 + 1~3등 상금 10/5/3만원",
+      "start": "2026-11-23",
+      "end": "2026-12-23",
+      "announce": "2027-01-20",
+      "winners": "전원",
+      "keywords": [
+        "SNS 콘텐츠 업로드",
+        "#나만의그토앰플챌린지",
+        "구글폼",
+        "참가상 전원 증정"
+      ],
+      "origin": "https://x.com/sbedt_kr/status/2124669263063511504",
+      "apply": {
+        "url": "https://forms.gle/jGkrWe84BVoSKJtF8"
+      },
+      "listed": "2026-11-23"
+    },
+    {
+      "id": "dweather-allweather",
+      "brand": "디웨더",
+      "handle": "",
+      "platform": "glowpick",
+      "category": "skin",
+      "product": "'올 웨더 에센셜 키트' 샘플링 (레스쿠쿨 아이시 크림 10ml + 레스큐리프 스팀 크림 10ml + 문듀 리커버리 밤 10g + 레스큐리프 블루 레인 드롭 20ml + 키링)",
+      "start": "2026-11-24",
+      "end": "2026-12-01",
+      "announce": "2026-11-30",
+      "winners": 500,
+      "keywords": [
+        "회원 누구나 응모",
+        "기대평 댓글",
+        "샘플링 500명"
+      ],
+      "origin": "https://www.glowpick.com/events/15429",
+      "apply": {
+        "url": "https://www.glowpick.com/events/15429"
+      },
+      "listed": "2026-11-24"
+    },
+    {
+      "id": "glowpick-15435",
+      "brand": "로우키",
+      "handle": null,
+      "platform": "glowpick",
+      "category": "hair",
+      "product": "트루 바이오 인티메이트 리커버리 겔 세럼 30ml (34,000원) — 신제품 평가단",
+      "start": "2026-11-26",
+      "end": "2026-12-03",
+      "announce": "2026-12-02",
+      "winners": 50,
+      "keywords": [
+        "리뷰 10개 작성 후 응모",
+        "사진·텍스트 리뷰",
+        "리뷰 마감 12/16"
+      ],
+      "origin": "https://www.glowpick.com/events/15435",
+      "apply": {
+        "url": "https://www.glowpick.com/events/15435"
+      },
+      "listed": "2026-11-26"
+    },
+    {
+      "id": "glowpick-15436",
+      "brand": "카미브",
+      "handle": null,
+      "platform": "glowpick",
+      "category": "skin",
+      "product": "PDRN 카밍 크림 80ml (35,000원) — 신제품 평가단",
+      "start": "2026-11-26",
+      "end": "2026-12-03",
+      "announce": "2026-12-02",
+      "winners": 30,
+      "keywords": [
+        "리뷰 10개 작성 후 응모",
+        "사진·텍스트 리뷰",
+        "리뷰 마감 12/16"
+      ],
+      "origin": "https://www.glowpick.com/events/15436",
+      "apply": {
+        "url": "https://www.glowpick.com/events/15436"
+      },
+      "listed": "2026-11-26"
+    },
+    {
+      "id": "glowpick-15437",
+      "brand": "간소",
+      "handle": null,
+      "platform": "glowpick",
+      "category": "hair",
+      "product": "부드러운 손모아 때장갑 2ea + 천연 바디솝 20g (13,000원) — 신제품 평가단",
+      "start": "2026-11-26",
+      "end": "2026-12-03",
+      "announce": "2026-12-02",
+      "winners": 30,
+      "keywords": [
+        "리뷰 10개 작성 후 응모",
+        "사진·텍스트 리뷰",
+        "리뷰 마감 12/16"
+      ],
+      "origin": "https://www.glowpick.com/events/15437",
+      "apply": {
+        "url": "https://www.glowpick.com/events/15437"
+      },
+      "listed": "2026-11-26"
+    },
+    {
+      "id": "glowpick-15438",
+      "brand": "투슬래시포",
+      "handle": null,
+      "platform": "glowpick",
+      "category": "lip",
+      "product": "이레이징 커버 쿠션 [SPF40/PA++] 15g (29,000원) — 신제품 평가단",
+      "start": "2026-11-26",
+      "end": "2026-12-03",
+      "announce": "2026-12-02",
+      "winners": 30,
+      "keywords": [
+        "파운데이션 리뷰 1개 작성 후 응모",
+        "사진·텍스트 리뷰",
+        "리뷰 마감 12/16"
+      ],
+      "origin": "https://www.glowpick.com/events/15438",
+      "apply": {
+        "url": "https://www.glowpick.com/events/15438"
+      },
+      "listed": "2026-11-26"
+    },
+    {
+      "id": "glowpick-15439",
+      "brand": "다소다",
+      "handle": null,
+      "platform": "glowpick",
+      "category": "lip",
+      "product": "베리 글래시 틴트 4g 12컬러 (18,000원) — 신제품 평가단",
+      "start": "2026-11-26",
+      "end": "2026-12-03",
+      "announce": "2026-12-02",
+      "winners": 50,
+      "keywords": [
+        "리뷰 10개 작성 후 응모",
+        "사진·텍스트 리뷰",
+        "리뷰 마감 12/16"
+      ],
+      "origin": "https://www.glowpick.com/events/15439",
+      "apply": {
+        "url": "https://www.glowpick.com/events/15439"
+      },
+      "listed": "2026-11-26"
+    },
+    {
+      "id": "tfit-best4-200",
+      "brand": "티핏",
+      "handle": "@TFIT_KR",
+      "platform": "x",
+      "category": "multi",
+      "product": "티핏 베스트 4종 중 원하는 1종 — 체험단 200명 대모집",
+      "start": "2026-11-26",
+      "end": "2026-12-01",
+      "announce": "2026-12-02",
+      "winners": 200,
+      "keywords": [
+        "팔로우",
+        "인용(제품 1종+한마디)",
+        "구글폼 필수",
+        "발송 12/4",
+        "X 리뷰 12/18까지"
+      ],
+      "origin": "https://x.com/TFIT_KR/status/2125786653130371150",
+      "apply": {
+        "url": "https://forms.gle/zUEtVBtRdnnQcuLu7"
+      },
+      "listed": "2026-11-26"
+    },
+    {
+      "id": "glowpick-15441",
+      "brand": "네시픽",
+      "handle": null,
+      "platform": "glowpick",
+      "category": "skin",
+      "product": "라이스 펩타 콜라겐 글로우 버블 토너 100ml (38,000원) — 인스타 릴스 리뷰어",
+      "start": "2026-11-27",
+      "end": "2026-12-02",
+      "announce": "2026-12-01",
+      "winners": 10,
+      "keywords": [
+        "인스타 릴스 20초↑",
+        "텍스트 리뷰 필수",
+        "리뷰 마감 12/08"
+      ],
+      "origin": "https://www.glowpick.com/events/15441",
+      "apply": {
+        "url": "https://www.glowpick.com/events/15441"
+      },
+      "listed": "2026-11-27"
+    },
+    {
+      "id": "glowpick-15442",
+      "brand": "투슬래시포",
+      "handle": null,
+      "platform": "glowpick",
+      "category": "lip",
+      "product": "(스페셜 듀오 에디션) 올 오버 페이스 블러쉬 1종 5.5g (25,000원) — 인스타 리뷰어",
+      "start": "2026-11-27",
+      "end": "2026-12-02",
+      "announce": "2026-12-01",
+      "winners": 20,
+      "keywords": [
+        "인스타그램",
+        "사진 3장↑",
+        "텍스트 리뷰 필수",
+        "리뷰 마감 12/08"
+      ],
+      "origin": "https://www.glowpick.com/events/15442",
+      "apply": {
+        "url": "https://www.glowpick.com/events/15442"
+      },
+      "listed": "2026-11-27"
+    },
+    {
+      "id": "glowpick-15444",
+      "brand": "바이오더마",
+      "handle": null,
+      "platform": "glowpick",
+      "category": "skin",
+      "product": "하이드라비오 에센스 로션 200ml (38,000원) — 인스타 리뷰어",
+      "start": "2026-11-27",
+      "end": "2026-12-02",
+      "announce": "2026-12-01",
+      "winners": 20,
+      "keywords": [
+        "인스타그램",
+        "사진 3장↑",
+        "텍스트 리뷰 필수",
+        "리뷰 마감 12/08"
+      ],
+      "origin": "https://www.glowpick.com/events/15444",
+      "apply": {
+        "url": "https://www.glowpick.com/events/15444"
+      },
+      "listed": "2026-11-27"
+    },
+    {
+      "id": "dalba-truffle-patch-curator",
+      "brand": "달바",
+      "handle": "",
+      "platform": "powderroom",
+      "category": "skin",
+      "product": "시그니처 화이트 트러플 10% 모공 앤 주름 와이드 엠보 패치 (올리브영 큐레이터 · 카페·블로그 후기)",
+      "start": "2026-11-28",
+      "end": "2026-12-01",
+      "announce": "2026-12-03",
+      "winners": 100,
+      "keywords": [
+        "파우더룸 응모",
+        "올영 큐레이터 링크",
+        "카페·블로그 후기",
+        "미션 12/07~12/12",
+        "우수 후기 10명"
+      ],
+      "origin": "https://www.powderroom.co.kr/event/87912355",
+      "apply": {
+        "url": "https://www.powderroom.co.kr/event/87912355"
+      },
+      "listed": "2026-11-28"
+    },
+    {
+      "id": "bbia-overglaze-yearend-x",
+      "brand": "삐아",
+      "handle": "@bbia_official",
+      "platform": "x",
+      "category": "lip",
+      "product": "2026 연말결산 BEST 오버 글레이즈 기획세트 (NEW 카라멜 시리즈 미니 포함) — 40명",
+      "start": "2026-11-29",
+      "end": "2026-12-03",
+      "announce": "2026-12-04",
+      "winners": 40,
+      "keywords": [
+        "팔로우",
+        "RT",
+        "구글폼",
+        "당발 12/04 개별 문자"
+      ],
+      "origin": "https://x.com/bbia_official/status/2126871490369040509",
+      "apply": {
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLScyWhwYNISklQT4GEPNKonDFzN6QfxHctg_5SEaD8nErw7Zsw/viewform"
+      },
+      "listed": "2026-11-29"
+    },
+    {
+      "id": "sum37-secret-essence-blog",
+      "brand": "숨37",
+      "handle": "",
+      "platform": "powderroom",
+      "category": "skin",
+      "product": "시크릿 에센스 — 카페·블로그 체험단 200명",
+      "start": "2026-12-01",
+      "end": "2026-12-04",
+      "announce": "2026-12-08",
+      "winners": 200,
+      "keywords": [
+        "파우더룸 응모",
+        "카페·블로그 후기",
+        "미션 12/10~12/15"
+      ],
+      "origin": "https://www.powderroom.co.kr/event/87912361",
+      "apply": {
+        "url": "https://www.powderroom.co.kr/event/87912361"
+      },
+      "listed": "2026-12-01"
+    },
+    {
+      "id": "mudion-ooha-crew02",
+      "brand": "뮤디온",
+      "handle": "@MUDION_official",
+      "platform": "x",
+      "category": "multi",
+      "product": "OOHA CREW 02 — WAVE ONE DAY 컬러렌즈 4종 체험단 20인 (팔로우+RT+마음+신청 폼, 컬러 선택)",
+      "start": "2026-12-01",
+      "end": "2026-12-07",
+      "announce": "2026-12-10",
+      "winners": 20,
+      "keywords": [
+        "팔로우",
+        "RT",
+        "마음",
+        "신청 폼 작성",
+        "당발 12/10 개별 안내"
+      ],
+      "origin": "https://x.com/MUDION_official/status/2127628766054646059",
+      "apply": {
+        "url": "https://forms.gle/4kUKj5RbR8wqPj"
+      },
+      "listed": "2026-12-01"
+    },
+    {
+      "id": "3ce-shine-reflector-honeyrice",
+      "brand": "3CE",
+      "handle": "@3CE_kr_official",
+      "platform": "x",
+      "category": "lip",
+      "product": "샤인 리플렉터 꿀떡코어 에디션 올영 기획세트 체험단 100명 (웜톤 NEW 언필터드+BEST 넥타 50명 / 쿨톤 NEW 스머지드 핑크+BEST 레인 오어 샤인 50명)",
+      "start": "2026-12-01",
+      "end": "2026-12-06",
+      "announce": "2026-12-07",
+      "winners": 100,
+      "keywords": [
+        "RT",
+        "팔로우",
+        "구글폼 제출",
+        "당발 12/7 개별 DM",
+        "후기 12/13까지"
+      ],
+      "origin": "https://x.com/3CE_kr_official/status/2127696741214691360",
+      "apply": {
+        "url": "https://x.com/3CE_kr_official/status/2127696741214691360"
+      },
+      "listed": "2026-12-01"
+    },
+    {
+      "id": "colorgram-newstudent-50",
+      "brand": "컬러그램",
+      "handle": "@colorgramtok",
+      "platform": "x",
+      "category": "lip",
+      "product": "컬러그램 신입생 체험단 50인 — NEW 제품 4종(누디 블러 틴트·젤리 레이어링 글로스·올인원 애교살 메이커·포켓링 블러 팩트)+한정 증정품",
+      "start": "2026-12-01",
+      "end": "2026-12-04",
+      "announce": "2026-12-07",
+      "winners": 50,
+      "keywords": [
+        "구글폼 신청",
+        "발표 12/7 개별 메일",
+        "제품 발송 12/8",
+        "후기 12/16까지",
+        "업로드 12/25~"
+      ],
+      "origin": "https://x.com/colorgramtok/status/2127691185787687220",
+      "apply": {
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSf-dsY3ZJxxtxIsBZHt6ywX06Md9k-vslqMZ4tetzOIb84UNw/viewform"
+      },
+      "listed": "2026-12-01"
+    },
+    {
+      "id": "3waau-custom-shampoo-20",
+      "brand": "쓰리와우",
+      "handle": "@3waau_kr",
+      "platform": "x",
+      "category": "hair",
+      "product": "1:1 맞춤 샴푸&트리트먼트 체험단 20명 (모발 맞춤 생산)",
+      "start": "2026-12-01",
+      "end": "2026-12-06",
+      "announce": "2026-12-07",
+      "winners": 20,
+      "keywords": [
+        "팔로우",
+        "맘찍",
+        "RT",
+        "선정 12/7 DM",
+        "업로드 12/21~12/23"
+      ],
+      "origin": "https://x.com/3waau_kr/status/2127690687210795392",
+      "apply": {
+        "url": "https://x.com/3waau_kr/status/2127690687210795392"
+      },
+      "listed": "2026-12-01"
+    },
+    {
+      "id": "skinnlab-barrierderm-cream-10",
+      "brand": "스킨앤랩",
+      "handle": "@skinnlab_twt",
+      "platform": "x",
+      "category": "skin",
+      "product": "베리어덤 인텐시브 크림 50ml — 체험단 10인 (베스트 리뷰어 3인은 링거 앰플 70ml + 컴포트 선크림 50ml 추가)",
+      "start": "2026-12-02",
+      "end": "2026-12-09",
+      "announce": "2026-12-11",
+      "winners": 10,
+      "keywords": [
+        "팔로우",
+        "맘찍",
+        "RT",
+        "구글폼 제출",
+        "후기 업로드 ~12/20",
+        "필수 해시태그 #제품제공 #스킨앤랩 #인텐시브크림 #장벽크림"
+      ],
+      "origin": "https://x.com/skinnlab_twt/status/2128036363400544286",
+      "apply": {
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSdLkElL35c1TERhQYScg5mvg2vw1wtGheUGyI8EDBq8vXeJBg/viewform"
+      },
+      "listed": "2026-12-02"
+    }
+  ],
+  "events": [
+    {
+      "id": "ev-colorgram-suneung",
+      "brand": "컬러그램",
+      "handle": "@colorgram.official",
+      "platform": "instagram",
+      "category": "lip",
+      "kind": "comment",
+      "product": "수능 기념 댓글 이벤트 — 젤리 레이어링 글로스 (컬러 랜덤)",
+      "start": "2026-11-19",
+      "end": "2026-11-23",
+      "announce": "2026-11-24",
+      "winners": 20,
+      "keywords": [
+        "팔로우 필수",
+        "댓글 참여",
+        "DM 발표"
+      ],
+      "origin": "https://www.instagram.com/colorgram.official/",
+      "apply": {
+        "url": "https://www.instagram.com/colorgram.official/"
+      },
+      "listed": "2026-11-20"
+    },
+    {
+      "id": "ev-laka-seongsu",
+      "brand": "라카",
+      "handle": "@laka.official",
+      "platform": "instagram",
+      "category": "lip",
+      "kind": "visit",
+      "product": "성수 플래그십 오픈 — 방문 인증 추첨 (키스프루프 글로스 8색 세트 + 원통 파우치)",
+      "start": "2026-11-19",
+      "end": "2026-12-02",
+      "announce": null,
+      "winners": 5,
+      "keywords": [
+        "성수 방문",
+        "SNS 인증",
+        "방문 증정"
+      ],
+      "origin": "https://www.instagram.com/laka.official/",
+      "apply": {
+        "url": "https://www.instagram.com/laka.official/"
+      },
+      "listed": "2026-11-20"
+    },
+    {
+      "id": "ev-heartpercent-seongsu",
+      "brand": "하트퍼센트",
+      "handle": "@heartpercent",
+      "platform": "instagram",
+      "category": "lip",
+      "kind": "visit",
+      "product": "성수 매장 방문 인증 — 립스킨 본품 증정 (하트퍼센트 × inimini)",
+      "start": null,
+      "end": "2026-11-26",
+      "announce": null,
+      "winners": null,
+      "keywords": [
+        "성수 방문",
+        "방문 인증",
+        "구매 기프트"
+      ],
+      "origin": "https://www.instagram.com/heartpercent/",
+      "apply": {
+        "url": "https://www.instagram.com/heartpercent/"
+      },
+      "listed": "2026-11-20"
+    },
+    {
+      "id": "ev-bbia-scoop",
+      "brand": "삐아",
+      "handle": "@bbia_official",
+      "platform": "x",
+      "category": "lip",
+      "kind": "visit",
+      "product": "수능 기념 스쿱 이벤트 — 성수 플래그십 방문 (수험표 지참)",
+      "start": "2026-11-19",
+      "end": "2026-11-22",
+      "announce": null,
+      "winners": null,
+      "keywords": [
+        "수험표 지참",
+        "성수 플래그십",
+        "스쿱 이벤트"
+      ],
+      "origin": "https://x.com/bbia_official/status/2122882263981723745",
+      "apply": {
+        "url": "https://x.com/bbia_official/status/2122882263981723745"
+      },
+      "listed": "2026-11-20"
+    },
+    {
+      "id": "ev-youngwonhee-bubble",
+      "brand": "영원희",
+      "handle": "@youngwonhee_kr",
+      "platform": "x",
+      "category": "skin",
+      "kind": "gift",
+      "product": "버블팩 1개 (🩵수분진정 / 🩷탄력광채 중 택1) RT 이벤트",
+      "start": "2026-11-17",
+      "end": "2026-11-24",
+      "announce": "2026-11-26",
+      "winners": "5~10명",
+      "keywords": [
+        "팔로우",
+        "RT",
+        "답글"
+      ],
+      "origin": "https://x.com/youngwonhee_kr/status/2122558270347022410",
+      "apply": {
+        "url": "https://x.com/youngwonhee_kr/status/2122558270347022410"
+      },
+      "listed": "2026-11-20"
+    },
+    {
+      "id": "ev-naming-suneung",
+      "brand": "네이밍",
+      "handle": "@naming_cosmetic",
+      "platform": "x",
+      "category": "multi",
+      "kind": "comment",
+      "product": "수능 기념 인용 RT 이벤트 — 네이밍 BEST 메이크업 박스 (수험생 대상)",
+      "start": "2026-11-19",
+      "end": "2026-11-24",
+      "announce": "2026-11-25",
+      "winners": 2,
+      "keywords": [
+        "팔로우",
+        "인용 RT",
+        "수험생 대상"
+      ],
+      "origin": "https://x.com/naming_cosmetic/status/2123371083537551770",
+      "apply": {
+        "url": "https://x.com/naming_cosmetic/status/2123371083537551770"
+      },
+      "listed": "2026-11-20"
+    },
+    {
+      "id": "ev-isoi-sauna-goods",
+      "brand": "아이소이",
+      "handle": "@isoi_official",
+      "platform": "instagram",
+      "category": "multi",
+      "kind": "comment",
+      "product": "장수진 사우나런 굿즈 세트 — 갖고 싶은 굿즈 댓글 추첨 (가방·수건·칫솔·때밀이)",
+      "start": "2026-11-20",
+      "end": "2026-11-25",
+      "announce": "2026-11-26",
+      "winners": 5,
+      "keywords": [
+        "댓글",
+        "갖고 싶은 굿즈"
+      ],
+      "origin": "https://www.instagram.com/p/Df8WU88Tx-E/",
+      "apply": {
+        "url": "https://www.instagram.com/p/Df8WU88Tx-E/"
+      },
+      "listed": "2026-11-20"
+    },
+    {
+      "id": "ev-nuse-quiz",
+      "brand": "누즈",
+      "handle": "@nuse_official",
+      "platform": "x",
+      "category": "skin",
+      "kind": "comment",
+      "product": "리쥬 토닝 선 쿠션 본품 숨은 위치 찾기 인용 이벤트 (색상 랜덤)",
+      "start": "2026-11-19",
+      "end": "2026-11-22",
+      "announce": "2026-11-23",
+      "winners": 1,
+      "keywords": [
+        "팔로우",
+        "인용 RT",
+        "정답 표시"
+      ],
+      "origin": "https://x.com/nuse_official/status/2123372037020471469",
+      "apply": {
+        "url": "https://x.com/nuse_official/status/2123372037020471469"
+      },
+      "listed": "2026-11-21"
+    },
+    {
+      "id": "ev-milktouch-prep-quiz",
+      "brand": "밀크터치",
+      "handle": "@milktouch_skin_official",
+      "platform": "instagram",
+      "category": "skin",
+      "kind": "comment",
+      "product": "아티스트 시크릿 프렙 스킨팩 초성 퀴즈 — 본품 1종 (진정 카밍 / 모공 포어 중 택1)",
+      "start": "2026-11-22",
+      "end": "2026-11-25",
+      "announce": "2026-11-27",
+      "winners": 4,
+      "keywords": [
+        "팔로우 필수",
+        "정답 댓글",
+        "제품 선택",
+        "친구에게 공유"
+      ],
+      "origin": "https://www.instagram.com/p/DgByhiIHdUu/",
+      "apply": {
+        "url": "https://www.instagram.com/p/DgByhiIHdUu/"
+      },
+      "listed": "2026-11-22"
+    },
+    {
+      "id": "ev-huxley-monchichi",
+      "brand": "헉슬리",
+      "handle": "@huxleykorea",
+      "platform": "x",
+      "category": "skin",
+      "kind": "comment",
+      "product": "몬치치 홀리데이 스페셜 기프트 (올리브영 몬치치홀리데이 에디션 전 제품 구성)",
+      "start": "2026-11-23",
+      "end": "2026-11-25",
+      "announce": "2026-11-26",
+      "winners": 2,
+      "keywords": [
+        "팔로우",
+        "좋아요",
+        "위시리스트 댓글"
+      ],
+      "origin": "https://x.com/huxleykorea/status/2124743658629206500",
+      "apply": {
+        "url": "https://x.com/huxleykorea/status/2124743658629206500"
+      },
+      "listed": "2026-11-24"
+    },
+    {
+      "id": "ev-bringgreen-mandoo",
+      "brand": "브링그린",
+      "handle": "@bringgreen_kr",
+      "platform": "x",
+      "category": "skin",
+      "kind": "comment",
+      "product": "안경만두 기대평 EVENT — 안경만두 시딩키트 + 안경만두 한정판 양면 담요 (5명)",
+      "start": "2026-11-23",
+      "end": "2026-11-28",
+      "announce": "2026-12-08",
+      "winners": 5,
+      "keywords": [
+        "해시태그 5종 필수",
+        "기대평 댓글",
+        "X"
+      ],
+      "origin": "https://x.com/bringgreen_kr/status/2124786279137390606",
+      "apply": {
+        "url": "https://x.com/bringgreen_kr/status/2124786279137390606"
+      },
+      "listed": "2026-11-24"
+    },
+    {
+      "id": "ev-hince-glitangel-comment",
+      "brand": "힌스",
+      "handle": "@hince_official",
+      "platform": "instagram",
+      "category": "multi",
+      "kind": "comment",
+      "product": "홀리데이 글릿 엔젤 컬렉션 리미티드 제품 전부 증정 — 갖고 싶은 제품 댓글 (5명)",
+      "start": "2026-11-23",
+      "end": "2026-11-30",
+      "announce": "2026-12-01",
+      "winners": 5,
+      "keywords": [
+        "팔로우+좋아요",
+        "갖고 싶은 제품 댓글",
+        "개별 DM 발표",
+        "국내 거주자"
+      ],
+      "origin": "https://www.instagram.com/hince_official/",
+      "apply": {
+        "url": "https://www.instagram.com/hince_official/"
+      },
+      "listed": "2026-11-25"
+    },
+    {
+      "id": "ev-glyf-glyfcerin-comment",
+      "brand": "글맆",
+      "handle": "@glyfing",
+      "platform": "instagram",
+      "category": "lip",
+      "kind": "comment",
+      "product": "글맆세린 컬러 립 세럼 전 스페셜 PR 패키지 — 사랑 마음 댓글 (5명) · ~11/27 낮 12시",
+      "start": null,
+      "end": "2026-11-27",
+      "announce": "2026-11-27",
+      "winners": 5,
+      "keywords": [
+        "팔로우+좋아요",
+        "글맆세린 사랑 댓글",
+        "개별 DM 발표"
+      ],
+      "origin": "https://www.instagram.com/glyfing/",
+      "apply": {
+        "url": "https://www.instagram.com/glyfing/"
+      },
+      "listed": "2026-11-25"
+    },
+    {
+      "id": "ev-bringgreen-mandoo-ig",
+      "brand": "브링그린",
+      "handle": "@bringgreen_official",
+      "platform": "instagram",
+      "category": "skin",
+      "kind": "comment",
+      "product": "브링그린X산타 안경만두 시딩키트 + 안경만두 담요 — 기대평 댓글 (5명)",
+      "start": "2026-11-23",
+      "end": "2026-11-29",
+      "announce": "2026-12-07",
+      "winners": 5,
+      "keywords": [
+        "브링그린·안경만두 팔로우",
+        "기대평 댓글",
+        "개별 DM 발표",
+        "국내 한정"
+      ],
+      "origin": "https://www.instagram.com/bringgreen_official/",
+      "apply": {
+        "url": "https://www.instagram.com/bringgreen_official/"
+      },
+      "listed": "2026-11-25"
+    },
+    {
+      "id": "ev-naming-haidu-newcolor",
+      "brand": "네이밍",
+      "handle": "@naming_cosmetic",
+      "platform": "x",
+      "category": "lip",
+      "kind": "comment",
+      "product": "하이 듀 NEW 컬러 (뮤티드·유얼·언더톤) 인용 RT 이벤트 — NEW 하이 듀 립 글레이즈 기획세트 1종",
+      "start": "2026-11-27",
+      "end": "2026-11-29",
+      "announce": "2026-11-30",
+      "winners": 3,
+      "keywords": [
+        "팔로우",
+        "인용 RT",
+        "원하는 컬러 남기기"
+      ],
+      "origin": "https://x.com/naming_cosmetic/status/2126203614045889007",
+      "apply": {
+        "url": "https://x.com/naming_cosmetic/status/2126203614045889007"
+      },
+      "listed": "2026-11-27"
+    },
+    {
+      "id": "ev-hince-awards-vote",
+      "brand": "힌스",
+      "handle": "@hince_official",
+      "platform": "x",
+      "category": "lip",
+      "kind": "comment",
+      "product": "올영 어워즈 물먹광(래디언스 밤) 투표 이벤트 — 1위 컬러 본품",
+      "start": "2026-11-27",
+      "end": "2026-11-29",
+      "announce": "2026-11-30",
+      "winners": 2,
+      "keywords": [
+        "팔로우",
+        "RT",
+        "멘션으로 투표"
+      ],
+      "origin": "https://x.com/hince_official/status/2126149028584816745",
+      "apply": {
+        "url": "https://x.com/hince_official/status/2126149028584816745"
+      },
+      "listed": "2026-11-27"
+    },
+    {
+      "id": "ev-toocool-protage-rt",
+      "brand": "투쿨포스쿨",
+      "handle": "@too_cool_md",
+      "platform": "x",
+      "category": "multi",
+      "kind": "gift",
+      "product": "프로타주 펜슬 10호·18호 + 전용 샤프너 — RT+팔로우 이벤트 (도비 픽)",
+      "start": "2026-11-28",
+      "end": "2026-11-30",
+      "announce": null,
+      "winners": 1,
+      "keywords": [
+        "팔로우",
+        "RT"
+      ],
+      "origin": "https://x.com/too_cool_md/status/2126565430156464342",
+      "apply": {
+        "url": "https://x.com/too_cool_md/status/2126565430156464342"
+      },
+      "listed": "2026-11-28"
+    },
+    {
+      "id": "ev-holika-awards-limited",
+      "brand": "홀리카홀리카",
+      "handle": "@holikaholikakr",
+      "platform": "x",
+      "category": "multi",
+      "kind": "gift",
+      "product": "2026 올영 어워즈 MD's PICK 기념 — 어워즈 한정 기획세트 2종(레터 프롬 스프링 & 클래식 포터리, 미출시 습식 블러셔 증정) 팔로우+인용 이벤트",
+      "start": "2026-11-28",
+      "end": "2026-12-04",
+      "announce": "2026-12-04",
+      "winners": 5,
+      "keywords": [
+        "팔로우",
+        "인용 소문내기",
+        "당발 12/4"
+      ],
+      "origin": "https://x.com/holikaholikakr/status/2126511396850717002",
+      "apply": {
+        "url": "https://x.com/holikaholikakr/status/2126511396850717002"
+      },
+      "listed": "2026-11-28"
+    },
+    {
+      "id": "ev-hince-raebam-award",
+      "brand": "힌스",
+      "handle": "@hince_official",
+      "platform": "x",
+      "category": "lip",
+      "kind": "gift",
+      "product": "래디언스 밤 올영 어워즈 수상 기념 — 래디언스 밤 2명 (어워즈 기획세트 중 컬러 택 1), 팔로우+RT+해시태그",
+      "start": "2026-11-29",
+      "end": "2026-12-01",
+      "announce": "2026-12-02",
+      "winners": 2,
+      "keywords": [
+        "팔로우",
+        "RT",
+        "#래밤수상축하해"
+      ],
+      "origin": "https://x.com/hince_official/status/2126843585593057673",
+      "apply": {
+        "url": "https://x.com/hince_official/status/2126843585593057673"
+      },
+      "listed": "2026-11-29"
+    },
+    {
+      "id": "ev-tangleangel-blackcupid",
+      "brand": "탱글엔젤",
+      "handle": "@TANGLEANGEL_KR",
+      "platform": "x",
+      "category": "hair",
+      "kind": "comment",
+      "product": "블랙 큐피드&베이비 홀리데이 세트 10명 — 팔로우+댓글(올영 장바구니 캡처 or 매장 사진), RT 시 확률 UP",
+      "start": "2026-11-29",
+      "end": "2026-12-06",
+      "announce": "2026-12-09",
+      "winners": 10,
+      "keywords": [
+        "팔로우",
+        "댓글 인증",
+        "RT(확률 UP)"
+      ],
+      "origin": "https://x.com/TANGLEANGEL_KR/status/2126847097521701149",
+      "apply": {
+        "url": "https://x.com/TANGLEANGEL_KR/status/2126847097521701149"
+      },
+      "listed": "2026-11-29"
+    },
+    {
+      "id": "ev-dasique-oysale-shadow",
+      "brand": "데이지크",
+      "handle": "@dasiquekr",
+      "platform": "x",
+      "category": "multi",
+      "kind": "gift",
+      "product": "12월 올영세일 기념 — 섀도우 팔레트 어워즈 한정 기획 랜덤 4명, 팔로우+RT",
+      "start": "2026-11-29",
+      "end": "2026-12-01",
+      "announce": "2026-12-02",
+      "winners": 4,
+      "keywords": [
+        "팔로우",
+        "RT",
+        "랜덤 발송"
+      ],
+      "origin": "https://x.com/dasiquekr/status/2126873802386911592",
+      "apply": {
+        "url": "https://x.com/dasiquekr/status/2126873802386911592"
+      },
+      "listed": "2026-11-29"
+    },
+    {
+      "id": "ev-naverbeauty-sityea-rt",
+      "brand": "네이버 뷰티",
+      "handle": "@NAVERBEAUTY",
+      "platform": "x",
+      "category": "multi",
+      "kind": "comment",
+      "product": "시튜에아 뷰티데이 기념 — 에어리 무스 벨벳·글린트 립 글레이즈·클라우드 클레이 중 택1, 제품별 5명(총 15명)",
+      "start": "2026-11-29",
+      "end": "2026-12-05",
+      "announce": "2026-12-08",
+      "winners": 15,
+      "keywords": [
+        "팔로우",
+        "RT",
+        "댓글(희망 제품 필수)",
+        "인용 시 확률 UP"
+      ],
+      "origin": "https://x.com/NAVERBEAUTY/status/2126873794018955328",
+      "apply": {
+        "url": "https://x.com/NAVERBEAUTY/status/2126873794018955328"
+      },
+      "listed": "2026-11-29"
+    },
+    {
+      "id": "ev-anua-eoseongcho-rt",
+      "brand": "아누아",
+      "handle": "@anua_kr",
+      "platform": "x",
+      "category": "skin",
+      "kind": "gift",
+      "product": "어성초 라인 30만원 상당 구성 — 5명, 팔로우+RT",
+      "start": "2026-11-29",
+      "end": "2026-12-07",
+      "announce": "2026-12-07",
+      "winners": 5,
+      "keywords": [
+        "팔로우",
+        "RT",
+        "마감일 미표기·당발 12/07"
+      ],
+      "origin": "https://x.com/anua_kr/status/2126858687407100124",
+      "apply": {
+        "url": "https://x.com/anua_kr/status/2126858687407100124"
+      },
+      "listed": "2026-11-29"
+    },
+    {
+      "id": "ev-skin1004-sunserum-rt",
+      "brand": "스킨1004",
+      "handle": "@SKIN1004_KOR",
+      "platform": "x",
+      "category": "skin",
+      "kind": "gift",
+      "product": "워터핏 선세럼 올영 어워즈 수상 기념 한정 기획 출시 — 선세럼 & 센텔라 앰플 본품 5명, RT",
+      "start": "2026-11-29",
+      "end": "2026-12-03",
+      "announce": "2026-12-03",
+      "winners": 5,
+      "keywords": [
+        "RT",
+        "마감일 미표기·당발 12/03 오후"
+      ],
+      "origin": "https://x.com/SKIN1004_KOR/status/2126895428193128815",
+      "apply": {
+        "url": "https://x.com/SKIN1004_KOR/status/2126895428193128815"
+      },
+      "listed": "2026-11-29"
+    },
+    {
+      "id": "ev-celimax-txa-oy",
+      "brand": "셀리맥스",
+      "handle": "@Celimax_twt",
+      "platform": "x",
+      "category": "skin",
+      "kind": "comment",
+      "product": "올영세일 × TXA 라인 — 코코아 기프트박스 5명(마음+팔로우) + 티 기프트박스 5명(정답 댓글)",
+      "start": "2026-11-29",
+      "end": "2026-12-07",
+      "announce": "2026-12-07",
+      "winners": 10,
+      "keywords": [
+        "좋아요+팔로우",
+        "정답 댓글",
+        "마감일 미표기·당발 12/07"
+      ],
+      "origin": "https://x.com/Celimax_twt/status/2126858686169588123",
+      "apply": {
+        "url": "https://x.com/Celimax_twt/status/2126858686169588123"
+      },
+      "listed": "2026-11-29"
+    },
+    {
+      "id": "ev-mude-dreamhug-rt",
+      "brand": "뮤드",
+      "handle": "@mude_kr",
+      "platform": "x",
+      "category": "multi",
+      "kind": "gift",
+      "product": "드림 허그 블러쉬 NEW 컬러 출시 기념 — 전 컬러 3명, RT+팔로우",
+      "start": "2026-11-28",
+      "end": "2026-12-02",
+      "announce": "2026-12-02",
+      "winners": 3,
+      "keywords": [
+        "RT",
+        "팔로우",
+        "마감일 미표기·당발 12/02"
+      ],
+      "origin": "https://x.com/mude_kr/status/2126599761860182372",
+      "apply": {
+        "url": "https://x.com/mude_kr/status/2126599761860182372"
+      },
+      "listed": "2026-11-29"
+    },
+    {
+      "id": "ev-hanskin-minami-bday",
+      "brand": "한스킨",
+      "handle": "@hanskin_official",
+      "platform": "instagram",
+      "category": "skin",
+      "kind": "comment",
+      "product": "미나미(리센느) 생일 기념 — 핑크볼 광채세럼 + 미나미 포꾸 1종 3명, 팔로우+좋아요+축하 댓글",
+      "start": "2026-11-29",
+      "end": "2026-12-03",
+      "announce": "2026-12-04",
+      "winners": 3,
+      "keywords": [
+        "팔로우",
+        "좋아요",
+        "축하 댓글"
+      ],
+      "origin": "https://www.instagram.com/p/DgShzNjkdA_/",
+      "apply": {
+        "url": "https://www.instagram.com/p/DgShzNjkdA_/"
+      },
+      "listed": "2026-11-29"
+    },
+    {
+      "id": "ev-cnp-ampoule-rt",
+      "brand": "CNP 차앤박",
+      "handle": "@CNP_Laboratory",
+      "platform": "x",
+      "category": "skin",
+      "kind": "comment",
+      "product": "12월 올영세일 기념 베스트 앰플 깜짝 선물 — 프로폴리스/PDRN/TXA 앰플 중 원하는 앰플 추첨, 팔로우+RT+댓글",
+      "start": "2026-11-29",
+      "end": "2026-12-05",
+      "announce": "2026-12-05",
+      "winners": null,
+      "keywords": [
+        "팔로우",
+        "RT",
+        "원하는 앰플 댓글",
+        "인원 미표기"
+      ],
+      "origin": "https://x.com/CNP_Laboratory/status/2126970060388663345",
+      "apply": {
+        "url": "https://x.com/CNP_Laboratory/status/2126970060388663345"
+      },
+      "listed": "2026-11-29"
+    },
+    {
+      "id": "ev-mediheal-pad-doctor",
+      "brand": "메디힐",
+      "handle": "@mediheal_kr",
+      "platform": "x",
+      "category": "skin",
+      "kind": "gift",
+      "product": "마데카소사이드 흔적 패드 나만의 활용법 인용RT — 패드 박사상 1명(상장+1등키트) + 패드 석사상 3명(1등 패드 본품)",
+      "start": "2026-11-29",
+      "end": "2026-12-13",
+      "announce": "2026-12-14",
+      "winners": 4,
+      "keywords": [
+        "팔로우",
+        "인용RT",
+        "필수 해시태그"
+      ],
+      "origin": "https://x.com/mediheal_kr/status/2126919083698638921",
+      "apply": {
+        "url": "https://x.com/mediheal_kr/status/2126919083698638921"
+      },
+      "listed": "2026-11-29"
+    },
+    {
+      "id": "ev-anua-dry-box-rt",
+      "brand": "아누아",
+      "handle": "@anua_kr",
+      "platform": "x",
+      "category": "skin",
+      "kind": "gift",
+      "product": "아누아박스 건성 타입(30만원 상당 PDRN 구성) — 5명, 팔로우+RT",
+      "start": "2026-11-28",
+      "end": "2026-12-04",
+      "announce": "2026-12-04",
+      "winners": 5,
+      "keywords": [
+        "팔로우",
+        "RT",
+        "마감일 미표기·당발 12/04"
+      ],
+      "origin": "https://x.com/anua_kr/status/2126496298971091373",
+      "apply": {
+        "url": "https://x.com/anua_kr/status/2126496298971091373"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "ev-essentera-rt",
+      "brand": "에센테라",
+      "handle": "@essentera_kr",
+      "platform": "x",
+      "category": "hair",
+      "kind": "gift",
+      "product": "브랜드 계정 복구 기념 — 에센테라 탈모 샴푸 5명, 팔로우+RT",
+      "start": "2026-11-30",
+      "end": "2026-12-07",
+      "announce": "2026-12-07",
+      "winners": 5,
+      "keywords": [
+        "팔로우",
+        "RT",
+        "마감일 미표기·당발 12/07 오전"
+      ],
+      "origin": "https://x.com/essentera_kr/status/2127295538668372005",
+      "apply": {
+        "url": "https://x.com/essentera_kr/status/2127295538668372005"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "ev-biodance-advent-day1",
+      "brand": "바이오던스",
+      "handle": "@biodance_korea",
+      "platform": "x",
+      "category": "skin",
+      "kind": "gift",
+      "product": "어드벤트 캘린더 DAY 1 — 올영 어워즈 콜라겐 겔마스크 기획세트 7명, RT+하트",
+      "start": "2026-11-30",
+      "end": "2026-12-04",
+      "announce": null,
+      "winners": 7,
+      "keywords": [
+        "RT",
+        "하트",
+        "당발 12월 둘째 주",
+        "데일리 라운드 진행"
+      ],
+      "origin": "https://x.com/biodance_korea/status/2127190876917268559",
+      "apply": {
+        "url": "https://x.com/biodance_korea/status/2127190876917268559"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "ev-pongdang-oysale",
+      "brand": "퐁당",
+      "handle": "@pongdang_kr",
+      "platform": "x",
+      "category": "skin",
+      "kind": "comment",
+      "product": "올영세일 인기셀러 3종 중 택1 — 3명, RT+제품 선택 댓글",
+      "start": "2026-11-29",
+      "end": "2026-12-07",
+      "announce": "2026-12-07",
+      "winners": 3,
+      "keywords": [
+        "RT",
+        "제품 선택 댓글",
+        "마감일 미표기·당발 12/07"
+      ],
+      "origin": "https://x.com/pongdang_kr/status/2126888889688244375",
+      "apply": {
+        "url": "https://x.com/pongdang_kr/status/2126888889688244375"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "ev-herbloom-combucha-rt",
+      "brand": "허블룸",
+      "handle": "@herbloom_kr",
+      "platform": "x",
+      "category": "skin",
+      "kind": "gift",
+      "product": "12월 올영세일 — 겨울 속건조 필수템 콤부차 세럼 5명, 팔로우+RT",
+      "start": "2026-11-30",
+      "end": "2026-12-03",
+      "announce": "2026-12-04",
+      "winners": 5,
+      "keywords": [
+        "팔로우",
+        "RT",
+        "올영세일"
+      ],
+      "origin": "https://x.com/herbloom_kr/status/2127222067720503767",
+      "apply": {
+        "url": "https://x.com/herbloom_kr/status/2127222067720503767"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "ev-kakaogift-tangleangel",
+      "brand": "탱글엔젤",
+      "handle": "@kakaotalkgift",
+      "platform": "x",
+      "category": "hair",
+      "kind": "gift",
+      "product": "카카오톡 선물하기 × 탱글엔젤 블랙에디션 브러쉬 정품 5명, RT+팔로우",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "announce": "2026-12-07",
+      "winners": 5,
+      "keywords": [
+        "RT",
+        "팔로우",
+        "시즌 한정"
+      ],
+      "origin": "https://x.com/kakaotalkgift/status/2127221073410146806",
+      "apply": {
+        "url": "https://x.com/kakaotalkgift/status/2127221073410146806"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "ev-etude-awards-kit",
+      "brand": "에뛰드",
+      "handle": "@etudeplay",
+      "platform": "x",
+      "category": "multi",
+      "kind": "comment",
+      "product": "2026 올영 어워즈 기념 기획 키트 이벤트 — 에뛰드 BEST 제품 구성 키트 7명, 팔로우+RT+댓글 '2027년도 에뛰드와 함께🩷'",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "announce": "2026-12-07",
+      "winners": 7,
+      "keywords": [
+        "팔로우",
+        "RT",
+        "댓글 '2027년도 에뛰드와 함께🩷'",
+        "국내 주소 한정",
+        "당발 12/7 개별 DM"
+      ],
+      "origin": "https://x.com/etudeplay/status/2127310194585772295",
+      "apply": {
+        "url": "https://x.com/etudeplay/status/2127310194585772295"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "ev-anua-baekmi-box-rt",
+      "brand": "아누아",
+      "handle": "@anua_kr",
+      "platform": "x",
+      "category": "skin",
+      "kind": "gift",
+      "product": "아누아박스 미백 타입(복숭아 라인 + TXA 구성·마스크팩 20장) — 5명, 팔로우+RT",
+      "start": "2026-11-30",
+      "end": "2026-12-08",
+      "announce": "2026-12-08",
+      "winners": 5,
+      "keywords": [
+        "팔로우",
+        "RT",
+        "아누아박스 미백 타입",
+        "마감일 미표기·당발 12/8"
+      ],
+      "origin": "https://x.com/anua_kr/status/2127319432213201118",
+      "apply": {
+        "url": "https://x.com/anua_kr/status/2127319432213201118"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "ev-toun28-unplug-rt",
+      "brand": "톤28",
+      "handle": "@toun28_official",
+      "platform": "x",
+      "category": "skin",
+      "kind": "gift",
+      "product": "언플러그 캠페인 소문내기 — 블루 펩타이드 고체 세럼 1개 10명, 팔로우+RT+맘찍",
+      "start": "2026-11-30",
+      "end": "2026-12-03",
+      "announce": "2026-12-04",
+      "winners": 10,
+      "keywords": [
+        "팔로우",
+        "RT",
+        "맘찍",
+        "당발 12/4 개별 DM"
+      ],
+      "origin": "https://x.com/toun28_official/status/2127334039740969208",
+      "apply": {
+        "url": "https://x.com/toun28_official/status/2127334039740969208"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "ev-growus-damage-shampoo-rt",
+      "brand": "그로우어스",
+      "handle": "@growus_official",
+      "platform": "x",
+      "category": "hair",
+      "kind": "gift",
+      "product": "데미지 테라피 샴푸 5명, RT+팔로우",
+      "start": "2026-11-25",
+      "end": "2026-12-02",
+      "announce": "2026-12-03",
+      "winners": 5,
+      "keywords": [
+        "RT",
+        "팔로우",
+        "당발 12/3 개별 안내"
+      ],
+      "origin": "https://x.com/growus_official/status/2126229224524832852",
+      "apply": {
+        "url": "https://x.com/growus_official/status/2126229224524832852"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "ev-lowlize-airydue-rt",
+      "brand": "로우라이즈",
+      "handle": "@lowlize_kr",
+      "platform": "x",
+      "category": "skin",
+      "kind": "gift",
+      "product": "파우더룸 뷰티어워드 1위 기념 — 에어리 듀 선세럼 60mL 30명, 팔로우+RT(+축하 댓글 시 확률 UP)",
+      "start": "2026-11-27",
+      "end": "2026-12-02",
+      "announce": "2026-12-04",
+      "winners": 30,
+      "keywords": [
+        "팔로우",
+        "RT",
+        "좋아요",
+        "축하 댓글",
+        "당발 12/4 개별 DM"
+      ],
+      "origin": "https://x.com/lowlize_kr/status/2126182197317247022",
+      "apply": {
+        "url": "https://x.com/lowlize_kr/status/2126182197317247022"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "ev-bibiang-holiday-set",
+      "brand": "비비앙",
+      "handle": "@Bibiangofficial",
+      "platform": "x",
+      "category": "fragrance",
+      "kind": "gift",
+      "product": "홀리데이 스페셜 패키지 — 홀리데이 기프트 세트 3명, RT + 카톡 선물하기 '비비앙 핸드크림' 찜 후 캡처 인증 답멘",
+      "start": "2026-11-27",
+      "end": "2026-12-01",
+      "announce": "2026-12-02",
+      "winners": 3,
+      "keywords": [
+        "RT",
+        "선물하기 찜",
+        "캡처 인증 답멘",
+        "구매 불필요"
+      ],
+      "origin": "https://x.com/Bibiangofficial/status/2126180340352078156",
+      "apply": {
+        "url": "https://x.com/Bibiangofficial/status/2126180340352078156"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "ev-bibiang-oysale-rt",
+      "brand": "비비앙",
+      "handle": "@Bibiangofficial",
+      "platform": "x",
+      "category": "fragrance",
+      "kind": "gift",
+      "product": "올영 빅세일 기념 — 비비앙 섬유향수 3명, RT 또는 RT+팔로우",
+      "start": "2026-11-29",
+      "end": "2026-12-05",
+      "announce": "2026-12-07",
+      "winners": 3,
+      "keywords": [
+        "RT",
+        "팔로우",
+        "올영세일"
+      ],
+      "origin": "https://x.com/Bibiangofficial/status/2126858693987750294",
+      "apply": {
+        "url": "https://x.com/Bibiangofficial/status/2126858693987750294"
+      },
+      "listed": "2026-11-30"
+    },
+    {
+      "id": "ev-biodance-advent-day2",
+      "brand": "바이오던스",
+      "handle": "@biodance_korea",
+      "platform": "x",
+      "category": "skin",
+      "kind": "gift",
+      "product": "어드벤트 캘린더 DAY 2 — 올영 어워즈 수상 기념 스페셜 키트(콜라겐 겔마스크 어워즈 한정 기획세트) 3명, RT+하트+멘션",
+      "start": "2026-12-01",
+      "end": "2026-12-04",
+      "announce": null,
+      "winners": 3,
+      "keywords": [
+        "RT",
+        "하트",
+        "멘션 #올영어워즈 #원조겔마스크",
+        "당발 12월 둘째 주 중",
+        "인스타 중복 당첨 불가"
+      ],
+      "origin": "https://x.com/biodance_korea/status/2127553267433456023",
+      "apply": {
+        "url": "https://x.com/biodance_korea/status/2127553267433456023"
+      },
+      "listed": "2026-12-01"
+    },
+    {
+      "id": "ev-celimax-retinal-oy",
+      "brand": "셀리맥스",
+      "handle": "@Celimax_twt",
+      "platform": "x",
+      "category": "skin",
+      "kind": "comment",
+      "product": "올영세일 × 레티날 라인 이벤트 — 랜덤 기프트박스 10명 (마음+팔로우 5명 · 사진 속 레티날 라인 제품 3종 정답 댓글 5명)",
+      "start": "2026-12-01",
+      "end": "2026-12-08",
+      "announce": "2026-12-08",
+      "winners": 10,
+      "keywords": [
+        "마음",
+        "팔로우",
+        "정답 댓글",
+        "당발 12/8(화)",
+        "마감일 미표기·당발 12/8"
+      ],
+      "origin": "https://x.com/Celimax_twt/status/2127639012903100457",
+      "apply": {
+        "url": "https://x.com/Celimax_twt/status/2127639012903100457"
+      },
+      "listed": "2026-12-01"
+    },
+    {
+      "id": "ev-giverny-milchak-oy",
+      "brand": "지베르니",
+      "handle": "@giverny_korea",
+      "platform": "x",
+      "category": "lip",
+      "kind": "comment",
+      "product": "올영세일 밀착 풀세트 기획세트 출시 기념 — 밀착 톤업 베이스 01 밀키프렙 본품 5명 (팔로우 + 기획세트 장바구니 담은 캡처 댓글, RT 시 확률 UP)",
+      "start": "2026-12-01",
+      "end": "2026-12-03",
+      "announce": "2026-12-03",
+      "winners": 5,
+      "keywords": [
+        "팔로우",
+        "장바구니 담기 인증샷 댓글",
+        "RT",
+        "당발 12/3(목) 개별 DM",
+        "마감일 미표기"
+      ],
+      "origin": "https://x.com/giverny_korea/status/2127658933313732681",
+      "apply": {
+        "url": "https://x.com/giverny_korea/status/2127658933313732681"
+      },
+      "listed": "2026-12-01"
+    },
+    {
+      "id": "ev-heartpercent-lipen-oy",
+      "brand": "하트퍼센트",
+      "handle": "@heartpercent_",
+      "platform": "x",
+      "category": "lip",
+      "kind": "comment",
+      "product": "올영세일 립 펜슬 오늘의 특가 — 립 펜슬 기획세트 2종 5명 (팔로우+맘찍+RT+원하는 컬러 답글)",
+      "start": "2026-12-01",
+      "end": "2026-12-03",
+      "announce": "2026-12-04",
+      "winners": 5,
+      "keywords": [
+        "팔로우",
+        "맘찍",
+        "RT",
+        "원하는 컬러 답글",
+        "당발 12/4"
+      ],
+      "origin": "https://x.com/heartpercent_/status/2127551505888854024",
+      "apply": {
+        "url": "https://x.com/heartpercent_/status/2127551505888854024"
+      },
+      "listed": "2026-12-01"
+    },
+    {
+      "id": "ev-anua-blur-balm-rt",
+      "brand": "아누아",
+      "handle": "@anua_kr",
+      "platform": "x",
+      "category": "lip",
+      "kind": "gift",
+      "product": "블러밤 RT 이벤트 — 블러밤 10명 (팔로우+RT)",
+      "start": "2026-12-01",
+      "end": "2026-12-09",
+      "announce": "2026-12-09",
+      "winners": 10,
+      "keywords": [
+        "팔로우",
+        "RT",
+        "당발 12/9(수)",
+        "마감일 미표기·당발 12/9"
+      ],
+      "origin": "https://x.com/anua_kr/status/2127704259894366701",
+      "apply": {
+        "url": "https://x.com/anua_kr/status/2127704259894366701"
+      },
+      "listed": "2026-12-01"
+    },
+    {
+      "id": "ev-editb-ample-bb-cart",
+      "brand": "에딧비",
+      "handle": "@editb_official",
+      "platform": "x",
+      "category": "lip",
+      "kind": "comment",
+      "product": "올영세일 앰플 비비 장바구니 담기 인증 이벤트 — 앰플 비비 기획(본품+토끼퍼프 1매+핑거퍼프 2매) 5명",
+      "start": "2026-12-01",
+      "end": "2026-12-07",
+      "announce": "2026-12-07",
+      "winners": 5,
+      "keywords": [
+        "팔로우",
+        "인용 + 장바구니 캡처 인증",
+        "당발 12/7 개별 연락",
+        "마감일 미표기·당발 12/7"
+      ],
+      "origin": "https://x.com/editb_official/status/2127699994279051673",
+      "apply": {
+        "url": "https://x.com/editb_official/status/2127699994279051673"
+      },
+      "listed": "2026-12-01"
+    },
+    {
+      "id": "ev-youngwonhee-wadiz-sign",
+      "brand": "영원희",
+      "handle": "@youngwonhee_kr",
+      "platform": "x",
+      "category": "skin",
+      "kind": "comment",
+      "product": "와디즈 오픈 알림신청·지지서명 인증 추첨 — 본품 1명 (12/11 와디즈 오픈, 제품 미표기)",
+      "start": "2026-12-01",
+      "end": "2026-12-10",
+      "announce": null,
+      "winners": 1,
+      "keywords": [
+        "와디즈 알림신청",
+        "지지서명",
+        "인증 캡처 답글",
+        "12/10까지",
+        "당발 미표기"
+      ],
+      "origin": "https://x.com/youngwonhee_kr/status/2127701598365495771",
+      "apply": {
+        "url": "https://x.com/youngwonhee_kr/status/2127701598365495771"
+      },
+      "listed": "2026-12-01"
+    },
+    {
+      "id": "ev-biodance-advent-day3",
+      "brand": "바이오던스",
+      "handle": "@biodance_korea",
+      "platform": "x",
+      "category": "skin",
+      "kind": "gift",
+      "product": "어드벤트 캘린더 DAY 3 — 콜라겐 세럼 1+1 리필 기획세트 7명, RT+하트+멘션",
+      "start": "2026-12-02",
+      "end": "2026-12-05",
+      "announce": null,
+      "winners": 7,
+      "keywords": [
+        "RT",
+        "하트",
+        "멘션 #올영세일 #바이오던스 + 최애 콜라겐 제품",
+        "당발 12월 둘째 주 중"
+      ],
+      "origin": "https://x.com/biodance_korea/status/2127915657584955766",
+      "apply": {
+        "url": "https://x.com/biodance_korea/status/2127915657584955766"
+      },
+      "listed": "2026-12-02"
+    },
+    {
+      "id": "ev-tiptoe-migam",
+      "brand": "팁토우",
+      "handle": "@tiptoe_kr",
+      "platform": "x",
+      "category": "lip",
+      "kind": "comment",
+      "product": "천하제일 미감 대회 꾸미기 인증 이벤트 — NEW 블러셔 6종 세트 (신제품 런칭 후 발송) 5명",
+      "start": "2026-12-02",
+      "end": "2026-12-06",
+      "announce": "2026-12-07",
+      "winners": 5,
+      "keywords": [
+        "팔로우 필수",
+        "미감 대회 꾸미기 참여",
+        "인용 RT 인증",
+        "개별 DM 발표"
+      ],
+      "origin": "https://x.com/tiptoe_kr/status/2127961394700222866",
+      "apply": {
+        "url": "https://tiptoe-promo.vercel.app/"
+      },
+      "listed": "2026-12-02"
+    },
+    {
+      "id": "ev-byur-pompompurin",
+      "brand": "바이유어",
+      "handle": "@ByUR_Official",
+      "platform": "x",
+      "category": "multi",
+      "kind": "gift",
+      "product": "바이유어X폼폼푸린 에디션 전 라인업 (각 1종씩 랜덤) — 1명",
+      "start": "2026-11-27",
+      "end": "2026-12-05",
+      "announce": "2026-12-08",
+      "winners": 1,
+      "keywords": [
+        "팔로우 + 맘찍 + 인용",
+        "에디션 출시 홍보",
+        "비공개 계정 제외",
+        "개별 DM 발표"
+      ],
+      "origin": "https://x.com/ByUR_Official/status/2126120031373459733",
+      "apply": {
+        "url": "https://x.com/ByUR_Official/status/2126120031373459733"
+      },
+      "listed": "2026-12-02"
+    },
+    {
+      "id": "ev-hince-raebam-otuk",
+      "brand": "힌스",
+      "handle": "@hince_official",
+      "platform": "x",
+      "category": "lip",
+      "kind": "comment",
+      "product": "래디언스 밤 오특 기념 — 어워즈 기획세트 중 컬러 택 1 (2명)",
+      "start": "2026-12-02",
+      "end": "2026-12-02",
+      "announce": "2026-12-03",
+      "winners": 2,
+      "keywords": [
+        "팔로우 + RT",
+        "원하는 컬러·갖고 싶은 이유 댓글",
+        "개별 DM 발표"
+      ],
+      "origin": "https://x.com/hince_official/status/2127950654647960016",
+      "apply": {
+        "url": "https://x.com/hince_official/status/2127950654647960016"
+      },
+      "listed": "2026-12-02"
+    },
+    {
+      "id": "ev-naming-haidu-otuk",
+      "brand": "네이밍",
+      "handle": "@naming_cosmetic",
+      "platform": "x",
+      "category": "lip",
+      "kind": "comment",
+      "product": "하이 듀 오특 기념 — 하이 듀 글레이즈 기획세트 (컬러 선택) 2명",
+      "start": "2026-12-02",
+      "end": "2026-12-02",
+      "announce": "2026-12-03",
+      "winners": 2,
+      "keywords": [
+        "팔로우 + RT",
+        "멘션에 #하이듀오특",
+        "개별 DM 발표"
+      ],
+      "origin": "https://x.com/naming_cosmetic/status/2127961072611238199",
+      "apply": {
+        "url": "https://x.com/naming_cosmetic/status/2127961072611238199"
+      },
+      "listed": "2026-12-02"
+    },
+    {
+      "id": "ev-laka-twinlip-kakao",
+      "brand": "라카",
+      "handle": "@laka_kr",
+      "platform": "x",
+      "category": "lip",
+      "kind": "comment",
+      "product": "퍼펙트 트윈립 홀리데이 단독 기획 — 퍼펙트 트윈립 911·912 컬러 10명",
+      "start": "2026-12-01",
+      "end": "2026-12-04",
+      "announce": null,
+      "winners": 10,
+      "keywords": [
+        "팔로우 + RT",
+        "카카오 선물하기 찜 캡처 인용",
+        "이름·프로필 가림"
+      ],
+      "origin": "https://x.com/laka_kr/status/2127737054281044114",
+      "apply": {
+        "url": "https://x.com/laka_kr/status/2127737054281044114"
+      },
+      "listed": "2026-12-02"
+    },
+    {
+      "id": "ev-clio-awards-seedkit",
+      "brand": "클리오",
+      "handle": "@official_CLIO",
+      "platform": "x",
+      "category": "multi",
+      "kind": "comment",
+      "product": "올영 어워즈 7년 연속 수상 기념 — 어워즈 시딩키트 3명",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "announce": "2026-12-08",
+      "winners": 3,
+      "keywords": [
+        "팔로우 + RT",
+        "댓글에 나의 클리오 정착템",
+        "#돌고돌아클리오 필수"
+      ],
+      "origin": "https://x.com/official_CLIO/status/2127326792331440265",
+      "apply": {
+        "url": "https://x.com/official_CLIO/status/2127326792331440265"
+      },
+      "listed": "2026-12-02"
+    },
+    {
+      "id": "ev-fwee-gloss-award",
+      "brand": "퓌",
+      "handle": "@fwee_makeup",
+      "platform": "x",
+      "category": "lip",
+      "kind": "comment",
+      "product": "3D 볼류밍 글로스 올영 어워즈 MD's PICK 수상 기념 — 윈터 바닐라 기획 (로즈 코코아 글로스·컬러 선택) 3명",
+      "start": "2026-11-30",
+      "end": "2026-12-03",
+      "announce": "2026-12-03",
+      "winners": 3,
+      "keywords": [
+        "RT + 댓글",
+        "축하 한 마디",
+        "당발 12/3"
+      ],
+      "origin": "https://x.com/fwee_makeup/status/2127281474898387305",
+      "apply": {
+        "url": "https://x.com/fwee_makeup/status/2127281474898387305"
+      },
+      "listed": "2026-12-02"
+    },
+    {
+      "id": "ev-cosnori-lash-award",
+      "brand": "코스노리",
+      "handle": "@cosnori",
+      "platform": "x",
+      "category": "skin",
+      "kind": "gift",
+      "product": "속눈썹 영양제 올영 어워즈 수상 기념 — 아이래쉬 세럼 EX 기획세트 3명",
+      "start": "2026-11-30",
+      "end": "2026-12-04",
+      "announce": "2026-12-04",
+      "winners": 3,
+      "keywords": [
+        "RT + 팔로우",
+        "추첨 3명",
+        "타래에서 당발"
+      ],
+      "origin": "https://x.com/cosnori/status/2127266373994746042",
+      "apply": {
+        "url": "https://x.com/cosnori/status/2127266373994746042"
+      },
+      "listed": "2026-12-02"
+    },
+    {
+      "id": "ev-aestura-atobarrier",
+      "brand": "에스트라",
+      "handle": "@aesturaofficial",
+      "platform": "x",
+      "category": "skin",
+      "kind": "comment",
+      "product": "아토베리어365 크림·하이드로 수딩크림·로션 중 택 1종 — 5명",
+      "start": "2026-11-30",
+      "end": "2026-12-04",
+      "announce": "2026-12-04",
+      "winners": 5,
+      "keywords": [
+        "팔로우 + 답글/인용",
+        "써보고 싶은 아토베리어 제품",
+        "개별 DM 발표"
+      ],
+      "origin": "https://x.com/aesturaofficial/status/2127304047862678009",
+      "apply": {
+        "url": "https://x.com/aesturaofficial/status/2127304047862678009"
+      },
+      "listed": "2026-12-02"
+    },
+    {
+      "id": "ev-cosnori-lash-award-2nd",
+      "brand": "코스노리",
+      "handle": "@cosnori",
+      "platform": "x",
+      "category": "skin",
+      "kind": "comment",
+      "product": "아이래쉬 세럼 올영 어워즈 5회 수상 기념 2차 — 아이래쉬 세럼 프리미엄 EX 한정기획 5명",
+      "start": "2026-12-02",
+      "end": "2026-12-07",
+      "announce": "2026-12-07",
+      "winners": 5,
+      "keywords": [
+        "팔로우 + 인용",
+        "어워즈 수상 축하 인용",
+        "개별 DM 발표"
+      ],
+      "origin": "https://x.com/cosnori/status/2127991151378469227",
+      "apply": {
+        "url": "https://x.com/cosnori/status/2127991151378469227"
+      },
+      "listed": "2026-12-02"
+    },
+    {
+      "id": "ev-cetaphil-note",
+      "brand": "세타필",
+      "handle": "@Cetaphil_Korea",
+      "platform": "x",
+      "category": "skin",
+      "kind": "comment",
+      "product": "세타필 활용 노트 OPEN — 모이스춰라이징 로션 1L 어워즈 한정기획 3명",
+      "start": "2026-12-02",
+      "end": "2026-12-06",
+      "announce": "2026-12-07",
+      "winners": 3,
+      "keywords": [
+        "팔로우 + RT",
+        "나만의 세타필 활용법 댓글",
+        "개별 DM 발표"
+      ],
+      "origin": "https://x.com/Cetaphil_Korea/status/2128016089678516400",
+      "apply": {
+        "url": "https://x.com/Cetaphil_Korea/status/2128016089678516400"
+      },
+      "listed": "2026-12-02"
+    },
+    {
+      "id": "ev-thelab-oy-giftcard",
+      "brand": "더랩바이블랑두",
+      "handle": "@thelab_official",
+      "platform": "x",
+      "category": "multi",
+      "kind": "comment",
+      "product": "12월 올영세일 딥토너 초성 퀴즈 — 올리브영 기프트카드 1만원권 15명",
+      "start": "2026-12-02",
+      "end": "2026-12-04",
+      "announce": "2026-12-04",
+      "winners": 15,
+      "keywords": [
+        "팔로우 + RT",
+        "답멘으로 초성 정답(ㄷㅌㄴ)",
+        "당발 12/4 오후 5시"
+      ],
+      "origin": "https://x.com/thelab_official/status/2127946037105152386",
+      "apply": {
+        "url": "https://x.com/thelab_official/status/2127946037105152386"
+      },
+      "listed": "2026-12-02"
+    },
+    {
+      "id": "ev-chwi-xmas-snowball",
+      "brand": "취",
+      "handle": "@ChwiSeoul",
+      "platform": "x",
+      "category": "fragrance",
+      "kind": "gift",
+      "product": "취 크리스마스 스노우볼 에디션 — 핸드크림 + 보자기 선물 포장 + 스노우볼 오너먼트 카드 3명",
+      "start": "2026-12-02",
+      "end": "2026-12-08",
+      "announce": null,
+      "winners": 3,
+      "keywords": [
+        "팔로우 + RT",
+        "비공개 계정 제외",
+        "당첨 발표일 미표기"
+      ],
+      "origin": "https://x.com/ChwiSeoul/status/2127945856330416506",
+      "apply": {
+        "url": "https://x.com/ChwiSeoul/status/2127945856330416506"
+      },
+      "listed": "2026-12-02"
+    },
+    {
+      "id": "ev-anua-warmtone-color-rt",
+      "brand": "아누아",
+      "handle": "@anua_kr",
+      "platform": "x",
+      "category": "lip",
+      "kind": "gift",
+      "product": "웜톤 색조 이벤트 — 글로우밤 + 결쿠션 전컬러 + 웜톤 립 조합 5명, 팔로우+RT",
+      "start": "2026-12-02",
+      "end": "2026-12-10",
+      "announce": "2026-12-10",
+      "winners": 5,
+      "keywords": [
+        "팔로우",
+        "RT",
+        "#웜톤",
+        "마감일 미표기·당발 12/10"
+      ],
+      "origin": "https://x.com/anua_kr/status/2128029536088625533",
+      "apply": {
+        "url": "https://x.com/anua_kr/status/2128029536088625533"
+      },
+      "listed": "2026-12-02"
+    },
+    {
+      "id": "ev-romand-beargrape-award-rt",
+      "brand": "롬앤",
+      "handle": "@romand_kr",
+      "platform": "x",
+      "category": "lip",
+      "kind": "comment",
+      "product": "올영 어워즈 기획 — 베어 그레이프 어워즈 기획(본품 사이즈 리퀴드 치크 기획세트) 5명, RT+멘션",
+      "start": "2026-12-02",
+      "end": "2026-12-09",
+      "announce": "2026-12-09",
+      "winners": 5,
+      "keywords": [
+        "RT",
+        "#멘션으로 베어 그레이프 외치기",
+        "발표 12/9(수)"
+      ],
+      "origin": "https://x.com/romand_kr/status/2128060448667021618",
+      "apply": {
+        "url": "https://x.com/romand_kr/status/2128060448667021618"
+      },
+      "listed": "2026-12-02"
+    },
+    {
+      "id": "ev-abib-hyaluronic-rt",
+      "brand": "아비브",
+      "handle": "@Abib_official",
+      "platform": "x",
+      "category": "skin",
+      "kind": "gift",
+      "product": "히알루로닉 붐 세럼 RT 이벤트 — 10명, 팔로우+RT",
+      "start": "2026-12-02",
+      "end": "2026-12-06",
+      "announce": "2026-12-07",
+      "winners": 10,
+      "keywords": [
+        "팔로우",
+        "RT",
+        "게시 16:10(16시 회차 경계 누락분)",
+        "당발 12/7 개별 DM"
+      ],
+      "origin": "https://x.com/Abib_official/status/2128023924747407592",
+      "apply": {
+        "url": "https://x.com/Abib_official/status/2128023924747407592"
+      },
+      "listed": "2026-12-02"
+    },
+    {
+      "id": "ev-biodance-advent-day4",
+      "brand": "바이오던스",
+      "handle": "@biodance_korea",
+      "platform": "x",
+      "category": "skin",
+      "kind": "gift",
+      "product": "어드벤트 캘린더 DAY 4 — 리얼 딥 마스크 7+1매 기획세트(콜라겐/세라놀/씨켈프/비타 중 랜덤) 7명, RT+하트+멘션",
+      "start": "2026-12-03",
+      "end": "2026-12-06",
+      "announce": null,
+      "winners": 7,
+      "keywords": [
+        "RT",
+        "하트",
+        "멘션 #올영세일 #바이오던스 + 최애 겔 마스크",
+        "당발 12월 둘째 주 중"
+      ],
+      "origin": "https://x.com/biodance_korea/status/2128278043651170646",
+      "apply": {
+        "url": "https://x.com/biodance_korea/status/2128278043651170646"
+      },
+      "listed": "2026-12-03"
+    },
+    {
+      "id": "ev-afterblow-monchichi-hairmist",
+      "brand": "애프터블로우",
+      "handle": "@afterblow_kr",
+      "platform": "x",
+      "category": "hair",
+      "kind": "gift",
+      "product": "헤어 퍼퓸 미스트 이벤트 — 몬치치 헤어 퍼퓸 미스트(랜덤) 3명, 팔로우+RT+맘찍",
+      "start": "2026-12-03",
+      "end": "2026-12-10",
+      "announce": "2026-12-10",
+      "winners": 3,
+      "keywords": [
+        "팔로우",
+        "RT",
+        "맘찍",
+        "마감일 미표기·당발 12/10 개인 쪽지"
+      ],
+      "origin": "https://x.com/afterblow_kr/status/2128303409518510165",
+      "apply": {
+        "url": "https://x.com/afterblow_kr/status/2128303409518510165"
+      },
+      "listed": "2026-12-03"
+    },
+    {
+      "id": "ev-fwee-oy-live-quotert",
+      "brand": "퓌",
+      "handle": "@fwee_makeup",
+      "platform": "x",
+      "category": "multi",
+      "kind": "gift",
+      "product": "올영 오특·밤 10시 라이브 인용RT 이벤트 — 라이브 제품 중 원하는 1가지 3명, 인용RT",
+      "start": "2026-12-03",
+      "end": "2026-12-03",
+      "announce": null,
+      "winners": 3,
+      "keywords": [
+        "인용 RT",
+        "라이브 제품 중 택1",
+        "당일 오특·라이브 한정(마감·당발일 미표기)"
+      ],
+      "origin": "https://x.com/fwee_makeup/status/2128293147709174110",
+      "apply": {
+        "url": "https://x.com/fwee_makeup/status/2128293147709174110"
+      },
+      "listed": "2026-12-03"
+    }
+  ]
 }
