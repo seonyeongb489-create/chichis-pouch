@@ -2123,6 +2123,30 @@
         "url": "https://curesona-capsule-game.pages.dev"
       },
       "listed": "2026-12-03"
+    },
+    {
+      "id": "ev-anua-cooltone-color-rt",
+      "brand": "아누아",
+      "handle": "@anua_kr",
+      "platform": "x",
+      "category": "lip",
+      "kind": "gift",
+      "product": "쿨톤 색조 이벤트 — 쿨톤박스(쿨톤 립 조합) 5명, 팔로우+RT",
+      "start": "2026-12-03",
+      "end": "2026-12-11",
+      "announce": "2026-12-11",
+      "winners": 5,
+      "keywords": [
+        "팔로우",
+        "RT",
+        "#쿨톤",
+        "마감일 미표기·당발 12/11"
+      ],
+      "origin": "https://x.com/anua_kr/status/2128402296866562439",
+      "apply": {
+        "url": "https://x.com/anua_kr/status/2128402296866562439"
+      },
+      "listed": "2026-12-03"
     }
   ]
 }
