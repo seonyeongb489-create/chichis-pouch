@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "items": [
     {
       "id": "sbedt-greentomato",
@@ -23,28 +23,6 @@
         "url": "https://forms.gle/jGkrWe84BVoSKJtF8"
       },
       "listed": "2026-11-23"
-    },
-    {
-      "id": "dweather-allweather",
-      "brand": "디웨더",
-      "handle": "",
-      "platform": "glowpick",
-      "category": "skin",
-      "product": "'올 웨더 에센셜 키트' 샘플링 (레스쿠쿨 아이시 크림 10ml + 레스큐리프 스팀 크림 10ml + 문듀 리커버리 밤 10g + 레스큐리프 블루 레인 드롭 20ml + 키링)",
-      "start": "2026-11-24",
-      "end": "2026-12-01",
-      "announce": "2026-11-30",
-      "winners": 500,
-      "keywords": [
-        "회원 누구나 응모",
-        "기대평 댓글",
-        "샘플링 500명"
-      ],
-      "origin": "https://www.glowpick.com/events/15429",
-      "apply": {
-        "url": "https://www.glowpick.com/events/15429"
-      },
-      "listed": "2026-11-24"
     },
     {
       "id": "glowpick-15435",
@@ -157,30 +135,6 @@
       "listed": "2026-11-26"
     },
     {
-      "id": "tfit-best4-200",
-      "brand": "티핏",
-      "handle": "@TFIT_KR",
-      "platform": "x",
-      "category": "multi",
-      "product": "티핏 베스트 4종 중 원하는 1종 — 체험단 200명 대모집",
-      "start": "2026-11-26",
-      "end": "2026-12-01",
-      "announce": "2026-12-02",
-      "winners": 200,
-      "keywords": [
-        "팔로우",
-        "인용(제품 1종+한마디)",
-        "구글폼 필수",
-        "발송 12/4",
-        "X 리뷰 12/18까지"
-      ],
-      "origin": "https://x.com/TFIT_KR/status/2125786653130371150",
-      "apply": {
-        "url": "https://forms.gle/zUEtVBtRdnnQcuLu7"
-      },
-      "listed": "2026-11-26"
-    },
-    {
       "id": "glowpick-15441",
       "brand": "네시픽",
       "handle": null,
@@ -247,30 +201,6 @@
         "url": "https://www.glowpick.com/events/15444"
       },
       "listed": "2026-11-27"
-    },
-    {
-      "id": "dalba-truffle-patch-curator",
-      "brand": "달바",
-      "handle": "",
-      "platform": "powderroom",
-      "category": "skin",
-      "product": "시그니처 화이트 트러플 10% 모공 앤 주름 와이드 엠보 패치 (올리브영 큐레이터 · 카페·블로그 후기)",
-      "start": "2026-11-28",
-      "end": "2026-12-01",
-      "announce": "2026-12-03",
-      "winners": 100,
-      "keywords": [
-        "파우더룸 응모",
-        "올영 큐레이터 링크",
-        "카페·블로그 후기",
-        "미션 12/07~12/12",
-        "우수 후기 10명"
-      ],
-      "origin": "https://www.powderroom.co.kr/event/87912355",
-      "apply": {
-        "url": "https://www.powderroom.co.kr/event/87912355"
-      },
-      "listed": "2026-11-28"
     },
     {
       "id": "bbia-overglaze-yearend-x",
@@ -459,6 +389,106 @@
         "url": "https://forms.gle/KjSE5QTJJpmcL8"
       },
       "listed": "2026-12-03"
+    },
+    {
+      "id": "glowpick-15456",
+      "brand": "에스쁘아",
+      "handle": null,
+      "platform": "glowpick",
+      "category": "lip",
+      "product": "더마 커버 블레미쉬 밤 [SPF50+/PA++++] (3호 피치 아이보리·10호 애쉬 아이보리 기획 / 5호 말차) — 인스타그램 리뷰어 20명",
+      "start": "2026-12-04",
+      "end": "2026-12-09",
+      "announce": "2026-12-08",
+      "winners": 20,
+      "keywords": [
+        "인스타그램",
+        "이용자 누구나 참여 가능",
+        "사진 3장↑(제형·사용 컷)",
+        "텍스트 리뷰 필수",
+        "게시글 3개월 유지",
+        "리뷰 마감 12/15",
+        "해시태그 #광고 #글로우픽체험단 #글로리그램"
+      ],
+      "origin": "https://www.glowpick.com/events/15456",
+      "apply": {
+        "url": "https://www.glowpick.com/events/15456"
+      },
+      "listed": "2026-12-04"
+    },
+    {
+      "id": "glowpick-15457",
+      "brand": "보나메두사",
+      "handle": null,
+      "platform": "glowpick",
+      "category": "lip",
+      "product": "립 웨이브 딜리트 & 립 웨이브 딜리트 [컬러] 소프트레드 (1인 2종) — 인스타그램 리뷰어 20명",
+      "start": "2026-12-04",
+      "end": "2026-12-09",
+      "announce": "2026-12-08",
+      "winners": 20,
+      "keywords": [
+        "인스타그램",
+        "이용자 누구나 참여 가능",
+        "사진 3장↑(제형·사용 컷)",
+        "텍스트 리뷰 필수",
+        "게시글 3개월 유지",
+        "리뷰 마감 12/15",
+        "해시태그 #광고 #글로우픽체험단 #보나메두사"
+      ],
+      "origin": "https://www.glowpick.com/events/15457",
+      "apply": {
+        "url": "https://www.glowpick.com/events/15457"
+      },
+      "listed": "2026-12-04"
+    },
+    {
+      "id": "glowpick-15459",
+      "brand": "시아베리어",
+      "handle": null,
+      "platform": "glowpick",
+      "category": "skin",
+      "product": "바이오 리페어 앰플 45ml (40,000원) — 엑스 리뷰어 10명",
+      "start": "2026-12-04",
+      "end": "2026-12-09",
+      "announce": "2026-12-08",
+      "winners": 10,
+      "keywords": [
+        "엑스(X)",
+        "이용자 누구나 참여 가능",
+        "사진 3장↑(제형·사용 컷)",
+        "텍스트 리뷰 필수",
+        "게시글 3개월 유지",
+        "리뷰 마감 12/15",
+        "해시태그 #광고 #글로우픽X체험단 #뿌리는앰플팩"
+      ],
+      "origin": "https://www.glowpick.com/events/15459",
+      "apply": {
+        "url": "https://www.glowpick.com/events/15459"
+      },
+      "listed": "2026-12-04"
+    },
+    {
+      "id": "powderroom-lowrise-airydue-sunserum-40",
+      "brand": "로우라이즈",
+      "handle": "",
+      "platform": "powderroom",
+      "category": "skin",
+      "product": "에어리 듀 선세럼 — 인스타그램 릴스 체험단 40명",
+      "start": "2026-12-04",
+      "end": "2026-12-07",
+      "announce": "2026-12-09",
+      "winners": 40,
+      "keywords": [
+        "파우더룸 응모",
+        "인스타 릴스",
+        "미션 12/13~12/18"
+      ],
+      "origin": "https://www.powderroom.co.kr/event/87912362",
+      "apply": {
+        "url": "https://www.powderroom.co.kr/event/87912362"
+      },
+      "listed": "2026-12-04"
     }
   ],
   "events": [
@@ -2147,6 +2177,56 @@
         "url": "https://x.com/anua_kr/status/2128402296866562439"
       },
       "listed": "2026-12-03"
+    },
+    {
+      "id": "ev-biodance-advent-day5",
+      "brand": "바이오던스",
+      "handle": "@biodance_korea",
+      "platform": "x",
+      "category": "skin",
+      "kind": "gift",
+      "product": "어드벤트 캘린더 DAY 5 — PDRN 캡슐 크림 + 겔 마스크 4매입 7명 (캐비어 PDRN 겔 마스크 올영세일 특가 안내)",
+      "start": "2026-12-04",
+      "end": "2026-12-06",
+      "announce": null,
+      "winners": 7,
+      "keywords": [
+        "RT",
+        "하트",
+        "멘션에 #올영세일 #바이오던스 + 최애 PDRN 제품",
+        "당발 12월 둘째 주 중",
+        "마지막 어드벤트 캘린더"
+      ],
+      "origin": "https://x.com/biodance_korea/status/2128640429260476718",
+      "apply": {
+        "url": "https://x.com/biodance_korea/status/2128640429260476718"
+      },
+      "listed": "2026-12-04"
+    },
+    {
+      "id": "ev-laneige-awards-lipsleep",
+      "brand": "라네즈",
+      "handle": "@Laneige_kr",
+      "platform": "x",
+      "category": "lip",
+      "kind": "comment",
+      "product": "립 슬리핑 마스크 어워즈 한정 기획세트 100명 (2026 올리브영 어워즈 립케어 부문 3위 기념)",
+      "start": "2026-12-04",
+      "end": "2026-12-06",
+      "announce": "2026-12-07",
+      "winners": 100,
+      "keywords": [
+        "팔로우",
+        "RT",
+        "해시태그 #라네즈올영어워즈 #립슬리핑마스크축하해 + 축하 댓글",
+        "신청서 작성(아모레퍼시픽 이벤트서베이)",
+        "당발 12/7 개별 DM"
+      ],
+      "origin": "https://x.com/Laneige_kr/status/2128670624411160758",
+      "apply": {
+        "url": "https://x.com/Laneige_kr/status/2128670624411160758"
+      },
+      "listed": "2026-12-04"
     }
   ]
 }
