@@ -2227,6 +2227,99 @@
         "url": "https://x.com/Laneige_kr/status/2128670624411160758"
       },
       "listed": "2026-12-04"
+    },
+    {
+      "id": "ev-hwarang-yuja-lipset-rt",
+      "brand": "화랑품",
+      "handle": "@hwarangs_kr",
+      "platform": "x",
+      "category": "lip",
+      "kind": "gift",
+      "product": "유자 립 볼류마이저 글로우픽 어워즈 립마스크 부문 3위 기념 — 유자 세트 10명 (RT만)",
+      "start": "2026-12-04",
+      "end": "2026-12-10",
+      "announce": "2026-12-10",
+      "winners": 10,
+      "keywords": [
+        "RT",
+        "응모 마감일 미표기·당발 12/10"
+      ],
+      "origin": "https://x.com/hwarangs_kr/status/2128715928728691042",
+      "apply": {
+        "url": "https://x.com/hwarangs_kr/status/2128715928728691042"
+      },
+      "listed": "2026-12-04"
+    },
+    {
+      "id": "ev-cosnori-panthenol-rt",
+      "brand": "코스노리",
+      "handle": "@cosnori",
+      "platform": "x",
+      "category": "skin",
+      "kind": "gift",
+      "product": "판테놀 맛집 이벤트 — 판테놀 토너·앰플·에멀전·크림 전부 1명 (팔로우+RT)",
+      "start": "2026-12-04",
+      "end": "2026-12-07",
+      "announce": "2026-12-07",
+      "winners": 1,
+      "keywords": [
+        "팔로우",
+        "RT",
+        "응모 마감일 미표기·당발 12/7 타래"
+      ],
+      "origin": "https://x.com/cosnori/status/2128715927202181513",
+      "apply": {
+        "url": "https://x.com/cosnori/status/2128715927202181513"
+      },
+      "listed": "2026-12-04"
+    },
+    {
+      "id": "ev-wellica-yzone-set-rt",
+      "brand": "웰리카",
+      "handle": "@wellicaofficial",
+      "platform": "x",
+      "category": "hair",
+      "kind": "gift",
+      "product": "Y존 케어 2종 선물세트(이너클렌저·이너퍼퓸) 3명 (팔로우+RT)",
+      "start": "2026-12-04",
+      "end": "2026-12-10",
+      "announce": "2026-12-10",
+      "winners": 3,
+      "keywords": [
+        "팔로우",
+        "RT",
+        "응모 마감일 미표기·당발 12/10"
+      ],
+      "origin": "https://x.com/wellicaofficial/status/2128735322460877307",
+      "apply": {
+        "url": "https://x.com/wellicaofficial/status/2128735322460877307"
+      },
+      "listed": "2026-12-04"
+    },
+    {
+      "id": "ev-heartpercent-geliner-rt",
+      "brand": "하트퍼센트",
+      "handle": "@heartpercent_",
+      "platform": "x",
+      "category": "lip",
+      "kind": "comment",
+      "product": "젤 아이라이너 펜슬 신규 컬러 19 블룸 피치·20 블룸 로즈 2종 — 5명 (팔로우+맘찍+RT+답글)",
+      "start": "2026-12-03",
+      "end": "2026-12-06",
+      "announce": "2026-12-08",
+      "winners": 5,
+      "keywords": [
+        "팔로우",
+        "맘찍",
+        "RT",
+        "답글 '하트퍼센트 젤 아라 나에게로'",
+        "당발 12/8"
+      ],
+      "origin": "https://x.com/heartpercent_/status/2128406465853665380",
+      "apply": {
+        "url": "https://x.com/heartpercent_/status/2128406465853665380"
+      },
+      "listed": "2026-12-04"
     }
   ]
 }
