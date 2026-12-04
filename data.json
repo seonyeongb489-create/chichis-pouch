@@ -489,6 +489,30 @@
         "url": "https://www.powderroom.co.kr/event/87912362"
       },
       "listed": "2026-12-04"
+    },
+    {
+      "id": "nuse-salmonpink-cushion-100",
+      "brand": "누즈",
+      "handle": "@nuse_official",
+      "platform": "x",
+      "category": "lip",
+      "product": "리쥬 토닝 선 쿠션 NEW 컬러 #연어핑크(미출시) — 샘플 체험단 100인 (본품 동일 용량 샘플 + 리뷰 작성 시 본품 1개 추가)",
+      "start": "2026-12-04",
+      "end": "2026-12-07",
+      "announce": "2026-12-08",
+      "winners": 100,
+      "keywords": [
+        "구글폼 신청",
+        "신청 ~12/7(월)",
+        "발표 12/8 개별 문자",
+        "본품 동일 용량 샘플",
+        "리뷰 시 본품 1개 추가"
+      ],
+      "origin": "https://x.com/nuse_official/status/2128777602903192023",
+      "apply": {
+        "url": "https://forms.gle/46Z8aAXApC3itY"
+      },
+      "listed": "2026-12-04"
     }
   ],
   "events": [
@@ -2318,6 +2342,128 @@
       "origin": "https://x.com/heartpercent_/status/2128406465853665380",
       "apply": {
         "url": "https://x.com/heartpercent_/status/2128406465853665380"
+      },
+      "listed": "2026-12-04"
+    },
+    {
+      "id": "ev-dottz-ankyungmandu-collab",
+      "brand": "닷츠",
+      "handle": "@DOTTZ_official",
+      "platform": "x",
+      "category": "lip",
+      "kind": "gift",
+      "product": "닷츠 × 안경만두 콜라보 — 5명 (RT / 좋아요·인용하면 당첨 확률 UP, 에이블리 12/7 출시)",
+      "start": "2026-12-04",
+      "end": "2026-12-20",
+      "announce": "2026-12-21",
+      "winners": 5,
+      "keywords": [
+        "RT",
+        "좋아요",
+        "인용",
+        "기간 12/04~12/20",
+        "발표 12/21"
+      ],
+      "origin": "https://x.com/DOTTZ_official/status/2128776329344815254",
+      "apply": {
+        "url": "https://x.com/DOTTZ_official/status/2128776329344815254"
+      },
+      "listed": "2026-12-04"
+    },
+    {
+      "id": "ev-peripera-awards-seedkit",
+      "brand": "페리페라",
+      "handle": "@periperakr",
+      "platform": "x",
+      "category": "lip",
+      "kind": "comment",
+      "product": "2026 어워즈 시딩키트 — 3명 (팔로우 + 인용으로 02 쩡신차렷·03 말랑물복·09 맘찍로즈 중 판매 1위 틴트 예상 남기기)",
+      "start": "2026-12-04",
+      "end": "2026-12-06",
+      "announce": null,
+      "winners": 3,
+      "keywords": [
+        "팔로우",
+        "인용",
+        "참여 기간 12/4~12/6",
+        "당발 DM(날짜 미표기)"
+      ],
+      "origin": "https://x.com/periperakr/status/2128772510766534726",
+      "apply": {
+        "url": "https://x.com/periperakr/status/2128772510766534726"
+      },
+      "listed": "2026-12-04"
+    },
+    {
+      "id": "ev-beplain-mungdufoam-award",
+      "brand": "비플레인",
+      "handle": "@beplain_KOREA",
+      "platform": "x",
+      "category": "skin",
+      "kind": "gift",
+      "product": "녹두폼 올리브영 어워즈 기획세트 — 5명 (팔로우+RT, 클렌징 부문 1위 기념)",
+      "start": "2026-12-04",
+      "end": "2026-12-09",
+      "announce": "2026-12-09",
+      "winners": 5,
+      "keywords": [
+        "팔로우",
+        "RT",
+        "당첨자 발표 12/9(수)",
+        "응모 마감일 미표기·당발 12/9"
+      ],
+      "origin": "https://x.com/beplain_KOREA/status/2128770890330788039",
+      "apply": {
+        "url": "https://x.com/beplain_KOREA/status/2128770890330788039"
+      },
+      "listed": "2026-12-04"
+    },
+    {
+      "id": "ev-numbuzin-oylive-quotert",
+      "brand": "넘버즈인",
+      "handle": "@numbuzin",
+      "platform": "x",
+      "category": "skin",
+      "kind": "comment",
+      "product": "12/5(토) 12시 올영라이브 소식 인용RT — 원하는 넘버즈인 제품 1종 3명",
+      "start": "2026-12-04",
+      "end": "2026-12-05",
+      "announce": null,
+      "winners": 3,
+      "keywords": [
+        "인용RT",
+        "팔로우 조건 없음",
+        "라이브 12/5 12:00~13:00",
+        "마감·당발일 미표기(라이브 당일 12/5로 둠)"
+      ],
+      "origin": "https://x.com/numbuzin/status/2128821588246331514",
+      "apply": {
+        "url": "https://x.com/numbuzin/status/2128821588246331514"
+      },
+      "listed": "2026-12-04"
+    },
+    {
+      "id": "ev-bewants-winter-rt",
+      "brand": "비원츠",
+      "handle": "@bewants_offcl",
+      "platform": "x",
+      "category": "skin",
+      "kind": "gift",
+      "product": "히터·강바람에 예민해진 피부용 제품(이미지상 펩타이드X 아이세럼 스틱·쿨링 버블마스크) — 10명 (팔로우+RT+마음)",
+      "start": "2026-12-04",
+      "end": "2026-12-10",
+      "announce": "2026-12-11",
+      "winners": 10,
+      "keywords": [
+        "팔로우",
+        "RT",
+        "마음",
+        "참여기간 12.4~12.10",
+        "발표 12.11"
+      ],
+      "origin": "https://x.com/bewants_offcl/status/2128702956409356514",
+      "apply": {
+        "url": "https://x.com/bewants_offcl/status/2128702956409356514"
       },
       "listed": "2026-12-04"
     }
