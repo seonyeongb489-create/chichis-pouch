@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "items": [
     {
       "id": "sbedt-greentomato",
@@ -133,74 +133,6 @@
         "url": "https://www.glowpick.com/events/15439"
       },
       "listed": "2026-11-26"
-    },
-    {
-      "id": "glowpick-15441",
-      "brand": "네시픽",
-      "handle": null,
-      "platform": "glowpick",
-      "category": "skin",
-      "product": "라이스 펩타 콜라겐 글로우 버블 토너 100ml (38,000원) — 인스타 릴스 리뷰어",
-      "start": "2026-11-27",
-      "end": "2026-12-02",
-      "announce": "2026-12-01",
-      "winners": 10,
-      "keywords": [
-        "인스타 릴스 20초↑",
-        "텍스트 리뷰 필수",
-        "리뷰 마감 12/08"
-      ],
-      "origin": "https://www.glowpick.com/events/15441",
-      "apply": {
-        "url": "https://www.glowpick.com/events/15441"
-      },
-      "listed": "2026-11-27"
-    },
-    {
-      "id": "glowpick-15442",
-      "brand": "투슬래시포",
-      "handle": null,
-      "platform": "glowpick",
-      "category": "lip",
-      "product": "(스페셜 듀오 에디션) 올 오버 페이스 블러쉬 1종 5.5g (25,000원) — 인스타 리뷰어",
-      "start": "2026-11-27",
-      "end": "2026-12-02",
-      "announce": "2026-12-01",
-      "winners": 20,
-      "keywords": [
-        "인스타그램",
-        "사진 3장↑",
-        "텍스트 리뷰 필수",
-        "리뷰 마감 12/08"
-      ],
-      "origin": "https://www.glowpick.com/events/15442",
-      "apply": {
-        "url": "https://www.glowpick.com/events/15442"
-      },
-      "listed": "2026-11-27"
-    },
-    {
-      "id": "glowpick-15444",
-      "brand": "바이오더마",
-      "handle": null,
-      "platform": "glowpick",
-      "category": "skin",
-      "product": "하이드라비오 에센스 로션 200ml (38,000원) — 인스타 리뷰어",
-      "start": "2026-11-27",
-      "end": "2026-12-02",
-      "announce": "2026-12-01",
-      "winners": 20,
-      "keywords": [
-        "인스타그램",
-        "사진 3장↑",
-        "텍스트 리뷰 필수",
-        "리뷰 마감 12/08"
-      ],
-      "origin": "https://www.glowpick.com/events/15444",
-      "apply": {
-        "url": "https://www.glowpick.com/events/15444"
-      },
-      "listed": "2026-11-27"
     },
     {
       "id": "bbia-overglaze-yearend-x",
@@ -2466,6 +2398,30 @@
         "url": "https://x.com/bewants_offcl/status/2128702956409356514"
       },
       "listed": "2026-12-04"
+    },
+    {
+      "id": "ev-holika-ohtuk-wishquote",
+      "brand": "홀리카홀리카",
+      "handle": "@holikaholikakr",
+      "platform": "x",
+      "category": "lip",
+      "kind": "comment",
+      "product": "올영세일 오특 위시템 인용 이벤트 — 홀리카 팔레트 & 젤테일 각 1종(공유한 위시템 2종 그대로 증정) 5명",
+      "start": "2026-12-05",
+      "end": "2026-12-10",
+      "announce": "2026-12-10",
+      "winners": 5,
+      "keywords": [
+        "팔로우",
+        "인용(위시템+컬러명 필수)",
+        "12/10(목) 5인 추첨",
+        "응모 마감일 미표기"
+      ],
+      "origin": "https://x.com/holikaholikakr/status/2128866921835897324",
+      "apply": {
+        "url": "https://x.com/holikaholikakr/status/2128866921835897324"
+      },
+      "listed": "2026-12-05"
     }
   ]
 }
