@@ -2465,6 +2465,80 @@
         "url": "https://x.com/SKIN1004_KOR/status/2129761118466019681"
       },
       "listed": "2026-12-07"
+    },
+    {
+      "id": "ev-cosnori-lash-serum-otsale-rt",
+      "brand": "코스노리",
+      "handle": "@cosnori",
+      "platform": "x",
+      "category": "skin",
+      "kind": "gift",
+      "product": "속눈썹영양제 2종 오특 소문내기 — 3명, 팔로우+RT로 12/8(화) 오특 일정 알리기",
+      "start": "2026-12-07",
+      "end": "2026-12-11",
+      "announce": "2026-12-11",
+      "winners": 3,
+      "keywords": [
+        "팔로우",
+        "RT",
+        "12/8(화) 오특 일정 소문내기",
+        "마감일 미표기·당발 12/11(금) 타래"
+      ],
+      "origin": "https://x.com/cosnori/status/2129803094460428526",
+      "apply": {
+        "url": "https://x.com/cosnori/status/2129803094460428526"
+      },
+      "listed": "2026-12-07"
+    },
+    {
+      "id": "ev-toun28-jinsimbae-song-rt",
+      "brand": "톤28",
+      "handle": "@toun28_official",
+      "platform": "x",
+      "category": "skin",
+      "kind": "gift",
+      "product": "진심배송 사전알림 소문내기 — 블루 펩타이드 고체 세럼 1+1 5명, 팔로우+RT+맘찍",
+      "start": "2026-12-07",
+      "end": "2026-12-14",
+      "announce": "2026-12-16",
+      "winners": 5,
+      "keywords": [
+        "팔로우",
+        "RT",
+        "맘찍",
+        "진심배송 사전알림 12/14 23:59까지",
+        "당발 12/16 개별 DM"
+      ],
+      "origin": "https://x.com/toun28_official/status/2129768146093683096",
+      "apply": {
+        "url": "https://x.com/toun28_official/status/2129768146093683096"
+      },
+      "listed": "2026-12-07"
+    },
+    {
+      "id": "ev-naverbeauty-3ce-honeyrice-rt",
+      "brand": "네이버 뷰티",
+      "handle": "@NAVERBEAUTY",
+      "platform": "x",
+      "category": "lip",
+      "kind": "comment",
+      "product": "3CE 샤인 리플렉터 꿀떡 에디션 시딩키트(전 컬러 11sku, 정가 23만원 상당) 3명 — 팔로우+RT+댓글",
+      "start": "2026-12-07",
+      "end": "2026-12-13",
+      "announce": "2026-12-16",
+      "winners": 3,
+      "keywords": [
+        "팔로우",
+        "RT",
+        "댓글",
+        "인용 기대평 시 확률 UP",
+        "3CE 홀리데이 LIVE 12/7 19시"
+      ],
+      "origin": "https://x.com/NAVERBEAUTY/status/2129803088781283553",
+      "apply": {
+        "url": "https://x.com/NAVERBEAUTY/status/2129803088781283553"
+      },
+      "listed": "2026-12-07"
     }
   ]
 }
