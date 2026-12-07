@@ -2440,6 +2440,31 @@
         "url": "https://x.com/ibodle_official/status/2129727600129986815"
       },
       "listed": "2026-12-07"
+    },
+    {
+      "id": "ev-skin1004-holiday-advent-rt",
+      "brand": "스킨1004",
+      "handle": "@SKIN1004_KOR",
+      "platform": "x",
+      "category": "skin",
+      "kind": "comment",
+      "product": "홀리데이 어드벤트 캘린더(미니 제품 12개입) — 5명, 팔로우+RT+#스킨1004 칭찬 댓글",
+      "start": "2026-12-07",
+      "end": "2026-12-10",
+      "announce": "2026-12-10",
+      "winners": 5,
+      "keywords": [
+        "팔로우",
+        "RT",
+        "#스킨1004",
+        "올 한 해 스스로 칭찬할 일 댓글",
+        "마감일 미표기·당발 12/10(목) 오후"
+      ],
+      "origin": "https://x.com/SKIN1004_KOR/status/2129761118466019681",
+      "apply": {
+        "url": "https://x.com/SKIN1004_KOR/status/2129761118466019681"
+      },
+      "listed": "2026-12-07"
     }
   ]
 }
