@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "items": [
     {
       "id": "sbedt-greentomato",
@@ -23,28 +23,6 @@
         "url": "https://forms.gle/jGkrWe84BVoSKJtF8"
       },
       "listed": "2026-11-23"
-    },
-    {
-      "id": "sum37-secret-essence-blog",
-      "brand": "숨37",
-      "handle": "",
-      "platform": "powderroom",
-      "category": "skin",
-      "product": "시크릿 에센스 — 카페·블로그 체험단 200명",
-      "start": "2026-12-01",
-      "end": "2026-12-04",
-      "announce": "2026-12-08",
-      "winners": 200,
-      "keywords": [
-        "파우더룸 응모",
-        "카페·블로그 후기",
-        "미션 12/10~12/15"
-      ],
-      "origin": "https://www.powderroom.co.kr/event/87912361",
-      "apply": {
-        "url": "https://www.powderroom.co.kr/event/87912361"
-      },
-      "listed": "2026-12-01"
     },
     {
       "id": "mudion-ooha-crew02",
@@ -91,30 +69,6 @@
       "origin": "https://x.com/3CE_kr_official/status/2127696741214691360",
       "apply": {
         "url": "https://x.com/3CE_kr_official/status/2127696741214691360"
-      },
-      "listed": "2026-12-01"
-    },
-    {
-      "id": "colorgram-newstudent-50",
-      "brand": "컬러그램",
-      "handle": "@colorgramtok",
-      "platform": "x",
-      "category": "lip",
-      "product": "컬러그램 신입생 체험단 50인 — NEW 제품 4종(누디 블러 틴트·젤리 레이어링 글로스·올인원 애교살 메이커·포켓링 블러 팩트)+한정 증정품",
-      "start": "2026-12-01",
-      "end": "2026-12-04",
-      "announce": "2026-12-07",
-      "winners": 50,
-      "keywords": [
-        "구글폼 신청",
-        "발표 12/7 개별 메일",
-        "제품 발송 12/8",
-        "후기 12/16까지",
-        "업로드 12/25~"
-      ],
-      "origin": "https://x.com/colorgramtok/status/2127691185787687220",
-      "apply": {
-        "url": "https://docs.google.com/forms/d/e/1FAIpQLSf-dsY3ZJxxtxIsBZHt6ywX06Md9k-vslqMZ4tetzOIb84UNw/viewform"
       },
       "listed": "2026-12-01"
     },
@@ -359,6 +313,55 @@
         "url": "https://www.powderroom.co.kr/event/87912364"
       },
       "listed": "2026-12-06"
+    },
+    {
+      "id": "glowpick-15464",
+      "brand": "루벨",
+      "handle": null,
+      "platform": "glowpick",
+      "category": "skin",
+      "product": "NAD 더마 리바이탈 버블 토너 145ml (38,000원) — 'Hello Rookie! Vol 1.' 체험단 30명",
+      "start": "2026-12-07",
+      "end": "2026-12-14",
+      "announce": "2026-12-14",
+      "winners": 30,
+      "keywords": [
+        "회원 누구나 참여가능",
+        "이벤트 신청 + 댓글(루벨에 대한 의견)",
+        "모집 12.07~12.14",
+        "당첨 발표 12.14",
+        "리뷰 미션은 당첨 후 안내(페이지 미표기)"
+      ],
+      "origin": "https://www.glowpick.com/events/15464",
+      "apply": {
+        "url": "https://www.glowpick.com/events/15464"
+      },
+      "listed": "2026-12-07"
+    },
+    {
+      "id": "lashuim-barrier-sudding-cream-100",
+      "brand": "라쉼",
+      "handle": "@La_Shuim",
+      "platform": "x",
+      "category": "skin",
+      "product": "장벽크림 / 수딩크림 중 택1 — 체험단 100명 (각 50명)",
+      "start": "2026-12-07",
+      "end": "2026-12-17",
+      "announce": "2026-12-21",
+      "winners": 100,
+      "keywords": [
+        "팔로우",
+        "인용RT",
+        "신청 폼 작성",
+        "신청 ~12/17(목)",
+        "발표 12/21(월)",
+        "리뷰 12/21~1/6"
+      ],
+      "origin": "https://x.com/La_Shuim/status/2129751328897618287",
+      "apply": {
+        "url": "https://forms.gle/cXCURURv6KeCGy"
+      },
+      "listed": "2026-12-07"
     }
   ],
   "events": [
@@ -2386,6 +2389,57 @@
         "url": "https://x.com/offlow_makeup/status/2129418049606619206"
       },
       "listed": "2026-12-06"
+    },
+    {
+      "id": "ev-miseenscene-monthly-salon-hairmilkset",
+      "brand": "미쟝센",
+      "handle": "@miseenscene_kr",
+      "platform": "x",
+      "category": "hair",
+      "kind": "comment",
+      "product": "MONTHLY SALON 12월의 헤어템 체험단 — 살롱10 헤어밀크 + 빅스크런치 기획세트 5명",
+      "start": "2026-12-07",
+      "end": "2026-12-13",
+      "announce": "2026-12-16",
+      "winners": 5,
+      "keywords": [
+        "팔로우",
+        "인용RT",
+        "#미쟝센 + 새해 헤어 고민",
+        "기간 12/7~12/13",
+        "발표 12/16 개별 DM",
+        "DM 수신 설정 필요"
+      ],
+      "origin": "https://x.com/miseenscene_kr/status/2129758421868232743",
+      "apply": {
+        "url": "https://x.com/miseenscene_kr/status/2129758421868232743"
+      },
+      "listed": "2026-12-07"
+    },
+    {
+      "id": "ev-ibodle-ccp-cream-quote",
+      "brand": "아이보들",
+      "handle": "@ibodle_official",
+      "platform": "x",
+      "category": "skin",
+      "kind": "comment",
+      "product": "CCP 크림 1+1 기획 — 인용 이벤트 1명",
+      "start": "2026-12-07",
+      "end": "2026-12-07",
+      "announce": "2026-12-09",
+      "winners": 1,
+      "keywords": [
+        "팔로우",
+        "인용 + #아이보들오특",
+        "참여기간 12/7 단 하루",
+        "당발 12/9 1인",
+        "구매 조건 없는 무료 응모(1+1은 별도 판매)"
+      ],
+      "origin": "https://x.com/ibodle_official/status/2129727600129986815",
+      "apply": {
+        "url": "https://x.com/ibodle_official/status/2129727600129986815"
+      },
+      "listed": "2026-12-07"
     }
   ]
 }
