@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "items": [
     {
       "id": "sbedt-greentomato",
@@ -362,6 +362,31 @@
         "url": "https://forms.gle/cXCURURv6KeCGy"
       },
       "listed": "2026-12-07"
+    },
+    {
+      "id": "sbedt-mist-two-100",
+      "brand": "성분에디터",
+      "handle": "@sbedt_kr",
+      "platform": "x",
+      "category": "skin",
+      "product": "신제품 미스트 2종(뿌리는 기름종이 그린토마토 미스트 / 뿌리는 하이라이터 실크펩타이드 미스트) 중 택1 — 체험단 100명 (각 50명)",
+      "start": "2026-12-08",
+      "end": "2026-12-13",
+      "announce": "2026-12-14",
+      "winners": 100,
+      "keywords": [
+        "팔로우",
+        "구글폼 신청서",
+        "RT + 댓글(미스트 이름·기대평)",
+        "수령 후 2주 내 X 후기 1건",
+        "신청 12/8~12/13",
+        "발표 12/14 개별 DM"
+      ],
+      "origin": "https://x.com/sbedt_kr/status/2130105080875721197",
+      "apply": {
+        "url": "https://forms.gle/Gswr8BcdiUy6mR"
+      },
+      "listed": "2026-12-08"
     }
   ],
   "events": [
@@ -2761,6 +2786,31 @@
         "url": "https://x.com/VT_cosmetics/status/2129868975035252827"
       },
       "listed": "2026-12-07"
+    },
+    {
+      "id": "ev-fromrier-vitazone-whitening-pack-rt",
+      "brand": "프롬리에",
+      "handle": "@fromrier",
+      "platform": "x",
+      "category": "skin",
+      "kind": "gift",
+      "product": "신제품 비타좀 미백팩 — 10명, 팔로우+RT",
+      "start": "2026-12-08",
+      "end": "2026-12-11",
+      "announce": "2026-12-11",
+      "winners": 10,
+      "keywords": [
+        "팔로우",
+        "RT",
+        "마감일 미표기",
+        "당발 12/11(금)",
+        "경품 출고 12/28(월)"
+      ],
+      "origin": "https://x.com/fromrier/status/2130093508958765086",
+      "apply": {
+        "url": "https://x.com/fromrier/status/2130093508958765086"
+      },
+      "listed": "2026-12-08"
     }
   ]
 }
