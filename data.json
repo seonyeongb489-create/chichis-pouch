@@ -413,6 +413,31 @@
         "url": "https://forms.gle/7A5LMhz1DX9NEQ"
       },
       "listed": "2026-12-09"
+    },
+    {
+      "id": "mudion-ooha-crew025",
+      "brand": "뮤디온",
+      "handle": "@MUDION_official",
+      "platform": "x",
+      "category": "multi",
+      "product": "OOHA CREW 2.5기 — NEW 축고정렌즈 정식 출시 전 체험 크루 (RT+하트+팔로우+모집폼)",
+      "start": "2026-12-09",
+      "end": "2026-12-13",
+      "announce": "2026-12-16",
+      "keywords": [
+        "팔로우",
+        "RT",
+        "하트",
+        "모집폼 신청서",
+        "모집 12/9~12/13",
+        "발표 12/16",
+        "활동 12/30~1/3"
+      ],
+      "origin": "https://x.com/MUDION_official/status/2130575230363939275",
+      "apply": {
+        "url": "https://forms.gle/vYAzKXgTYhRVktbp7"
+      },
+      "listed": "2026-12-09"
     }
   ],
   "events": [
@@ -3006,6 +3031,125 @@
       "origin": "https://x.com/romand_kr/status/2130552795573231810",
       "apply": {
         "url": "https://x.com/romand_kr/status/2130552795573231810"
+      },
+      "listed": "2026-12-09"
+    },
+    {
+      "id": "ev-naming-overdue-tint-quiz",
+      "brand": "네이밍",
+      "handle": "@naming_cosmetic",
+      "platform": "x",
+      "category": "lip",
+      "kind": "quote",
+      "product": "오버 듀 글로시 틴트 올해 판매 1위 컬러 맞히기 — 원하는 컬러 1종, 총 2명",
+      "start": "2026-12-09",
+      "end": "2026-12-10",
+      "announce": "2026-12-11",
+      "winners": 2,
+      "keywords": [
+        "팔로우+정답 인용RT",
+        "~12/10 17:00",
+        "발표 12/11 개별 DM",
+        "게시 12/9 18:03"
+      ],
+      "origin": "https://x.com/naming_cosmetic/status/2130589212248609029",
+      "apply": {
+        "url": "https://x.com/naming_cosmetic/status/2130589212248609029"
+      },
+      "listed": "2026-12-09"
+    },
+    {
+      "id": "ev-mude-angelhug-cashmere-rt",
+      "brand": "뮤드",
+      "handle": "@mude_kr",
+      "platform": "x",
+      "category": "multi",
+      "kind": "repost",
+      "product": "엔젤 허그 캐시미어 RT 이벤트 — 전 컬러 3명",
+      "start": "2026-12-09",
+      "end": "2026-12-14",
+      "announce": "2026-12-14",
+      "winners": 3,
+      "keywords": [
+        "RT+뮤드 팔로우",
+        "마감일 미표기",
+        "당발 12/14",
+        "게시 12/9 18:00"
+      ],
+      "origin": "https://x.com/mude_kr/status/2130588284489265600",
+      "apply": {
+        "url": "https://x.com/mude_kr/status/2130588284489265600"
+      },
+      "listed": "2026-12-09"
+    },
+    {
+      "id": "ev-celimax-early-christmas-giftbox",
+      "brand": "셀리맥스",
+      "handle": "@Celimax_twt",
+      "platform": "x",
+      "category": "skin",
+      "kind": "repost",
+      "product": "미리 크리스마스 이벤트 — 노니 버블 세럼 포함 기프트박스 25명",
+      "start": "2026-12-09",
+      "end": "2026-12-16",
+      "announce": "2026-12-16",
+      "winners": 25,
+      "keywords": [
+        "RT+팔로우",
+        "마감일 미표기",
+        "발표 12/16",
+        "게시 12/9 19:06"
+      ],
+      "origin": "https://x.com/Celimax_twt/status/2130605101551382807",
+      "apply": {
+        "url": "https://x.com/Celimax_twt/status/2130605101551382807"
+      },
+      "listed": "2026-12-09"
+    },
+    {
+      "id": "ev-twiz-amore-onfesta-quote",
+      "brand": "트위즈(아모레 ON FESTA)",
+      "handle": "@twiz_official",
+      "platform": "x",
+      "category": "skin",
+      "kind": "quote",
+      "product": "아모레 ON FESTA 댓글 이벤트 — 에스트라 에이시카 흔적 진정 세럼 1명",
+      "start": "2026-12-09",
+      "end": "2026-12-13",
+      "announce": "2026-12-14",
+      "winners": 1,
+      "keywords": [
+        "RT+인용·멘션으로 최애 아모레템",
+        "참여 12/9~12/13",
+        "발표 12/14 개별 DM",
+        "롯데온 아모레 ON FESTA"
+      ],
+      "origin": "https://x.com/twiz_official/status/2130581546965102669",
+      "apply": {
+        "url": "https://x.com/twiz_official/status/2130581546965102669"
+      },
+      "listed": "2026-12-09"
+    },
+    {
+      "id": "ev-amuse-jikjack-live-quote",
+      "brand": "어뮤즈",
+      "handle": "@amuse_kr",
+      "platform": "x",
+      "category": "multi",
+      "kind": "quote",
+      "product": "어뮤즈 직잭 라이브 초대장 인용RT — 라이브 제품 1종 3명",
+      "start": "2026-12-09",
+      "end": "2026-12-10",
+      "winners": 3,
+      "keywords": [
+        "라이브 소식 인용RT",
+        "12/10 20:00 지그재그 라이브",
+        "마감일 미표기(12/10 임시)",
+        "게시 12/9 15:48"
+      ],
+      "origin": "https://x.com/amuse_kr/status/2130555210192068995",
+      "apply": {
+        "url": "https://x.com/amuse_kr/status/2130555210192068995"
       },
       "listed": "2026-12-09"
     }
