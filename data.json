@@ -389,6 +389,30 @@
         "url": "https://www.powderroom.co.kr/event/87912366"
       },
       "listed": "2026-12-09"
+    },
+    {
+      "id": "holikaholika-piece-concealer-20",
+      "brand": "홀리카홀리카",
+      "handle": "@holikaholikakr",
+      "platform": "x",
+      "category": "multi",
+      "product": "NEW 마이 페이브 피스 컨실러 7종(컨실블러셔·컨실라이터) + 4구 공용기 + 핑거 퍼프 + 플랫 페이스 브러쉬 — 어른여자 볼꾸 체험단 20인",
+      "start": "2026-12-09",
+      "end": "2026-12-16",
+      "announce": "2026-12-18",
+      "winners": 20,
+      "keywords": [
+        "팔로우+신청폼+RT",
+        "댓글에 픽 볼꾸 컬러",
+        "신청 ~12/16",
+        "발표 12/18 개별 연락",
+        "X 리뷰 게시 ~12/31"
+      ],
+      "origin": "https://x.com/holikaholikakr/status/2130542731793707348",
+      "apply": {
+        "url": "https://forms.gle/7A5LMhz1DX9NEQ"
+      },
+      "listed": "2026-12-09"
     }
   ],
   "events": [
@@ -2935,6 +2959,55 @@
         "url": "https://x.com/ohheshe/status/2130264940611272783"
       },
       "listed": "2026-12-08"
+    },
+    {
+      "id": "ev-herbloom-holiday-ampoule-quote",
+      "brand": "허블룸",
+      "handle": "@herbloom_kr",
+      "platform": "x",
+      "category": "skin",
+      "kind": "comment",
+      "product": "12월 홀리데이 앰플전 — 원하는 앰플 1종 추첨(팔로우+인용) 총 6명",
+      "start": "2026-12-09",
+      "end": "2026-12-13",
+      "announce": "2026-12-14",
+      "winners": 6,
+      "keywords": [
+        "팔로우+인용",
+        "원하는 앰플 1종",
+        "기간 12/9~12/13",
+        "발표 12/14(월)",
+        "게시 12/9 15:30"
+      ],
+      "origin": "https://x.com/herbloom_kr/status/2130550745099641296",
+      "apply": {
+        "url": "https://x.com/herbloom_kr/status/2130550745099641296"
+      },
+      "listed": "2026-12-09"
+    },
+    {
+      "id": "ev-romand-jusial-cheek-marugoori",
+      "brand": "롬앤",
+      "handle": "@romand_kr",
+      "platform": "x",
+      "category": "multi",
+      "kind": "comment",
+      "product": "마루고오리 얼음깎기 인증 — 쥬시 알 치크 1컬러 5명",
+      "start": "2026-12-09",
+      "end": "2026-12-15",
+      "winners": 5,
+      "keywords": [
+        "게임 결과 댓글 인증",
+        "진원도 인증",
+        "~12/15",
+        "발표일 미표기",
+        "게시 12/9 15:39"
+      ],
+      "origin": "https://x.com/romand_kr/status/2130552795573231810",
+      "apply": {
+        "url": "https://x.com/romand_kr/status/2130552795573231810"
+      },
+      "listed": "2026-12-09"
     }
   ]
 }
