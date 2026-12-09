@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "items": [
     {
       "id": "sbedt-greentomato",
@@ -49,54 +49,6 @@
       "listed": "2026-12-01"
     },
     {
-      "id": "3ce-shine-reflector-honeyrice",
-      "brand": "3CE",
-      "handle": "@3CE_kr_official",
-      "platform": "x",
-      "category": "lip",
-      "product": "샤인 리플렉터 꿀떡코어 에디션 올영 기획세트 체험단 100명 (웜톤 NEW 언필터드+BEST 넥타 50명 / 쿨톤 NEW 스머지드 핑크+BEST 레인 오어 샤인 50명)",
-      "start": "2026-12-01",
-      "end": "2026-12-06",
-      "announce": "2026-12-07",
-      "winners": 100,
-      "keywords": [
-        "RT",
-        "팔로우",
-        "구글폼 제출",
-        "당발 12/7 개별 DM",
-        "후기 12/13까지"
-      ],
-      "origin": "https://x.com/3CE_kr_official/status/2127696741214691360",
-      "apply": {
-        "url": "https://x.com/3CE_kr_official/status/2127696741214691360"
-      },
-      "listed": "2026-12-01"
-    },
-    {
-      "id": "3waau-custom-shampoo-20",
-      "brand": "쓰리와우",
-      "handle": "@3waau_kr",
-      "platform": "x",
-      "category": "hair",
-      "product": "1:1 맞춤 샴푸&트리트먼트 체험단 20명 (모발 맞춤 생산)",
-      "start": "2026-12-01",
-      "end": "2026-12-06",
-      "announce": "2026-12-07",
-      "winners": 20,
-      "keywords": [
-        "팔로우",
-        "맘찍",
-        "RT",
-        "선정 12/7 DM",
-        "업로드 12/21~12/23"
-      ],
-      "origin": "https://x.com/3waau_kr/status/2127690687210795392",
-      "apply": {
-        "url": "https://x.com/3waau_kr/status/2127690687210795392"
-      },
-      "listed": "2026-12-01"
-    },
-    {
       "id": "skinnlab-barrierderm-cream-10",
       "brand": "스킨앤랩",
       "handle": "@skinnlab_twt",
@@ -120,28 +72,6 @@
         "url": "https://docs.google.com/forms/d/e/1FAIpQLSdLkElL35c1TERhQYScg5mvg2vw1wtGheUGyI8EDBq8vXeJBg/viewform"
       },
       "listed": "2026-12-02"
-    },
-    {
-      "id": "studio17-bubble-serum-60",
-      "brand": "스튜디오17",
-      "handle": "@studio17_kr",
-      "platform": "x",
-      "category": "skin",
-      "product": "PDRN 캄셀 버블세럼 3종(글로우샷·타이트닝샷·쿨링샷) 체험단 60명",
-      "start": "2026-12-03",
-      "end": "2026-12-06",
-      "announce": "2026-12-07",
-      "winners": 60,
-      "keywords": [
-        "팔로우",
-        "인용 RT + 원하는 컬러 기대평",
-        "구글폼"
-      ],
-      "origin": "https://x.com/studio17_kr/status/2128316140820771313",
-      "apply": {
-        "url": "https://forms.gle/KjSE5QTJJpmcL8"
-      },
-      "listed": "2026-12-03"
     },
     {
       "id": "glowpick-15456",
@@ -413,6 +343,52 @@
         "url": "https://docs.google.com/forms/d/e/1FAIpQLSfiNl8uz_tcl0L-G9MRDKh_fyQNVwb0PWPHfuitxHpGFIMwCQ/viewform"
       },
       "listed": "2026-12-08"
+    },
+    {
+      "id": "powderroom-salonia-metal-comb-20",
+      "brand": "살로니아",
+      "handle": "",
+      "platform": "powderroom",
+      "category": "hair",
+      "product": "글로시 케어 메탈 괄사 빗 — 인스타그램 릴스 체험단 20명",
+      "start": "2026-12-09",
+      "end": "2026-12-15",
+      "announce": "2026-12-17",
+      "winners": 20,
+      "keywords": [
+        "파우더룸 응모",
+        "인스타그램 릴스 후기",
+        "파우더룸 리뷰",
+        "당발 12/17"
+      ],
+      "origin": "https://www.powderroom.co.kr/event/87912365",
+      "apply": {
+        "url": "https://www.powderroom.co.kr/event/87912365"
+      },
+      "listed": "2026-12-09"
+    },
+    {
+      "id": "powderroom-salonia-cordless-iron-20",
+      "brand": "살로니아",
+      "handle": "",
+      "platform": "powderroom",
+      "category": "hair",
+      "product": "무선 스트레이트 고데기 — 인스타그램 릴스 체험단 20명",
+      "start": "2026-12-09",
+      "end": "2026-12-15",
+      "announce": "2026-12-17",
+      "winners": 20,
+      "keywords": [
+        "파우더룸 응모",
+        "인스타그램 릴스 후기",
+        "파우더룸 리뷰",
+        "당발 12/17"
+      ],
+      "origin": "https://www.powderroom.co.kr/event/87912366",
+      "apply": {
+        "url": "https://www.powderroom.co.kr/event/87912366"
+      },
+      "listed": "2026-12-09"
     }
   ],
   "events": [
