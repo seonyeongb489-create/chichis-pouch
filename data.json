@@ -3178,6 +3178,81 @@
         "url": "https://x.com/nature_on/status/2130587961154777122"
       },
       "listed": "2026-12-10"
+    },
+    {
+      "id": "ev-braye-year-end-giftbox-quote",
+      "brand": "브레이(BRAYE)",
+      "handle": "@braye_kr",
+      "platform": "x",
+      "category": "multi",
+      "kind": "quote",
+      "product": "연말 1년 책임 기프트박스 — 브레이 전 제품 골고루 담은 박스(컬러 선택 가능), 1명",
+      "start": "2026-12-10",
+      "end": "2026-12-22",
+      "announce": "2026-12-23",
+      "winners": 1,
+      "keywords": [
+        "팔로우+인용트윗",
+        "인용에 원하는 제품·컬러 남기기",
+        "참여 12/10~12/22",
+        "당발 12/23 1명",
+        "게시 12/10 14:37"
+      ],
+      "origin": "https://x.com/braye_kr/status/2130899624508752184",
+      "apply": {
+        "url": "https://x.com/braye_kr/status/2130899624508752184"
+      },
+      "listed": "2026-12-10"
+    },
+    {
+      "id": "ev-numbuzin-bubblepack-quote",
+      "brand": "넘버즈인",
+      "handle": "@numbuzin",
+      "platform": "x",
+      "category": "skin",
+      "kind": "quote",
+      "product": "아마스빈 되살리기 작전 — 넘버즈인 1·3·5·9번 버블팩 중 고른 1개 + 아마스빈 버블티 1잔, 10명",
+      "start": "2026-12-10",
+      "end": "2026-12-14",
+      "announce": "2026-12-14",
+      "winners": 10,
+      "keywords": [
+        "인용RT",
+        "인용에 탐나는 버블팩 번호(1·3·5·9) 남기기",
+        "당발 12/14 10명",
+        "마감일 본문 미표기(당발일 기준)",
+        "게시 12/10 13:39"
+      ],
+      "origin": "https://x.com/numbuzin/status/2130885005186654442",
+      "apply": {
+        "url": "https://x.com/numbuzin/status/2130885005186654442"
+      },
+      "listed": "2026-12-10"
+    },
+    {
+      "id": "ev-wakemake-favorite-item-quote",
+      "brand": "웨이크메이크",
+      "handle": "@wakemake_kr",
+      "platform": "x",
+      "category": "multi",
+      "kind": "quote",
+      "product": "최애템 영업 인용 이벤트 — 웨이크메이크 제품 랜덤 3종, 3명",
+      "start": "2026-12-10",
+      "end": "2026-12-11",
+      "winners": 3,
+      "keywords": [
+        "인용으로 최애템 소개",
+        "추첨 3인",
+        "제품 랜덤 3종",
+        "참여 12/10~12/11",
+        "발표일 미표기",
+        "게시 12/10 16:00"
+      ],
+      "origin": "https://x.com/wakemake_kr/status/2130920456676847877",
+      "apply": {
+        "url": "https://x.com/wakemake_kr/status/2130920456676847877"
+      },
+      "listed": "2026-12-10"
     }
   ]
 }
