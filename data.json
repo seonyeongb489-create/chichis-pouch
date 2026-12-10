@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "items": [
     {
       "id": "sbedt-greentomato",
@@ -23,30 +23,6 @@
         "url": "https://forms.gle/jGkrWe84BVoSKJtF8"
       },
       "listed": "2026-11-23"
-    },
-    {
-      "id": "mudion-ooha-crew02",
-      "brand": "뮤디온",
-      "handle": "@MUDION_official",
-      "platform": "x",
-      "category": "multi",
-      "product": "OOHA CREW 02 — WAVE ONE DAY 컬러렌즈 4종 체험단 20인 (팔로우+RT+마음+신청 폼, 컬러 선택)",
-      "start": "2026-12-01",
-      "end": "2026-12-07",
-      "announce": "2026-12-10",
-      "winners": 20,
-      "keywords": [
-        "팔로우",
-        "RT",
-        "마음",
-        "신청 폼 작성",
-        "당발 12/10 개별 안내"
-      ],
-      "origin": "https://x.com/MUDION_official/status/2127628766054646059",
-      "apply": {
-        "url": "https://forms.gle/4kUKj5RbR8wqPj"
-      },
-      "listed": "2026-12-01"
     },
     {
       "id": "skinnlab-barrierderm-cream-10",
@@ -148,52 +124,6 @@
       "origin": "https://www.glowpick.com/events/15459",
       "apply": {
         "url": "https://www.glowpick.com/events/15459"
-      },
-      "listed": "2026-12-04"
-    },
-    {
-      "id": "powderroom-lowrise-airydue-sunserum-40",
-      "brand": "로우라이즈",
-      "handle": "",
-      "platform": "powderroom",
-      "category": "skin",
-      "product": "에어리 듀 선세럼 — 인스타그램 릴스 체험단 40명",
-      "start": "2026-12-04",
-      "end": "2026-12-07",
-      "announce": "2026-12-09",
-      "winners": 40,
-      "keywords": [
-        "파우더룸 응모",
-        "인스타 릴스",
-        "미션 12/13~12/18"
-      ],
-      "origin": "https://www.powderroom.co.kr/event/87912362",
-      "apply": {
-        "url": "https://www.powderroom.co.kr/event/87912362"
-      },
-      "listed": "2026-12-04"
-    },
-    {
-      "id": "nuse-salmonpink-cushion-100",
-      "brand": "누즈",
-      "handle": "@nuse_official",
-      "platform": "x",
-      "category": "lip",
-      "product": "리쥬 토닝 선 쿠션 NEW 컬러 #연어핑크(미출시) — 샘플 체험단 100인 (본품 동일 용량 샘플 + 리뷰 작성 시 본품 1개 추가)",
-      "start": "2026-12-04",
-      "end": "2026-12-07",
-      "announce": "2026-12-08",
-      "winners": 100,
-      "keywords": [
-        "구글폼 신청",
-        "신청 ~12/7(월)",
-        "발표 12/8 개별 문자",
-        "본품 동일 용량 샘플",
-        "리뷰 시 본품 1개 추가"
-      ],
-      "origin": "https://x.com/nuse_official/status/2128777602903192023",
-      "apply": {
-        "url": "https://forms.gle/46Z8aAXApC3itY"
       },
       "listed": "2026-12-04"
     },
@@ -438,6 +368,30 @@
         "url": "https://forms.gle/vYAzKXgTYhRVktbp7"
       },
       "listed": "2026-12-09"
+    },
+    {
+      "id": "glowpick-15470",
+      "brand": "큐어코드",
+      "handle": null,
+      "platform": "glowpick",
+      "category": "skin",
+      "product": "Chat 글로리 Vol 1.큐어코드 — 포어 리파이닝 토너·멜라캄 세럼·더블 베리어 크림 라인 체험단 30명",
+      "start": "2026-12-10",
+      "end": "2026-12-17",
+      "announce": "2026-12-17",
+      "winners": 30,
+      "keywords": [
+        "회원 누구나 참여가능",
+        "이벤트 신청 + 댓글 참여",
+        "모집 12.10~12.17",
+        "당첨 발표 12.17",
+        "리뷰 미션 페이지 미표기"
+      ],
+      "origin": "https://www.glowpick.com/events/15470",
+      "apply": {
+        "url": "https://www.glowpick.com/events/15470"
+      },
+      "listed": "2026-12-10"
     }
   ],
   "events": [
@@ -3152,6 +3106,78 @@
         "url": "https://x.com/amuse_kr/status/2130555210192068995"
       },
       "listed": "2026-12-09"
+    },
+    {
+      "id": "ev-espoir-grape-blusher-quiz",
+      "brand": "에스쁘아",
+      "handle": "@espoir_story",
+      "platform": "x",
+      "category": "multi",
+      "kind": "comment",
+      "product": "그레이 그레이프 컬렉션 블러셔 호수명 맞히기 — 블러 웨어 블러쉬 그레이 베이지 2명 + 그레이 그레이프 2명, 총 4명",
+      "start": "2026-12-10",
+      "end": "2026-12-14",
+      "announce": "2026-12-15",
+      "winners": 4,
+      "keywords": [
+        "팔로우+RT",
+        "답글에 사진 순서대로 블러셔 호수명",
+        "~12/14",
+        "발표 12/15",
+        "게시 12/10 09:48"
+      ],
+      "origin": "https://x.com/espoir_story/status/2130827052806980004",
+      "apply": {
+        "url": "https://x.com/espoir_story/status/2130827052806980004"
+      },
+      "listed": "2026-12-10"
+    },
+    {
+      "id": "ev-bybly-year-end-look-rt",
+      "brand": "바이블리(BYBLY)",
+      "handle": "@BYBLY_official",
+      "platform": "x",
+      "category": "multi",
+      "kind": "repost",
+      "product": "연말 메이크업 레퍼런스 RT — 사진 속 사용 제품 전부(모던 니트 팔레트·힙 레더 블러셔·청순 스크런치+힙 체인 틴트) 3명",
+      "start": "2026-12-09",
+      "end": "2026-12-11",
+      "announce": "2026-12-11",
+      "winners": 3,
+      "keywords": [
+        "팔로우+RT",
+        "당발 12/11 총 3명",
+        "마감일 본문 미표기(당발일 기준)",
+        "게시 12/9 17:15"
+      ],
+      "origin": "https://x.com/BYBLY_official/status/2130577075572736290",
+      "apply": {
+        "url": "https://x.com/BYBLY_official/status/2130577075572736290"
+      },
+      "listed": "2026-12-10"
+    },
+    {
+      "id": "ev-byflower-rookie-award-quote",
+      "brand": "바이플라워(네이처리퍼블릭)",
+      "handle": "@nature_on",
+      "platform": "x",
+      "category": "multi",
+      "kind": "quote",
+      "product": "2026 다이소 루키 수상 기념 — 글로우 립스틱 프로테아 + 벨벳 립스틱 아마릴리스 + 코튼 블러셔 리시안셔스 3종, 3명",
+      "start": "2026-12-09",
+      "end": "2026-12-14",
+      "winners": 3,
+      "keywords": [
+        "#바이플라워_신인상_축하해 해시태그 + RT인용",
+        "수상템 3종 3명",
+        "마감·발표 미표기(12/14 임시)",
+        "게시 12/9 17:58"
+      ],
+      "origin": "https://x.com/nature_on/status/2130587961154777122",
+      "apply": {
+        "url": "https://x.com/nature_on/status/2130587961154777122"
+      },
+      "listed": "2026-12-10"
     }
   ]
 }
