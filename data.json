@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "items": [
     {
       "id": "sbedt-greentomato",
@@ -467,6 +467,79 @@
         "url": "https://naver.me/GB32dGes"
       },
       "listed": "2026-12-10"
+    },
+    {
+      "id": "powderroom-pantene-panthenol-capsule-100",
+      "brand": "팬틴",
+      "handle": "",
+      "platform": "powderroom",
+      "category": "hair",
+      "product": "판테놀 캡슐 트리트먼트 — 카페·블로그 체험단 100명",
+      "start": "2026-12-11",
+      "end": "2026-12-14",
+      "announce": "2026-12-16",
+      "winners": 100,
+      "keywords": [
+        "파우더룸 응모",
+        "카페·블로그 후기 작성",
+        "모집 12/11 10:00~12/14",
+        "당발 12/16·제품 발송 12/17",
+        "미션 12/18~12/23"
+      ],
+      "origin": "https://www.powderroom.co.kr/event/87912367",
+      "apply": {
+        "url": "https://www.powderroom.co.kr/event/87912367"
+      },
+      "listed": "2026-12-11"
+    },
+    {
+      "id": "powderroom-pantene-tangle-capsule-insta-100",
+      "brand": "팬틴",
+      "handle": "",
+      "platform": "powderroom",
+      "category": "hair",
+      "product": "탱글 캡슐 트리트먼트 — 인스타그램 체험단 100명",
+      "start": "2026-12-11",
+      "end": "2026-12-14",
+      "announce": "2026-12-16",
+      "winners": 100,
+      "keywords": [
+        "파우더룸 응모",
+        "인스타그램 후기 작성",
+        "모집 12/11 10:00~12/14",
+        "당발 12/16·제품 발송 12/17",
+        "상세 제공 제품 표기 '팬틴 판테놀 캡슐 트리트먼트'"
+      ],
+      "origin": "https://www.powderroom.co.kr/event/87912368",
+      "apply": {
+        "url": "https://www.powderroom.co.kr/event/87912368"
+      },
+      "listed": "2026-12-11"
+    },
+    {
+      "id": "milktouch-glow-layer-duo-balm-ambassador-20",
+      "brand": "밀크터치(MILKTOUCH)",
+      "handle": "@milktouch_kor",
+      "platform": "x",
+      "category": "multi",
+      "product": "NEW 글로우 레이어 듀오 밤 엠버서더 — 본품 2종 제공, 20인",
+      "start": "2026-12-10",
+      "end": "2026-12-13",
+      "announce": "",
+      "winners": 20,
+      "keywords": [
+        "엠버서더 구글폼 신청",
+        "본품 2종 제공",
+        "미션 메일 별도 안내",
+        "모집 12/10~12/13",
+        "당발일 미표기",
+        "게시 12/10 18:00"
+      ],
+      "origin": "https://x.com/milktouch_kor/status/2130950664612376630",
+      "apply": {
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSdeeYyvZMyE-YpB_lPNYlp9r029e7zSXXwRI0Xm3dx7otbAHQ/viewform"
+      },
+      "listed": "2026-12-11"
     }
   ],
   "events": [
@@ -3403,6 +3476,55 @@
         "url": "https://x.com/nuse_official/status/2130950650041114810"
       },
       "listed": "2026-12-10"
+    },
+    {
+      "id": "ev-mixsoon-tinted-moisturizer-rt",
+      "brand": "믹순(mixsoon)",
+      "handle": "@mixsoon_kr",
+      "platform": "x",
+      "category": "skin",
+      "kind": "repost",
+      "product": "무속인 프로모션 기념 RT 이벤트 — 믹순 틴티드 모이스처라이저 전 컬러, 5명",
+      "start": "2026-12-11",
+      "end": "2026-12-16",
+      "announce": "2026-12-18",
+      "winners": 5,
+      "keywords": [
+        "RT+팔로우",
+        "참여 12/11~12/16",
+        "당발 12/18 개별 안내",
+        "자사몰 무속인 특가는 별도 판촉(응모 조건 아님)",
+        "게시 12/11 11:00"
+      ],
+      "origin": "https://x.com/mixsoon_kr/status/2131207344231010561",
+      "apply": {
+        "url": "https://x.com/mixsoon_kr/status/2131207344231010561"
+      },
+      "listed": "2026-12-11"
+    },
+    {
+      "id": "ev-onsal-niacinamide-serum-rt",
+      "brand": "온살(ONSAL)",
+      "handle": "@onsal24284",
+      "platform": "x",
+      "category": "skin",
+      "kind": "repost",
+      "product": "하이퍼 나이아신아마이드 10% 세럼 재입고 기념 RT 이벤트 — 본품 10명",
+      "start": "2026-12-11",
+      "end": "2026-12-14",
+      "announce": "2026-12-15",
+      "winners": 10,
+      "keywords": [
+        "팔로우+RT",
+        "참여 12/11~12/14",
+        "당발 12/15 게시물 안내+개별 DM",
+        "게시 12/11 09:11"
+      ],
+      "origin": "https://x.com/onsal24284/status/2131180062070427911",
+      "apply": {
+        "url": "https://x.com/onsal24284/status/2131180062070427911"
+      },
+      "listed": "2026-12-11"
     }
   ]
 }
