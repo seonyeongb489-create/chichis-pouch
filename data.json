@@ -3718,6 +3718,55 @@
         "url": "https://x.com/periperakr/status/2131307716161290595"
       },
       "listed": "2026-12-11"
+    },
+    {
+      "id": "ev-milktouch-duo-balm-rt",
+      "brand": "밀크터치(MILKTOUCH)",
+      "handle": "@milktouch_kor",
+      "platform": "x",
+      "category": "lip",
+      "kind": "repost",
+      "product": "NEW 글로우 레이어 듀오 밤 5컬러 중 원하는 컬러 — 4명, 본품 2종 증정",
+      "start": "2026-12-13",
+      "end": "2026-12-18",
+      "announce": "2026-12-18",
+      "winners": 4,
+      "keywords": [
+        "공식계정 팔로우 + RT",
+        "댓글로 원하는 컬러(쉬폰 핑크·허니 데이지·샌디 애프리콧·더스티 모브·베리 플래시)",
+        "12.18(금) 4명 추첨·본품 2종 증정",
+        "게시 12/13 12:00"
+      ],
+      "origin": "https://x.com/milktouch_kor/status/2131947218714447940",
+      "apply": {
+        "url": "https://x.com/milktouch_kor/status/2131947218714447940"
+      },
+      "listed": "2026-12-13"
+    },
+    {
+      "id": "ev-medipeel-ambassador-guess-comment",
+      "brand": "메디필(MEDIPEEL)",
+      "handle": "@medipeel_",
+      "platform": "x",
+      "category": "skin",
+      "kind": "comment",
+      "product": "NEW 앰버서더 이름 맞히기 — 메디필 물톡스 펩타이드 글로우 캡슐 세럼 (5명)",
+      "start": "2026-12-13",
+      "end": "2026-12-14",
+      "announce": "2026-12-15",
+      "winners": 5,
+      "keywords": [
+        "팔로우 + RT + 댓글에 #메디필",
+        "정답자 중 5명 추첨(국내 거주자 한정·비공개 계정 제외)",
+        "참여 ~12/14(월) 17시까지·당첨 12/15(화) 개별 DM",
+        "새 브랜드 계정 @medipeel_",
+        "게시 12/13 14:00"
+      ],
+      "origin": "https://x.com/medipeel_/status/2131977416348213597",
+      "apply": {
+        "url": "https://x.com/medipeel_/status/2131977416348213597"
+      },
+      "listed": "2026-12-13"
     }
   ]
 }
