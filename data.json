@@ -476,13 +476,13 @@
       "product": "커브드 노글루 속눈썹 [엘레강스] 25,000원 (35ea) — 'Hello Rookie! Vol 2.마담래쉬' 체험단 30명",
       "start": "2026-12-14",
       "end": "2026-12-21",
-      "announce": "2026-12-20",
+      "announce": "2026-12-21",
       "winners": 30,
       "keywords": [
         "회원 누구나 참여가능",
         "이벤트 신청하기 + 댓글 참여",
         "모집 12.14~12.21",
-        "당첨 발표 12.20",
+        "당첨 발표 12.21",
         "사전 리뷰 실적 조건 없음(리뷰 미션은 당첨 후 안내)"
       ],
       "origin": "https://www.glowpick.com/events/15477",
@@ -3837,6 +3837,56 @@
       "origin": "https://x.com/oliveyoung/status/2132294507760877874",
       "apply": {
         "url": "https://x.com/oliveyoung/status/2132294507760877874"
+      },
+      "listed": "2026-12-14"
+    },
+    {
+      "id": "ev-naverbeauty-espoir-plump-cushion-rt",
+      "brand": "에스쁘아 (네이버 뷰티)",
+      "handle": "@NAVERBEAUTY · @espoir_story",
+      "platform": "x",
+      "category": "lip",
+      "kind": "repost",
+      "product": "NEW 플럼프 스킨 커버 쿠션 & 립들샷™ 틴티드 립세럼 시딩키트 — 3명, 팔로우 + RT + 댓글(인용 기대평 시 확률 UP)",
+      "start": "2026-12-14",
+      "end": "2026-12-20",
+      "announce": "2026-12-23",
+      "winners": 3,
+      "keywords": [
+        "참여 12/14(월)~12/20(일)",
+        "당첨자 발표 12/23(수) 개별 DM·게시물 답글",
+        "네이버뷰티 트위터 팔로우 + RT + 댓글",
+        "인용으로 기대평 남기면 당첨 확률 UP",
+        "구매 조건 없음",
+        "발표일 전 팔로우 취소 시 당첨 취소"
+      ],
+      "origin": "https://x.com/NAVERBEAUTY/status/2132309620924551523",
+      "apply": {
+        "url": "https://x.com/NAVERBEAUTY/status/2132309620924551523"
+      },
+      "listed": "2026-12-14"
+    },
+    {
+      "id": "ev-grabity-nowash-ampoule-rt",
+      "brand": "그래비티 (grabity)",
+      "handle": "@grabity_korea",
+      "platform": "x",
+      "category": "hair",
+      "kind": "repost",
+      "product": "신상 노워시 앰플 트리트먼트 — 3명, RT 추첨 (민스코 X 그래비티 마켓 오픈 기념)",
+      "start": "2026-12-14",
+      "end": "2026-12-20",
+      "announce": "2026-12-21",
+      "winners": 3,
+      "keywords": [
+        "RT만 하면 응모 완료",
+        "이벤트 기간 12/14~12/20 (마켓 오픈 7일간)",
+        "RT 이벤트는 12/21(월) 추첨 후 개별 DM 안내",
+        "구매 조건 없음"
+      ],
+      "origin": "https://x.com/grabity_korea/status/2132350398963040428",
+      "apply": {
+        "url": "https://x.com/grabity_korea/status/2132350398963040428"
       },
       "listed": "2026-12-14"
     }
