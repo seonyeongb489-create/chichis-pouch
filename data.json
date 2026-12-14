@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "items": [
     {
       "id": "sbedt-greentomato",
@@ -466,6 +466,30 @@
         "url": "https://forms.gle/qez7FrXy8GgQD4"
       },
       "listed": "2026-12-12"
+    },
+    {
+      "id": "glowpick-15477",
+      "brand": "마담래쉬",
+      "handle": null,
+      "platform": "glowpick",
+      "category": "lip",
+      "product": "커브드 노글루 속눈썹 [엘레강스] 25,000원 (35ea) — 'Hello Rookie! Vol 2.마담래쉬' 체험단 30명",
+      "start": "2026-12-14",
+      "end": "2026-12-21",
+      "announce": "2026-12-20",
+      "winners": 30,
+      "keywords": [
+        "회원 누구나 참여가능",
+        "이벤트 신청하기 + 댓글 참여",
+        "모집 12.14~12.21",
+        "당첨 발표 12.20",
+        "사전 리뷰 실적 조건 없음(리뷰 미션은 당첨 후 안내)"
+      ],
+      "origin": "https://www.glowpick.com/events/15477",
+      "apply": {
+        "url": "https://www.glowpick.com/events/15477"
+      },
+      "listed": "2026-12-14"
     }
   ],
   "events": [
@@ -3767,6 +3791,54 @@
         "url": "https://x.com/medipeel_/status/2131977416348213597"
       },
       "listed": "2026-12-13"
+    },
+    {
+      "id": "ev-bibiang-holiday-gift-rt",
+      "brand": "비비앙",
+      "handle": "@Bibiangofficial",
+      "platform": "x",
+      "category": "fragrance",
+      "kind": "repost",
+      "product": "홀리데이 시즌 기프트세트 — 3명, RT + 선물하고 싶은 비비앙 제품 답멘 (향 랜덤 발송)",
+      "start": "2026-12-14",
+      "end": "2027-01-03",
+      "announce": "2027-01-04",
+      "winners": 3,
+      "keywords": [
+        "RT + 답멘으로 선물하고 싶은 비비앙 제품 남기기",
+        "참여 12/14(월)~1/3(일)",
+        "당첨자 발표 1/4(월)",
+        "비공개 계정·DM 차단 시 당첨 안내 불가",
+        "구매 조건 없음"
+      ],
+      "origin": "https://x.com/Bibiangofficial/status/2132279620775063707",
+      "apply": {
+        "url": "https://x.com/Bibiangofficial/status/2132279620775063707"
+      },
+      "listed": "2026-12-14"
+    },
+    {
+      "id": "ev-oliveyoung-xmas-giftcard",
+      "brand": "올리브영",
+      "handle": "@oliveyoung",
+      "platform": "x",
+      "category": "multi",
+      "kind": "gift",
+      "product": "올리브영 크리스마스 기프트카드 1만원권 — 10명, 팔로우 + 좋아요(맘찍)",
+      "start": "2026-12-14",
+      "end": "2026-12-28",
+      "announce": "2026-12-28",
+      "winners": 10,
+      "keywords": [
+        "팔로우 + 좋아요(맘찍)",
+        "응모 마감일 미표기·당첨 발표 12/28(월)",
+        "구매 조건 없음"
+      ],
+      "origin": "https://x.com/oliveyoung/status/2132294507760877874",
+      "apply": {
+        "url": "https://x.com/oliveyoung/status/2132294507760877874"
+      },
+      "listed": "2026-12-14"
     }
   ]
 }
