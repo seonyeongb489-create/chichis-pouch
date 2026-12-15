@@ -619,6 +619,55 @@
         "url": "https://www.powderroom.co.kr/event/87912373"
       },
       "listed": "2026-12-15"
+    },
+    {
+      "id": "x-alterstereo-mood-stick-preround-50",
+      "brand": "얼터네이티브스테레오",
+      "handle": "@alterstereo",
+      "platform": "x",
+      "category": "lip",
+      "product": "무드 레이어 스틱 더블기획 2종 — X 사전체험단 50명 (첫돌 기념)",
+      "start": "2026-12-15",
+      "end": "2026-12-17",
+      "announce": "2026-12-21",
+      "winners": 50,
+      "keywords": [
+        "X 사전체험단 50명",
+        "모집 12/15(화)~12/17(목)",
+        "당첨자 발표 12/21(월)",
+        "본문 링크(구글폼)로 지원",
+        "게시 12/15 17:15"
+      ],
+      "origin": "https://x.com/alterstereo/status/2132751270922371203",
+      "apply": {
+        "url": "https://forms.gle/Mt25m22cHXLL6E4b9"
+      },
+      "listed": "2026-12-15"
+    },
+    {
+      "id": "x-intoyou-longwear-cushion-tester-10",
+      "brand": "인투유(INTO YOU)",
+      "handle": "@intoyou_kr",
+      "platform": "x",
+      "category": "base",
+      "product": "롱웨어 쿠션 파운데이션 — 도자기 피부 체험단 10명 (L01 브라이트 아이보리 5명·L02 내추럴 베이지 5명)",
+      "start": "2026-12-15",
+      "end": "2026-12-28",
+      "announce": "2026-12-29",
+      "winners": 10,
+      "keywords": [
+        "참여: 팔로우 + 답글로 \"참여 원합니다 + 원하는 호수\"",
+        "모집 12/15~12/28",
+        "당첨자 발표 12/29 개별 쪽지",
+        "미션: 수령 후 7일 내 핀터레스트 중녀 메이크업 X 후기",
+        "당첨 후 가이드 별도 전달",
+        "게시 12/15 19:19"
+      ],
+      "origin": "https://x.com/intoyou_kr/status/2132782698196582829",
+      "apply": {
+        "url": "https://x.com/intoyou_kr/status/2132782698196582829"
+      },
+      "listed": "2026-12-15"
     }
   ],
   "events": [
@@ -4323,6 +4372,84 @@
       "origin": "https://x.com/NAVERBEAUTY/status/2132671993883324810",
       "apply": {
         "url": "https://x.com/NAVERBEAUTY/status/2132671993883324810"
+      },
+      "listed": "2026-12-15"
+    },
+    {
+      "id": "ev-fillimilli-masquerade-invitation",
+      "brand": "필리밀리",
+      "handle": "@Fillimilli_kr",
+      "platform": "x",
+      "category": "multi",
+      "kind": "quote",
+      "product": "무도회 초대장 만들기 이벤트 — NEW 필리밀리 신제품 5명",
+      "start": "2026-12-15",
+      "end": "2026-12-20",
+      "announce": "2026-12-22",
+      "winners": 5,
+      "keywords": [
+        "참여: 팔로우 + 2P 예시 참고해 나만의 무도회 초대장 만들기 + 본 게시물 인용 RT",
+        "이벤트 기간 12/15(화)~12/20(일)",
+        "당첨자 발표 12/22(화) 개별 DM",
+        "경품 정체는 12/23 공개(신제품)",
+        "구매 조건 없음",
+        "게시 12/15 18:00"
+      ],
+      "origin": "https://x.com/Fillimilli_kr/status/2132762609334038555",
+      "apply": {
+        "url": "https://x.com/Fillimilli_kr/status/2132762609334038555"
+      },
+      "listed": "2026-12-15"
+    },
+    {
+      "id": "ev-tfit-6000-followers-product-hunt",
+      "brand": "티핏(TFIT)",
+      "handle": "@TFIT_KR",
+      "platform": "x",
+      "category": "multi",
+      "kind": "quote",
+      "product": "6천 팔 달성 기념 '티핏 월드 숨은 제품 찾기' — 6가지 선물 6명",
+      "start": "2026-12-15",
+      "end": "2026-12-20",
+      "announce": "2026-12-21",
+      "winners": 6,
+      "keywords": [
+        "참여: 팔로우 + 맘찍 + 이미지 속 숨은 제품 6개 찾아 동그라미 표시 후 인용",
+        "댓글로 축하 메시지 남기면 당첨 확률 UP",
+        "이벤트 기간 12/15~12/20",
+        "당첨자 발표 12/21 개별 DM",
+        "구매 조건 없음",
+        "게시 12/15 18:00"
+      ],
+      "origin": "https://x.com/TFIT_KR/status/2132762601302249981",
+      "apply": {
+        "url": "https://x.com/TFIT_KR/status/2132762601302249981"
+      },
+      "listed": "2026-12-15"
+    },
+    {
+      "id": "ev-naming-year-favorite-item-rt",
+      "brand": "네이밍",
+      "handle": "@naming_cosmetic",
+      "platform": "x",
+      "category": "multi",
+      "kind": "quote",
+      "product": "올해의 네이밍 애정템 1위 공개 기념 — 인용/RT로 최애 템 남기면 3명에게 그 제품",
+      "start": "2026-12-15",
+      "end": "2026-12-20",
+      "announce": "2026-12-21",
+      "winners": 3,
+      "keywords": [
+        "참여: 올해 제일 잘 쓴 네이밍템을 인용 RT로 남기기(쿠션·블러셔·립 모두 가능)",
+        "찐템 인증사진 있으면 가산",
+        "이벤트 기간 12/15(화)~12/20(일)",
+        "당첨자 발표 12/21(월) 3명 개별 DM",
+        "구매 조건 없음",
+        "게시 12/15 18:02"
+      ],
+      "origin": "https://x.com/naming_cosmetic/status/2132763157777318395",
+      "apply": {
+        "url": "https://x.com/naming_cosmetic/status/2132763157777318395"
       },
       "listed": "2026-12-15"
     }
