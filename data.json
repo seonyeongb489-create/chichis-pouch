@@ -675,6 +675,31 @@
         "url": "https://naver.me/Ix0ieHaO"
       },
       "listed": "2026-12-17"
+    },
+    {
+      "id": "x-sbedt-daiso-greenmeru-tester-50",
+      "brand": "성분에디터",
+      "handle": "@sbedt_kr",
+      "platform": "x",
+      "category": "skin",
+      "product": "겉보속촉 다이소 꿀조합(그린토마토앰플 + 머루포도 파우더) 체험단 50명 — 두 제품 조합 '화잘먹 레시피' 체험",
+      "start": "2026-12-17",
+      "end": "2026-12-21",
+      "announce": "2026-12-22",
+      "winners": 50,
+      "keywords": [
+        "참여: @sbedt_kr 팔로우 + 게시글 RT + 신청 폼 작성 + 간단한 후기 업로드 필수",
+        "당첨 인원 50명",
+        "참여 기간 ~12/21(월)까지",
+        "당첨자 발표 12/22(화)",
+        "구매·자부담 조건 없음",
+        "게시 12/17 16:46"
+      ],
+      "origin": "https://x.com/sbedt_kr/status/2133468773474873377",
+      "apply": {
+        "url": "https://forms.gle/dvNmgwCRk9uUjW"
+      },
+      "listed": "2026-12-17"
     }
   ],
   "events": [
@@ -4976,6 +5001,110 @@
       "origin": "https://x.com/missha_kr/status/2133432696294817935",
       "apply": {
         "url": "https://x.com/missha_kr/status/2133432696294817935"
+      },
+      "listed": "2026-12-17"
+    },
+    {
+      "id": "ev-cellfusionc-winter-glow-base-rt",
+      "brand": "셀퓨전씨",
+      "handle": "@cellfusionc_kr",
+      "platform": "x",
+      "category": "base",
+      "kind": "repost",
+      "product": "블레미쉬 밤 인텐시브 X 세라 듀이 세팅 미스트 듀오 5명 — 겨울 광채 베이스 루틴 RT 이벤트",
+      "start": "2026-12-17",
+      "end": "2026-12-21",
+      "announce": "2026-12-23",
+      "winners": 5,
+      "keywords": [
+        "참여: @cellfusionc_kr 팔로우 + 게시글 RT (댓글로 '겨울 광채 베이스가 가장 필요한 순간' 작성)",
+        "참여 기간 12/17(목)~12/21(월)",
+        "당첨자 발표 12/23(수)",
+        "경품 듀오 5인",
+        "구매 조건 없음",
+        "게시 12/17 14:00"
+      ],
+      "origin": "https://x.com/cellfusionc_kr/status/2133426972965339608",
+      "apply": {
+        "url": "https://x.com/cellfusionc_kr/status/2133426972965339608"
+      },
+      "listed": "2026-12-17"
+    },
+    {
+      "id": "ev-unove-seoul-my-soul-rt",
+      "brand": "어노브(UNOVE)",
+      "handle": "@UNOVE_KR",
+      "platform": "x",
+      "category": "hair",
+      "kind": "repost",
+      "product": "UNOVE X SEOUL MY SOUL — 어노브 트래블 키트 서울 에디션(서울 향 헤어마스크 + 서울 에디션 파우치) 10명",
+      "start": "2026-12-17",
+      "end": "2026-12-23",
+      "announce": "2026-12-24",
+      "winners": 10,
+      "keywords": [
+        "참여: @UNOVE_KR 팔로우 + 게시글 RT",
+        "응모 기간 12/17(목)~12/23(수)",
+        "당첨자 발표 12/24(목) 개별 DM",
+        "경품 10명 · 서울시 공식 브랜드 '서울마이소울' 콜라보 한정 키트",
+        "구매 조건 없음",
+        "게시 12/17 17:26"
+      ],
+      "origin": "https://x.com/UNOVE_KR/status/2133479049867800628",
+      "apply": {
+        "url": "https://x.com/UNOVE_KR/status/2133479049867800628"
+      },
+      "listed": "2026-12-17"
+    },
+    {
+      "id": "ev-lummir-crow-village-10",
+      "brand": "루미르",
+      "handle": "@lummir_makeup",
+      "platform": "x",
+      "category": "multi",
+      "kind": "repost",
+      "product": "라이트 온 아이즈 섀도우 팔레트 00 글리터 오너먼트 1개 — '까마귀 마을 주민 모집' 이벤트 10명",
+      "start": "2026-12-17",
+      "end": "2026-12-21",
+      "announce": "2026-12-22",
+      "winners": 10,
+      "keywords": [
+        "참여: @lummir_makeup 팔로우 + 게시글 RT",
+        "모집 12/17~21",
+        "입주자(당첨자) 발표 12/22(화)",
+        "경품 10명",
+        "구매 조건 없음",
+        "게시 12/17 13:37 (16:00 회차 누락분, 21:00 확인)"
+      ],
+      "origin": "https://x.com/lummir_makeup/status/2133421393878622696",
+      "apply": {
+        "url": "https://x.com/lummir_makeup/status/2133421393878622696"
+      },
+      "listed": "2026-12-17"
+    },
+    {
+      "id": "ev-juvelook-farewell-product-rt",
+      "brand": "쥬베룩 스킨케어",
+      "handle": "@juvelook_skin",
+      "platform": "x",
+      "category": "skin",
+      "kind": "repost",
+      "product": "쥬베룩 제품 몇 종(마케팅 담당자가 고른 제품, 본문 미명시) 5명 — 담당자 마지막 인사 RT 이벤트",
+      "start": "2026-12-17",
+      "end": "2026-12-23",
+      "announce": "2026-12-24",
+      "winners": 5,
+      "keywords": [
+        "참여: @juvelook_skin 팔로우 + 게시글 RT (둘 다 필수)",
+        "이벤트 기간 12/17(목)~12/23(수)",
+        "당첨자 발표 12/24(목) 개별 DM",
+        "당첨 5명 · 경품 상세는 게시 이미지 안내(본문 미기재)",
+        "구매 조건 없음",
+        "게시 12/17 18:01"
+      ],
+      "origin": "https://x.com/juvelook_skin/status/2133487675474862334",
+      "apply": {
+        "url": "https://x.com/juvelook_skin/status/2133487675474862334"
       },
       "listed": "2026-12-17"
     }
