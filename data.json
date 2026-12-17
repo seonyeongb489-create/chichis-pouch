@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "items": [
     {
       "id": "sbedt-greentomato",
@@ -23,30 +23,6 @@
         "url": "https://forms.gle/jGkrWe84BVoSKJtF8"
       },
       "listed": "2026-11-23"
-    },
-    {
-      "id": "glowpick-15464",
-      "brand": "루벨",
-      "handle": null,
-      "platform": "glowpick",
-      "category": "skin",
-      "product": "NAD 더마 리바이탈 버블 토너 145ml (38,000원) — 'Hello Rookie! Vol 1.' 체험단 30명",
-      "start": "2026-12-07",
-      "end": "2026-12-14",
-      "announce": "2026-12-14",
-      "winners": 30,
-      "keywords": [
-        "회원 누구나 참여가능",
-        "이벤트 신청 + 댓글(루벨에 대한 의견)",
-        "모집 12.07~12.14",
-        "당첨 발표 12.14",
-        "리뷰 미션은 당첨 후 안내(페이지 미표기)"
-      ],
-      "origin": "https://www.glowpick.com/events/15464",
-      "apply": {
-        "url": "https://www.glowpick.com/events/15464"
-      },
-      "listed": "2026-12-07"
     },
     {
       "id": "lashuim-barrier-sudding-cream-100",
@@ -220,54 +196,6 @@
       "listed": "2026-12-10"
     },
     {
-      "id": "powderroom-pantene-panthenol-capsule-100",
-      "brand": "팬틴",
-      "handle": "",
-      "platform": "powderroom",
-      "category": "hair",
-      "product": "판테놀 캡슐 트리트먼트 — 카페·블로그 체험단 100명",
-      "start": "2026-12-11",
-      "end": "2026-12-14",
-      "announce": "2026-12-16",
-      "winners": 100,
-      "keywords": [
-        "파우더룸 응모",
-        "카페·블로그 후기 작성",
-        "모집 12/11 10:00~12/14",
-        "당발 12/16·제품 발송 12/17",
-        "미션 12/18~12/23"
-      ],
-      "origin": "https://www.powderroom.co.kr/event/87912367",
-      "apply": {
-        "url": "https://www.powderroom.co.kr/event/87912367"
-      },
-      "listed": "2026-12-11"
-    },
-    {
-      "id": "powderroom-pantene-tangle-capsule-insta-100",
-      "brand": "팬틴",
-      "handle": "",
-      "platform": "powderroom",
-      "category": "hair",
-      "product": "탱글 캡슐 트리트먼트 — 인스타그램 체험단 100명",
-      "start": "2026-12-11",
-      "end": "2026-12-14",
-      "announce": "2026-12-16",
-      "winners": 100,
-      "keywords": [
-        "파우더룸 응모",
-        "인스타그램 후기 작성",
-        "모집 12/11 10:00~12/14",
-        "당발 12/16·제품 발송 12/17",
-        "상세 제공 제품 표기 '팬틴 판테놀 캡슐 트리트먼트'"
-      ],
-      "origin": "https://www.powderroom.co.kr/event/87912368",
-      "apply": {
-        "url": "https://www.powderroom.co.kr/event/87912368"
-      },
-      "listed": "2026-12-11"
-    },
-    {
       "id": "klairs-daiso-drop5-50",
       "brand": "클레어스",
       "handle": "@DearKlairs",
@@ -314,33 +242,6 @@
       "origin": "https://www.powderroom.co.kr/event/87912369",
       "apply": {
         "url": "https://www.powderroom.co.kr/event/87912369"
-      },
-      "listed": "2026-12-12"
-    },
-    {
-      "id": "forencos-glitter-glass-tester-50",
-      "brand": "포렌코즈",
-      "handle": "@forencos_x",
-      "platform": "x",
-      "category": "multi",
-      "product": "GLITTER × GLASS 체험단 — 글리터 1종 + 타투 글래스 틴트 2종(총 3종), 50명",
-      "start": "2026-12-11",
-      "end": "2026-12-14",
-      "announce": "2026-12-15",
-      "winners": 50,
-      "keywords": [
-        "포렌코즈 계정 팔로우",
-        "구글폼 신청",
-        "좋아요 + '신청 완료' 댓글",
-        "모집 12/11~12/14",
-        "제품 발송 12/15·리뷰 마감 12/27",
-        "베스트 리뷰어 3명 쿠션+컨실러 세트",
-        "게시 12/12 12:00",
-        "당발 12/15 이메일 개별 안내(게시 12/15 10:10)"
-      ],
-      "origin": "https://x.com/forencos_x/status/2131584829477257501",
-      "apply": {
-        "url": "https://forms.gle/qez7FrXy8GgQD4"
       },
       "listed": "2026-12-12"
     },
@@ -700,6 +601,31 @@
         "url": "https://x.com/theOkra_officia/status/2133125887365451942"
       },
       "listed": "2026-12-16"
+    },
+    {
+      "id": "x-amtree-cleansing-duo-20",
+      "brand": "에이엠트리(AmTree)",
+      "handle": "@AmTree_official",
+      "platform": "x",
+      "category": "skin",
+      "product": "멜로우 타임 클렌징밤 & 클리어 타임 클렌징폼(눈꽃밤+머랭폼) 세안 조합 체험단 20명",
+      "start": "2026-12-17",
+      "end": "2026-12-20",
+      "announce": "2026-12-21",
+      "winners": 20,
+      "keywords": [
+        "참여: 팔로우 + RT + 댓글에 🫧 남기기",
+        "모집 2026.12.17~12.20",
+        "추첨·발표 12/21 개별 DM",
+        "미션: 2026.12.31까지 개인 SNS에 리뷰 업로드 필수",
+        "구매·사전 리뷰 실적 조건 없음",
+        "게시 12/17 09:17"
+      ],
+      "origin": "https://x.com/AmTree_official/status/2133355747937521704",
+      "apply": {
+        "url": "https://x.com/AmTree_official/status/2133355747937521704"
+      },
+      "listed": "2026-12-17"
     }
   ],
   "events": [
@@ -4802,6 +4728,57 @@
         "url": "https://x.com/hince_official/status/2133116590401126759"
       },
       "listed": "2026-12-16"
+    },
+    {
+      "id": "ev-meditherapy-happymoonday-gift-bundle-rt",
+      "brand": "메디테라피 X 해피문데이",
+      "handle": "@meditherapy_kr × @happy_moonday",
+      "platform": "x",
+      "category": "skin",
+      "kind": "repost",
+      "product": "연말 콜라보 '산타의 선물 꾸러미' — 10명, 메디테라피 아다피노이드 스팟겔·토타롤 스프레이 세럼 + 해피문데이 유기농 생리대·LAB 콜라겐 글루타치온(양사 각각 발송, 중복 당첨 가능)",
+      "start": "2026-12-17",
+      "end": "2026-12-22",
+      "announce": "2026-12-23",
+      "winners": 10,
+      "keywords": [
+        "참여: 두 계정 팔로우 + 본 게시물 RT (양쪽 게시물 모두 RT하면 당첨 기회 2배)",
+        "참여 기간 12/17(목)~12/22(화)",
+        "당첨자 발표 12/23(수) 개별 DM · 10명",
+        "구매 조건 없음",
+        "경품 구성: 메디테라피 스팟겔 30ml·토타롤 스프레이 세럼 100ml / 해피문데이 생리대 중형·대형·콜라겐(건기식)",
+        "게시 12/17 10:01"
+      ],
+      "origin": "https://x.com/meditherapy_kr/status/2133366902714196400",
+      "apply": {
+        "url": "https://x.com/meditherapy_kr/status/2133366902714196400"
+      },
+      "listed": "2026-12-17"
+    },
+    {
+      "id": "ev-bibiang-kakao-wish-rt",
+      "brand": "비비앙",
+      "handle": "@Bibiangofficial",
+      "platform": "x",
+      "category": "fragrance",
+      "kind": "repost",
+      "product": "카카오톡 선물하기 찜 이벤트 — 비비앙 향수 50ML 기프트 세트 3명, RT + 카톡 선물하기 '찜' 캡처 답멘",
+      "start": "2026-12-17",
+      "end": "2026-12-22",
+      "announce": "2026-12-23",
+      "winners": 3,
+      "keywords": [
+        "참여: 카톡 선물하기 링크에서 '친구공개' 위시 하트 클릭 → RT + 캡처 답멘",
+        "참여 기간 12/17(목)~12/22(화)",
+        "당첨자 발표 12/23(수) · 3명",
+        "구매 조건 없음(찜만 하면 응모, 구매 시 홀리데이 캔들 증정은 별도 판촉)",
+        "게시 12/17 11:00"
+      ],
+      "origin": "https://x.com/Bibiangofficial/status/2133381671252529155",
+      "apply": {
+        "url": "https://x.com/Bibiangofficial/status/2133381671252529155"
+      },
+      "listed": "2026-12-17"
     }
   ]
 }
