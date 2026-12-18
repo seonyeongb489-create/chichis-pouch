@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "items": [
     {
       "id": "sbedt-greentomato",
@@ -50,78 +50,6 @@
       "listed": "2026-12-07"
     },
     {
-      "id": "tfit-glowpick-primer-20",
-      "brand": "티핏(TFIT)",
-      "handle": "@TFIT_KR",
-      "platform": "x",
-      "category": "multi",
-      "product": "2026 글로우픽 어워드 신제품 프라이머 부문 1위 기념 체험단 — 티핏 프라이머 2종 (20명)",
-      "start": "2026-12-08",
-      "end": "2026-12-15",
-      "announce": "2026-12-15",
-      "winners": 20,
-      "keywords": [
-        "팔로우+RT",
-        "댓글(써보고 싶은 프라이머와 이유)",
-        "구글폼 작성",
-        "모집 12/8~12/15",
-        "발표 12/15",
-        "제품 발송 12/18",
-        "업로드 ~12/31"
-      ],
-      "origin": "https://x.com/TFIT_KR/status/2130210786886705305",
-      "apply": {
-        "url": "https://docs.google.com/forms/d/e/1FAIpQLSfiNl8uz_tcl0L-G9MRDKh_fyQNVwb0PWPHfuitxHpGFIMwCQ/viewform"
-      },
-      "listed": "2026-12-08"
-    },
-    {
-      "id": "powderroom-salonia-metal-comb-20",
-      "brand": "살로니아",
-      "handle": "",
-      "platform": "powderroom",
-      "category": "hair",
-      "product": "글로시 케어 메탈 괄사 빗 — 인스타그램 릴스 체험단 20명",
-      "start": "2026-12-09",
-      "end": "2026-12-15",
-      "announce": "2026-12-17",
-      "winners": 20,
-      "keywords": [
-        "파우더룸 응모",
-        "인스타그램 릴스 후기",
-        "파우더룸 리뷰",
-        "당발 12/17"
-      ],
-      "origin": "https://www.powderroom.co.kr/event/87912365",
-      "apply": {
-        "url": "https://www.powderroom.co.kr/event/87912365"
-      },
-      "listed": "2026-12-09"
-    },
-    {
-      "id": "powderroom-salonia-cordless-iron-20",
-      "brand": "살로니아",
-      "handle": "",
-      "platform": "powderroom",
-      "category": "hair",
-      "product": "무선 스트레이트 고데기 — 인스타그램 릴스 체험단 20명",
-      "start": "2026-12-09",
-      "end": "2026-12-15",
-      "announce": "2026-12-17",
-      "winners": 20,
-      "keywords": [
-        "파우더룸 응모",
-        "인스타그램 릴스 후기",
-        "파우더룸 리뷰",
-        "당발 12/17"
-      ],
-      "origin": "https://www.powderroom.co.kr/event/87912366",
-      "apply": {
-        "url": "https://www.powderroom.co.kr/event/87912366"
-      },
-      "listed": "2026-12-09"
-    },
-    {
       "id": "holikaholika-piece-concealer-20",
       "brand": "홀리카홀리카",
       "handle": "@holikaholikakr",
@@ -170,32 +98,6 @@
       "listed": "2026-12-10"
     },
     {
-      "id": "merzy-slim-gel-liner-newcolor-20",
-      "brand": "메르지(MERZY)",
-      "handle": "@merzy_kr",
-      "platform": "x",
-      "category": "multi",
-      "product": "더 퍼스트 슬림 젤 아이라이너 신규 컬러 체험단 — 기획세트 2종(뉴트럴 블루밍·웜 베이크드) + 더스키 미·허브 미, 20인",
-      "start": "2026-12-10",
-      "end": "2026-12-15",
-      "announce": "2026-12-16",
-      "winners": 20,
-      "keywords": [
-        "머지 팔로우",
-        "해당 게시글 RT",
-        "구글폼 신청서 작성",
-        "모집 ~12/15(화)",
-        "당발 12/16 개별 DM",
-        "발송 12/17·후기 12/20~12/24",
-        "게시 12/10 19:01"
-      ],
-      "origin": "https://x.com/merzy_kr/status/2130965999675711990",
-      "apply": {
-        "url": "https://x.com/merzy_kr/status/2130965999675711990"
-      },
-      "listed": "2026-12-10"
-    },
-    {
       "id": "klairs-daiso-drop5-50",
       "brand": "클레어스",
       "handle": "@DearKlairs",
@@ -219,31 +121,6 @@
         "url": "https://naver.me/Fpwqjo08"
       },
       "listed": "2026-12-11"
-    },
-    {
-      "id": "powderroom-bonamedusa-artistic-fixer-100",
-      "brand": "보나메두사",
-      "handle": "",
-      "platform": "powderroom",
-      "category": "multi",
-      "product": "아티스틱 모드 픽서 60ml — 앱리뷰 체험단 100명",
-      "start": "2026-12-12",
-      "end": "2026-12-15",
-      "announce": "2026-12-17",
-      "winners": 100,
-      "keywords": [
-        "파우더룸 응모",
-        "파우더룸 APP/WEB 리뷰 작성",
-        "모집 12/12 10:00~12/15 23:59",
-        "당발 12/17 19:00·제품 발송 12/18",
-        "미션 12/22~12/26",
-        "우수 후기 3종 추가 증정"
-      ],
-      "origin": "https://www.powderroom.co.kr/event/87912369",
-      "apply": {
-        "url": "https://www.powderroom.co.kr/event/87912369"
-      },
-      "listed": "2026-12-12"
     },
     {
       "id": "glowpick-15477",
@@ -700,6 +577,82 @@
         "url": "https://forms.gle/dvNmgwCRk9uUjW"
       },
       "listed": "2026-12-17"
+    },
+    {
+      "id": "powderroom-hanyul-mugwort-packfoam-curator-80",
+      "brand": "한율",
+      "handle": "",
+      "platform": "powderroom",
+      "category": "skin",
+      "product": "어린쑥 클렌징 흡착 팩폼 — 올리브영 쇼핑 큐레이터 인스타그램 릴스 체험단 80명",
+      "start": "2026-12-18",
+      "end": "2026-12-23",
+      "announce": "2026-12-28",
+      "winners": 80,
+      "keywords": [
+        "파우더룸 응모",
+        "인스타그램 릴스 후기 + 올리브영 쇼핑 큐레이터 제품 링크 포함 스토리(하이라이트 필수)",
+        "모집 12/18 10:00~12/23 23:59",
+        "당발 12/28 19:00·제품 발송 12/29",
+        "미션 12/30~2027-01-04",
+        "사전 리뷰 실적 조건 없음",
+        "12/18 10:00 개시(PREPARING→RECRUITING) 확인"
+      ],
+      "origin": "https://www.powderroom.co.kr/event/87912363",
+      "apply": {
+        "url": "https://www.powderroom.co.kr/event/87912363"
+      },
+      "listed": "2026-12-18"
+    },
+    {
+      "id": "glowpick-15486",
+      "brand": "보브",
+      "handle": null,
+      "platform": "glowpick",
+      "category": "lip",
+      "product": "캐시미어 립스틱 [03 클래시 레드 & 04 로즈 베이지] & 새틴 슬립 립스틱 [02 루비 레드 & 04 더스트 피치] — 인스타그램 릴스 리뷰어 20명",
+      "start": "2026-12-18",
+      "end": "2026-12-23",
+      "announce": "2026-12-23",
+      "winners": 20,
+      "keywords": [
+        "인스타그램 이용자 누구나 참여 가능(사전 리뷰 실적 조건 없음)",
+        "릴스 체험단 신청하기",
+        "모집 12.18~12.23",
+        "당첨 발표 12.23 · 리뷰 마감 12.30",
+        "미션: 20초 이상 영상 + 텍스트 리뷰, 게시글 3개월 유지",
+        "참여 33명·댓글 2 (12/18 11:10 기준)"
+      ],
+      "origin": "https://www.glowpick.com/events/15486",
+      "apply": {
+        "url": "https://www.glowpick.com/events/15486"
+      },
+      "listed": "2026-12-18"
+    },
+    {
+      "id": "glowpick-15487",
+      "brand": "달바",
+      "handle": null,
+      "platform": "glowpick",
+      "category": "skin",
+      "product": "화이트 트러플 퍼스트 스프레이 세럼 프로 투엑스 펩타이드 120ml (43,000원) — 엑스 리뷰어 20명",
+      "start": "2026-12-18",
+      "end": "2026-12-23",
+      "announce": "2026-12-23",
+      "winners": 20,
+      "keywords": [
+        "엑스 이용자 누구나 참여 가능(사전 리뷰 실적 조건 없음)",
+        "엑스 체험단 신청하기",
+        "모집 12.18~12.23",
+        "당첨 발표 12.23 · 리뷰 마감 12.30",
+        "미션: 사진 3장 이상 + 텍스트 리뷰, 게시글 3개월 유지, @glowpick_x 태그",
+        "참여 36명 (12/18 11:10 기준)"
+      ],
+      "origin": "https://www.glowpick.com/events/15487",
+      "apply": {
+        "url": "https://www.glowpick.com/events/15487"
+      },
+      "listed": "2026-12-18"
     }
   ],
   "events": [
@@ -5107,6 +5060,58 @@
         "url": "https://x.com/juvelook_skin/status/2133487675474862334"
       },
       "listed": "2026-12-17"
+    },
+    {
+      "id": "ev-sensel-quickboost-pinkwing-rt",
+      "brand": "센슬(SENSEL)",
+      "handle": "@senselbeauty_kr",
+      "platform": "x",
+      "category": "lip",
+      "kind": "repost",
+      "product": "퀵 부스트 핑크 윙 기획 세트(퀵 부스트 핑크윙 + 퍼글러 거울) — 10명",
+      "start": "2026-12-18",
+      "end": "2026-12-21",
+      "announce": "2026-12-23",
+      "winners": 10,
+      "keywords": [
+        "참여: @senselbeauty_kr 팔로우 + 게시글 RT + 인용으로 짧은 기대평",
+        "신청 ~12/21(월)",
+        "당첨자 발표 12/23(수) 개별 연락",
+        "경품 10명 · 퀵 부스트 핑크 윙 기획 세트",
+        "구매 조건 없음",
+        "게시 12/18 10:00"
+      ],
+      "origin": "https://x.com/senselbeauty_kr/status/2133728964892070019",
+      "apply": {
+        "url": "https://x.com/senselbeauty_kr/status/2133728964892070019"
+      },
+      "listed": "2026-12-18"
+    },
+    {
+      "id": "ev-oliveyoung-village-giftcard-rt",
+      "brand": "올리브영",
+      "handle": "@oliveyoung",
+      "platform": "x",
+      "category": "multi",
+      "kind": "gift",
+      "product": "이 마을 주민 RT 이벤트 — 올리브영 기프트카드 1만원권 5명",
+      "start": "2026-12-18",
+      "end": "2026-12-30",
+      "announce": "2026-12-30",
+      "winners": 5,
+      "keywords": [
+        "팔로우 + RT",
+        "응모 마감일 미표기 → 발표일(12/30) 기준",
+        "당첨자 발표 12/30(수)",
+        "올리브영 기프트카드 1만원권 5명",
+        "구매 조건 없음",
+        "게시 12/18 11:00"
+      ],
+      "origin": "https://x.com/oliveyoung/status/2133744067531944324",
+      "apply": {
+        "url": "https://x.com/oliveyoung/status/2133744067531944324"
+      },
+      "listed": "2026-12-18"
     }
   ]
 }
