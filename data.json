@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "items": [
     {
       "id": "sbedt-greentomato",
@@ -50,30 +50,6 @@
       "listed": "2026-12-07"
     },
     {
-      "id": "holikaholika-piece-concealer-20",
-      "brand": "홀리카홀리카",
-      "handle": "@holikaholikakr",
-      "platform": "x",
-      "category": "multi",
-      "product": "NEW 마이 페이브 피스 컨실러 7종(컨실블러셔·컨실라이터) + 4구 공용기 + 핑거 퍼프 + 플랫 페이스 브러쉬 — 어른여자 볼꾸 체험단 20인",
-      "start": "2026-12-09",
-      "end": "2026-12-16",
-      "announce": "2026-12-18",
-      "winners": 20,
-      "keywords": [
-        "팔로우+신청폼+RT",
-        "댓글에 픽 볼꾸 컬러",
-        "신청 ~12/16",
-        "발표 12/18 개별 연락",
-        "X 리뷰 게시 ~12/31"
-      ],
-      "origin": "https://x.com/holikaholikakr/status/2130542731793707348",
-      "apply": {
-        "url": "https://forms.gle/7A5LMhz1DX9NEQ"
-      },
-      "listed": "2026-12-09"
-    },
-    {
       "id": "glowpick-15470",
       "brand": "큐어코드",
       "handle": null,
@@ -96,31 +72,6 @@
         "url": "https://www.glowpick.com/events/15470"
       },
       "listed": "2026-12-10"
-    },
-    {
-      "id": "klairs-daiso-drop5-50",
-      "brand": "클레어스",
-      "handle": "@DearKlairs",
-      "platform": "x",
-      "category": "skin",
-      "product": "클레어스x다이소 런칭 기념 드롭 5종 체험단 50인 — 블루 피디알엔·글루타티온·나이아신·엔에이디·비타민",
-      "start": "2026-12-11",
-      "end": "2026-12-16",
-      "announce": "2026-12-16",
-      "winners": 50,
-      "keywords": [
-        "팔로우 + RT·인용(기대되는 조합)",
-        "네이버폼 신청",
-        "모집 12/11~12/16·발표 12/16 이후 개별 DM",
-        "후기 업로드 ~2027/1/6 필수",
-        "우수 리뷰어 블루4종 시딩키트",
-        "게시 12/11 18:06"
-      ],
-      "origin": "https://x.com/DearKlairs/status/2131314681948340661",
-      "apply": {
-        "url": "https://naver.me/Fpwqjo08"
-      },
-      "listed": "2026-12-11"
     },
     {
       "id": "glowpick-15477",
@@ -726,6 +677,30 @@
         "url": "https://docs.google.com/forms/d/e/1FAIpQLSddl44eiwsWrzxPQ0i4PvnonsyAfGvcO2VO5tRwWeFIjq59WA/viewform"
       },
       "listed": "2026-12-18"
+    },
+    {
+      "id": "x-sampar-lip-oil-trio-15",
+      "brand": "쌍빠(SAMPAR)",
+      "handle": "@sampar_kor",
+      "platform": "x",
+      "category": "lip",
+      "product": "립오일 3종 체험단 15명 — 쌍빠산타의 크리스마스 선물",
+      "start": "2026-12-18",
+      "end": "2026-12-21",
+      "announce": "2026-12-22",
+      "winners": 15,
+      "keywords": [
+        "참여: @sampar_kor 팔로우 + 이벤트 게시글 인용(기대평) + 맘찍",
+        "모집 12/18~12/21 · 당첨자 발표 12/22",
+        "미션: 자유 형식 후기 작성",
+        "립오일 3종 · 15명",
+        "구매 조건·사전 리뷰 실적 조건 없음 · 게시 12/18 16:39"
+      ],
+      "origin": "https://x.com/sampar_kor/status/2133829410356871411",
+      "apply": {
+        "url": "https://x.com/sampar_kor/status/2133829410356871411"
+      },
+      "listed": "2026-12-19"
     }
   ],
   "events": [
@@ -5586,6 +5561,31 @@
         "url": "https://x.com/SKIN1004_KOR/status/2133875782112231865"
       },
       "listed": "2026-12-18"
+    },
+    {
+      "id": "ev-bouquetgarni-bodymist-giftset-rt",
+      "brand": "부케가르니",
+      "handle": "@bouquetgarni_kr",
+      "platform": "x",
+      "category": "fragrance",
+      "kind": "repost",
+      "product": "바디미스트 선물세트 — '산타가 준비한 특별한 선물' RT 이벤트 5명",
+      "start": "2026-12-18",
+      "end": "2026-12-21",
+      "announce": "2026-12-21",
+      "winners": 5,
+      "keywords": [
+        "참여: @bouquetgarni_kr 팔로우 + 게시글 RT",
+        "당첨자 발표 12/21 (브랜드 답글 표기)",
+        "경품: 바디미스트 선물세트 · 5명",
+        "응모 마감일 미표기 → 발표일(12/21) 기준",
+        "구매 조건 없음 · 게시 12/18 12:30"
+      ],
+      "origin": "https://x.com/bouquetgarni_kr/status/2133751750352105758",
+      "apply": {
+        "url": "https://x.com/bouquetgarni_kr/status/2133751750352105758"
+      },
+      "listed": "2026-12-19"
     }
   ]
 }
