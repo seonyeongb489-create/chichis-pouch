@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "items": [
     {
       "id": "sbedt-greentomato",
@@ -25,55 +25,6 @@
       "listed": "2026-11-23"
     },
     {
-      "id": "lashuim-barrier-sudding-cream-100",
-      "brand": "라쉼",
-      "handle": "@La_Shuim",
-      "platform": "x",
-      "category": "skin",
-      "product": "장벽크림 / 수딩크림 중 택1 — 체험단 100명 (각 50명)",
-      "start": "2026-12-07",
-      "end": "2026-12-17",
-      "announce": "2026-12-21",
-      "winners": 100,
-      "keywords": [
-        "팔로우",
-        "인용RT",
-        "신청 폼 작성",
-        "신청 ~12/17(목)",
-        "발표 12/21(월)",
-        "리뷰 12/21~1/6"
-      ],
-      "origin": "https://x.com/La_Shuim/status/2129751328897618287",
-      "apply": {
-        "url": "https://forms.gle/cXCURURv6KeCGy"
-      },
-      "listed": "2026-12-07"
-    },
-    {
-      "id": "glowpick-15470",
-      "brand": "큐어코드",
-      "handle": null,
-      "platform": "glowpick",
-      "category": "skin",
-      "product": "Chat 글로리 Vol 1.큐어코드 — 포어 리파이닝 토너·멜라캄 세럼·더블 베리어 크림 라인 체험단 30명",
-      "start": "2026-12-10",
-      "end": "2026-12-17",
-      "announce": "2026-12-17",
-      "winners": 30,
-      "keywords": [
-        "회원 누구나 참여가능",
-        "이벤트 신청 + 댓글 참여",
-        "모집 12.10~12.17",
-        "당첨 발표 12.17",
-        "리뷰 미션 페이지 미표기"
-      ],
-      "origin": "https://www.glowpick.com/events/15470",
-      "apply": {
-        "url": "https://www.glowpick.com/events/15470"
-      },
-      "listed": "2026-12-10"
-    },
-    {
       "id": "glowpick-15477",
       "brand": "마담래쉬",
       "handle": null,
@@ -94,33 +45,6 @@
       "origin": "https://www.glowpick.com/events/15477",
       "apply": {
         "url": "https://www.glowpick.com/events/15477"
-      },
-      "listed": "2026-12-14"
-    },
-    {
-      "id": "bringgreen-mommycare-joint-tester-30",
-      "brand": "브링그린 X 마미케어",
-      "handle": "@bringgreen_kr",
-      "platform": "x",
-      "category": "skin",
-      "product": "쌈무정식 최강 궁합 공동 체험단 — 브링그린 알로에 97% 수딩 젤 + 마미케어 바다포도 스킨팩 (총 50인 · 12/16 30→50인 증원)",
-      "start": "2026-12-14",
-      "end": "2026-12-17",
-      "announce": "2026-12-18",
-      "winners": 50,
-      "keywords": [
-        "해당 게시물 RT + 브링그린 X 팔로우 + 인용 기대평",
-        "12월 내 간단한 후기 업로드 필수",
-        "참여 12/14(월)~12/17(목)",
-        "선정 발표 12/18(금) 개별 DM",
-        "마미케어 X에서도 30인 별도 모집",
-        "리뷰 가이드는 참고용·별도 검수 없음",
-        "게시 12/14 17:00",
-        "12/16 15:54 50인으로 증원 공지"
-      ],
-      "origin": "https://x.com/bringgreen_kr/status/2132385113820598664",
-      "apply": {
-        "url": "https://x.com/bringgreen_kr/status/2132385113820598664"
       },
       "listed": "2026-12-14"
     },
@@ -223,30 +147,6 @@
       "origin": "https://www.powderroom.co.kr/event/87912373",
       "apply": {
         "url": "https://www.powderroom.co.kr/event/87912373"
-      },
-      "listed": "2026-12-15"
-    },
-    {
-      "id": "x-alterstereo-mood-stick-preround-50",
-      "brand": "얼터네이티브스테레오",
-      "handle": "@alterstereo",
-      "platform": "x",
-      "category": "lip",
-      "product": "무드 레이어 스틱 더블기획 2종 — X 사전체험단 50명 (첫돌 기념)",
-      "start": "2026-12-15",
-      "end": "2026-12-17",
-      "announce": "2026-12-21",
-      "winners": 50,
-      "keywords": [
-        "X 사전체험단 50명",
-        "모집 12/15(화)~12/17(목)",
-        "당첨자 발표 12/21(월)",
-        "본문 링크(구글폼)로 지원",
-        "게시 12/15 17:15"
-      ],
-      "origin": "https://x.com/alterstereo/status/2132751270922371203",
-      "apply": {
-        "url": "https://forms.gle/Mt25m22cHXLL6E4b9"
       },
       "listed": "2026-12-15"
     },
