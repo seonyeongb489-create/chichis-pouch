@@ -627,6 +627,32 @@
         "url": "https://www.powderroom.co.kr/event/87912377"
       },
       "listed": "2026-12-22"
+    },
+    {
+      "id": "x-paparecipe-noble-lat-exosome-toner-20",
+      "brand": "파파레서피(paparecipe)",
+      "handle": "@paparecipe_kr",
+      "platform": "x",
+      "category": "skin",
+      "product": "신제품 '노블 랏 엑소좀 퍼밍 에센스 토너' 체험단 20명 — 포도 엑소좀·PDRN 퍼밍 에센스 토너 리뷰 체험단",
+      "start": "2026-12-22",
+      "end": "2026-12-27",
+      "announce": "2026-12-28",
+      "winners": 20,
+      "keywords": [
+        "참여: @paparecipe_kr 팔로우 + 게시물 참여 댓글 작성 + RT + 프로필 링크(linktr.ee/paparecipe_kr)의 신청 구글폼 제출",
+        "모집 12/22(화)~12/27(일) · 20명",
+        "당첨자 발표 12/28(월) 개별 DM · 리뷰 작성 기간 ~2027-01-10(일)",
+        "우수리뷰: 영상 리뷰 작성 시 확률 UP · 10만원 상당 파파레서피 기프트박스 3명 (발표 1/13)",
+        "제공: 노블 랏 엑소좀 퍼밍 에센스 토너 — 그레이몰드/포도열매발효추출물 80%·포도 엑소좀·포도 PDRN·펩타이드 콤플렉스",
+        "구매 조건·사전 리뷰 실적 조건 없음(당첨 후 리뷰 필수) · 게시 12/22 14:06",
+        "링크트리 프로필에 별도 '인스타그램 체험단' 구글폼도 있음(같은 제품·같은 일정, 인스타 채널 @paparecipe_official) — 이 항목은 X 체험단"
+      ],
+      "origin": "https://x.com/paparecipe_kr/status/2135240427934724551",
+      "apply": {
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSeNgP2phMdw68mQLroOPjx9VPAwwfqArQ-RIC0RYsfLtdjcvg/viewform"
+      },
+      "listed": "2026-12-22"
     }
   ],
   "events": [
@@ -5933,6 +5959,80 @@
       "origin": "https://x.com/mixsoon_kr/status/2135027528628613391",
       "apply": {
         "url": "https://x.com/mixsoon_kr/status/2135027528628613391"
+      },
+      "listed": "2026-12-22"
+    },
+    {
+      "id": "ev-deardahlia-christmas-best10",
+      "brand": "디어달리아(Dear Dahlia)",
+      "handle": "@deardahlia_kr",
+      "platform": "x",
+      "category": "multi",
+      "kind": "comment",
+      "product": "🎄 DEAR DAHLIA CHRISTMAS — 베스트 제품 10종 선물 이벤트, 5명 (팔로우+RT+댓글)",
+      "start": "2026-12-21",
+      "end": "2026-12-25",
+      "announce": "2026-12-29",
+      "winners": 5,
+      "keywords": [
+        "참여: @deardahlia_kr 팔로우 + 본 게시글 RT + 댓글로 '크리스마스에 가장 받고 싶은 디어달리아 제품' 남기기",
+        "이벤트 참여 기간 12/21(월)~12/25(금) · 당첨 발표 12/29(화) · 총 5명 추첨",
+        "경품: 디어달리아 베스트 제품 10종",
+        "구매 조건 없음 · 게시 12/21 17:36",
+        "12/21 21:00·12/22 11:00 회차에서 공식 계정 미추적으로 미확인이던 건 — 신규 포착 공식 계정 @deardahlia_kr 게시 원문 확인 후 등록"
+      ],
+      "origin": "https://x.com/deardahlia_kr/status/2134930985641013394",
+      "apply": {
+        "url": "https://x.com/deardahlia_kr/status/2134930985641013394"
+      },
+      "listed": "2026-12-22"
+    },
+    {
+      "id": "ev-hyaah-christmas-wish-quote",
+      "brand": "히야(HYAAH)",
+      "handle": "@Hyaah_official",
+      "platform": "x",
+      "category": "skin",
+      "kind": "quote",
+      "product": "크리스마스 이벤트 — 인용으로 크리스마스 위시 빌기, 유리알 광택듀오(호호밤+에센셜워터) 2명",
+      "start": "2026-12-22",
+      "end": "2026-12-27",
+      "announce": "2026-12-28",
+      "winners": 2,
+      "keywords": [
+        "참여: @Hyaah_official 팔로우 + 게시글 인용 RT(인용으로 크리스마스 위시 빌기)",
+        "이벤트 기한 ~12/27(일) · 당첨자 2명 · 발표 12/28(월)",
+        "경품: 유리알 광택듀오 (호호밤 + 에센셜워터)",
+        "본문 12/22 13:59 게시 · 참여 방법 타래 12/22 14:00 게시(본문에 #이벤트 #RT_이벤트 #RT인용이벤트)",
+        "구매 조건 없음"
+      ],
+      "origin": "https://x.com/Hyaah_official/status/2135238852831011159",
+      "apply": {
+        "url": "https://x.com/Hyaah_official/status/2135238852831011159"
+      },
+      "listed": "2026-12-22"
+    },
+    {
+      "id": "ev-feev-christmas-santa-rt",
+      "brand": "피브(FEEV)",
+      "handle": "@feev_official",
+      "platform": "x",
+      "category": "multi",
+      "kind": "quote",
+      "product": "산타보다 조금 일찍 도착했습니다 — 연말 편지 & 크리스마스 선물 RT 이벤트, 3명 (비비 호수·립 컬러 선택)",
+      "start": "2026-12-22",
+      "end": "2026-12-25",
+      "announce": "2026-12-28",
+      "winners": 3,
+      "keywords": [
+        "참여: @feev_official 팔로우 + 좋아요 + 인용으로 원하는 비비 호수와 립 컬러 적기",
+        "이벤트 기간 12/22(화)~12/25(금) · 당첨자 발표 12/28(월) · 3명 개별 DM",
+        "경품: 피브 연말 편지와 크리스마스 선물(원하는 비비 호수·립 컬러)",
+        "구매 조건 없음 · 게시 12/22 16:05"
+      ],
+      "origin": "https://x.com/feev_official/status/2135270437357776940",
+      "apply": {
+        "url": "https://x.com/feev_official/status/2135270437357776940"
       },
       "listed": "2026-12-22"
     }
