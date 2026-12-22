@@ -653,6 +653,30 @@
         "url": "https://docs.google.com/forms/d/e/1FAIpQLSeNgP2phMdw68mQLroOPjx9VPAwwfqArQ-RIC0RYsfLtdjcvg/viewform"
       },
       "listed": "2026-12-22"
+    },
+    {
+      "id": "x-ololalens-linen-1day-tester-20",
+      "brand": "오로라렌즈(OLOLA)",
+      "handle": "@ololalens",
+      "platform": "x",
+      "category": "multi",
+      "product": "리넨 원데이 체험단 모집 — 컬러별 10명 총 20명 (리넨 코지 베이지·리넨 코지 그레이)",
+      "start": "2026-12-22",
+      "end": "2026-12-27",
+      "announce": "2026-12-28",
+      "winners": 20,
+      "keywords": [
+        "참여: 오로라렌즈 공식 홈페이지(o-lola.co.kr/event/product_tester.html)의 '체험단 신청하기' 팝업에서 신청(구글폼 전송) — 1인 1회",
+        "모집 12/22(화) 00:00~12/27(일) 23:59 · 컬러별 10명 총 20명 · 체험단 발표 12/28(월) 오후 알림톡 개별 안내",
+        "활동 기간 ~2027-01-14(목) · SNS 리뷰와 오로라렌즈 공식 홈페이지 리뷰 필수 · 모든 미션 완료 시 적립금 2,000원 추가 지급",
+        "제공: 리넨 원데이 컬러렌즈(그래픽 직경 13.2mm) — 리넨 코지 베이지 / 리넨 코지 그레이 중 선택(컬러별 10명)",
+        "구매 조건·사전 리뷰 실적 조건 없음 · 게시 12/22 18:00"
+      ],
+      "origin": "https://x.com/ololalens/status/2135299490890547257",
+      "apply": {
+        "url": "https://o-lola.co.kr/event/product_tester.html"
+      },
+      "listed": "2026-12-22"
     }
   ],
   "events": [
@@ -6033,6 +6057,223 @@
       "origin": "https://x.com/feev_official/status/2135270437357776940",
       "apply": {
         "url": "https://x.com/feev_official/status/2135270437357776940"
+      },
+      "listed": "2026-12-22"
+    },
+    {
+      "id": "ev-ynm-heart-milk-tint-christmas",
+      "brand": "와이엔엠(YNM)",
+      "handle": "@YNM_Official_kr",
+      "platform": "x",
+      "category": "lip",
+      "kind": "comment",
+      "product": "🎀 크리스마스 이벤트 — 하트 밀크 틴트 웜·쿨 원하는 타입 댓글 응모, 20명",
+      "start": "2026-12-22",
+      "end": "2026-12-27",
+      "announce": "2026-12-28",
+      "winners": 20,
+      "keywords": [
+        "참여: @YNM_Official_kr 팔로우 + RT + 댓글로 웜/쿨 원하는 타입 남기기 (웜: 01호·03호·04호 / 쿨: 02호·05호·06호)",
+        "이벤트 기간 12/22~12/27 · 당발 12/28(월) · 20명 개별 DM",
+        "경품: 하트 밀크 틴트 (원하는 웜·쿨 타입/호수)",
+        "구매 조건 없음 · 게시 12/22 16:22"
+      ],
+      "origin": "https://x.com/YNM_Official_kr/status/2135274734506127403",
+      "apply": {
+        "url": "https://x.com/YNM_Official_kr/status/2135274734506127403"
+      },
+      "listed": "2026-12-22"
+    },
+    {
+      "id": "ev-leivy-christmas-gift-wrap-rt",
+      "brand": "레이비(Leivy)",
+      "handle": "@Leivy_kr",
+      "platform": "x",
+      "category": "skin",
+      "kind": "comment",
+      "product": "🎄 크리스마스 선물 포장 이벤트 — 직접 고른 미니어처 + 레이비 크리스마스 선물, 10명",
+      "start": "2026-12-22",
+      "end": "2026-12-29",
+      "announce": null,
+      "winners": 10,
+      "keywords": [
+        "참여: christmasleivy.netlify.app에서 선물 포장하기 → 상자에 내 닉네임 적기 → 닉네임이 적힌 화면 캡처를 댓글로 → 게시글 RT",
+        "이벤트 기간 12/22~12/29(후속 공지 16:55 '이벤트 마감일 12월 29일!!!') · 당첨자 10명 · 발표일 미표기",
+        "경품: 트친이 직접 고른 미니어처 + 레이비가 준비한 크리스마스 선물",
+        "구매 조건 없음 · 게시 12/22 16:47"
+      ],
+      "origin": "https://x.com/Leivy_kr/status/2135281106895401179",
+      "apply": {
+        "url": "https://christmasleivy.netlify.app"
+      },
+      "listed": "2026-12-22"
+    },
+    {
+      "id": "ev-abib-christmas-pad-rt",
+      "brand": "아비브(Abib)",
+      "handle": "@Abib_official",
+      "platform": "x",
+      "category": "skin",
+      "kind": "quote",
+      "product": "🎄 크리스마스 깜짝 선물 — 받고 싶은 아비브 패드와 피부 고민 RT 이벤트, 10명",
+      "start": "2026-12-22",
+      "end": "2026-12-23",
+      "announce": "2026-12-24",
+      "winners": 10,
+      "keywords": [
+        "참여: 게시글 RT(인용)로 선물로 받고 싶은 아비브 패드와 피부 고민 남기기 (별도 팔로우 요구 문구 없음)",
+        "일정 ~12/23(수)까지 · 당첨자 선정 12/24(목) 개별 발표 · 10명 추첨",
+        "경품: 원하는 아비브 패드 (어성초·수분초·PDRN·흔적 에센스 패드 등)",
+        "구매 조건 없음 · 게시 12/22 17:00"
+      ],
+      "origin": "https://x.com/Abib_official/status/2135284216690786379",
+      "apply": {
+        "url": "https://x.com/Abib_official/status/2135284216690786379"
+      },
+      "listed": "2026-12-22"
+    },
+    {
+      "id": "ev-ibodle-ccp-pad-bodeul-rt",
+      "brand": "아이보들",
+      "handle": "@ibodle_official",
+      "platform": "x",
+      "category": "skin",
+      "kind": "comment",
+      "product": "🎄 CCP 패드 + 세상에 하나뿐인 보들이 인형(트리 옷 포함) RT 이벤트, 1명",
+      "start": "2026-12-22",
+      "end": "2026-12-29",
+      "announce": "2026-12-30",
+      "winners": 1,
+      "keywords": [
+        "참여: @ibodle_official 팔로우 + RT + 댓글에 기대평 남기기",
+        "참여기간 12/22~12/29 · 당발 12/30(수) · 1명",
+        "경품: 아이보들 CCP 패드와 하나뿐인 보들이 인형(트리 옷까지 포함)",
+        "구매 조건 없음 · 게시 12/22 17:00 · 12/22 16:25 '보들이와 함께 선물하고 싶어 팀장님 조르는 중' 예고의 본편"
+      ],
+      "origin": "https://x.com/ibodle_official/status/2135284217177362874",
+      "apply": {
+        "url": "https://x.com/ibodle_official/status/2135284217177362874"
+      },
+      "listed": "2026-12-22"
+    },
+    {
+      "id": "ev-tiptoe-december-letter",
+      "brand": "팁토우(TIPTOE)",
+      "handle": "@tiptoe_kr",
+      "platform": "x",
+      "category": "multi",
+      "kind": "repost",
+      "product": "💌 December Letter — 팁산타의 크리스마스 선물 보따리 RT 이벤트, 5명",
+      "start": "2026-12-22",
+      "end": "2026-12-27",
+      "announce": "2026-12-28",
+      "winners": 5,
+      "keywords": [
+        "참여: 팁토우 팔로우 + RT",
+        "모집 ~12/27(일) · 당첨 인원 5명 · 12/28(월) 발표(당첨자 개별 DM)",
+        "경품: 위시 터치 아이 팔레트 02 머큐리 그레이 바이뮤 · 젤리스틱 001 토슈즈 · 네일 폴리쉬 224 포도톡 · 위시 글레이즈 틴트 201 토슈즈 엔젤 · 글로윗 틴트 115 베어 스텝",
+        "구매 조건 없음 · 게시 12/22 17:00"
+      ],
+      "origin": "https://x.com/tiptoe_kr/status/2135284214610485638",
+      "apply": {
+        "url": "https://x.com/tiptoe_kr/status/2135284214610485638"
+      },
+      "listed": "2026-12-22"
+    },
+    {
+      "id": "ev-offlow-2027-wish-quote",
+      "brand": "오플로우(offlow)",
+      "handle": "@offlow_makeup",
+      "platform": "x",
+      "category": "lip",
+      "kind": "quote",
+      "product": "팥죽 컬러 D08 플럼 누아르 & 원하는 컬러(전 라인) — 2027년 소원 인용 RT 이벤트, 10명",
+      "start": "2026-12-22",
+      "end": "2026-12-24",
+      "announce": "2026-12-28",
+      "winners": 10,
+      "keywords": [
+        "참여: @offlow_makeup 팔로우 + 위 게시물 마음(좋아요) 및 인용해 꼭 이루고 싶은 2027년 소원 적기",
+        "이벤트 기한 12/22~12/24 · 당발 12/28 · 10명 (기한 이후 참여자는 당첨 제외)",
+        "경품: 팥죽 컬러 D08 플럼 누아르 및 원하는 컬러(전 라인) 1종 — 총 2종",
+        "구매 조건 없음 · 본문 12/22 17:10 · 참여 방법 타래 12/22 17:10"
+      ],
+      "origin": "https://x.com/offlow_makeup/status/2135286784393453757",
+      "apply": {
+        "url": "https://x.com/offlow_makeup/status/2135286852626317512"
+      },
+      "listed": "2026-12-22"
+    },
+    {
+      "id": "ev-dewytree-awards-quote",
+      "brand": "듀이트리(DEWYTREE)",
+      "handle": "@dewytree_kr",
+      "platform": "x",
+      "category": "skin",
+      "kind": "quote",
+      "product": "🎉 2026 뷰티 어워즈 수상 기념 기습 이벤트 — 픽앤퀵 카밍풀 더블 패드, 3명",
+      "start": "2026-12-22",
+      "end": "2026-12-31",
+      "announce": "2027-01-04",
+      "winners": 3,
+      "keywords": [
+        "참여: @dewytree_kr 팔로우 + #듀이트리 해시태그와 함께 게시물 인용 RT",
+        "이벤트 기간 12/22~12/31 · 당첨 인원 3명 · 당첨자 발표 1/4",
+        "경품: 픽앤퀵 카밍풀 더블 패드",
+        "구매 조건 없음 · 게시 12/22 17:28 · 에이블리·무신사 2026 뷰티 어워즈 수상 기념"
+      ],
+      "origin": "https://x.com/dewytree_kr/status/2135291268167237904",
+      "apply": {
+        "url": "https://x.com/dewytree_kr/status/2135291268167237904"
+      },
+      "listed": "2026-12-22"
+    },
+    {
+      "id": "ev-youngwonhee-christmas-review-rt",
+      "brand": "영원희",
+      "handle": "@youngwonhee_kr",
+      "platform": "x",
+      "category": "skin",
+      "kind": "repost",
+      "product": "🎁 성수 크리스마스마켓 기념 — RT 추첨 크리스마스 선물 리뷰 체험단, 10명",
+      "start": "2026-12-22",
+      "end": "2026-12-25",
+      "announce": null,
+      "winners": 10,
+      "keywords": [
+        "참여: 12/25(금) 23:59까지 게시글 RT",
+        "RT해주신 분 중 10명 추첨해 크리스마스 선물 리뷰 체험단으로 초대 · 발표일 미표기",
+        "경품: 크리스마스 선물(리뷰 체험단 — 상세 제품 미표기)",
+        "참고: 12/23(수)~12/24(목) 성수 S팩토리 D동 3층 크리스마켓 영원희 부스 방문 안내(추첨과 별개)",
+        "구매 조건 없음 · 게시 12/22 17:45"
+      ],
+      "origin": "https://x.com/youngwonhee_kr/status/2135295527528841377",
+      "apply": {
+        "url": "https://x.com/youngwonhee_kr/status/2135295527528841377"
+      },
+      "listed": "2026-12-22"
+    },
+    {
+      "id": "ev-klairs-vitamin-pad-rt",
+      "brand": "클레어스",
+      "handle": "@DearKlairs",
+      "platform": "x",
+      "category": "skin",
+      "kind": "repost",
+      "product": "비타민 화잘먹패드 RT 이벤트 — 3명 (바쁜 아침 5분 톤케어 패드)",
+      "start": "2026-12-22",
+      "end": "2026-12-28",
+      "announce": null,
+      "winners": 3,
+      "keywords": [
+        "참여: 게시글 RT만 하면 참여 완료 (#클레어스 #RT이벤트)",
+        "일정 12/22~12/28 · 당첨 경품 비타민 화잘먹패드 · 당첨 인원 3명 · 발표일 미표기",
+        "경품: 클레어스 비타민 화잘먹패드 (민감 피부도 사용 가능)",
+        "구매 조건 없음 · 게시 12/22 18:00"
+      ],
+      "origin": "https://x.com/DearKlairs/status/2135299323516584021",
+      "apply": {
+        "url": "https://x.com/DearKlairs/status/2135299323516584021"
       },
       "listed": "2026-12-22"
     }
