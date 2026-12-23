@@ -576,6 +576,32 @@
         "url": "https://o-lola.co.kr/event/product_tester.html"
       },
       "listed": "2026-12-22"
+    },
+    {
+      "id": "x-mude-mate-supporter-season1",
+      "brand": "뮤드(mude)",
+      "handle": "@mude_kr",
+      "platform": "x",
+      "category": "multi",
+      "product": "뮤드 메이트 서포터즈 1기 — 활동 2027.01.09~03.31(3개월), 웰컴 키트·신제품 사전 체험·베스트 제품 제공, 최종 1~3등 상금 100/50/20만원",
+      "start": "2026-12-23",
+      "end": "2026-12-27",
+      "announce": "2026-12-29",
+      "winners": 25,
+      "keywords": [
+        "지원: 뮤드 공식 계정 팔로우 + 본 게시물 RT + 구글폼 작성",
+        "모집 12/23(수)~12/27(일) · 총 25명 · 합격자 발표 12/29(화) 개별 이메일",
+        "활동 2027.01.09(토)~2027.03.31(수) 3개월 · 발대식 2027.01.09(토) 14:00~17:00 홍대입구역 주변(퍼스널컬러 컨설턴트 '먼지나방' 특강)",
+        "활동: 월 2회 정기 콘텐츠 업로드 미션 + 자유 콘텐츠 · 신제품 서베이 · 브랜드 행사 참여 (개인 SNS 운영 필수 — 인스타·X·유튜브)",
+        "혜택: 웰컴 키트 · 신제품 출시 전 사전 체험 · 뮤드 베스트 제품 제공 · SNS 성장 지원 · 전 미션 완수 시 수료증",
+        "우수 활동자: 매월 3인 올리브영 상품권 20만원 · 최종 1등 100만원 / 2등 50만원 / 3등 20만원",
+        "구매·자부담 조건 없음 · 게시 12/23 18:00 · 활동 기간·혜택은 본문 이미지 기준"
+      ],
+      "origin": "https://x.com/mude_kr/status/2135661711617151355",
+      "apply": {
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLScfKnaMkX6u_FL2VrSwmUraz30vujor0kbon8mc__Nz2CmacQ/viewform"
+      },
+      "listed": "2026-12-23"
     }
   ],
   "events": [
@@ -6419,6 +6445,252 @@
       "origin": "https://x.com/ohype_korea/status/2135612422073594127",
       "apply": {
         "url": "https://x.com/ohype_korea/status/2135612422073594127"
+      },
+      "listed": "2026-12-23"
+    },
+    {
+      "id": "ev-anua-christmas-suzy-scarf-rt",
+      "brand": "아누아",
+      "handle": "@anua_kr",
+      "platform": "x",
+      "category": "skin",
+      "kind": "repost",
+      "product": "크리스마스 선물 — 수지 목도리 + 신제품 PDRN 리치크림, 10명 (팔로우+RT)",
+      "start": "2026-12-23",
+      "end": "2026-12-30",
+      "announce": "2026-12-30",
+      "winners": 10,
+      "keywords": [
+        "참여: 아누아 계정 팔로우 + RT",
+        "당발 12/30 · 10명",
+        "경품: 화보 속 수지 목도리 + 신제품 PDRN 리치크림",
+        "응모 마감일 미표기 → 발표일(12/30) 기준",
+        "구매 조건 없음 · 게시 12/23 17:22"
+      ],
+      "origin": "https://x.com/anua_kr/status/2135652300282798432",
+      "apply": {
+        "url": "https://x.com/anua_kr/status/2135652300282798432"
+      },
+      "listed": "2026-12-23"
+    },
+    {
+      "id": "ev-deepinor-holiday-giftset-rt",
+      "brand": "디피노르(deepinor)",
+      "handle": "@deepinor",
+      "platform": "x",
+      "category": "skin",
+      "kind": "repost",
+      "product": "홀리데이 기프트 세트(토너+로션) — 3명, 팔로우+RT",
+      "start": "2026-12-23",
+      "end": "2026-12-27",
+      "announce": "2026-12-28",
+      "winners": 3,
+      "keywords": [
+        "참여: 디피노르 팔로우 + 본 게시물 RT",
+        "이벤트 기간 12/23~12/27 · 당첨자 발표 12/28(월) (본문 타래)",
+        "경품: 토너 + 로션 홀리데이 기프트 세트 — 3명",
+        "구매 조건 없음 · 게시 12/23 18:49"
+      ],
+      "origin": "https://x.com/deepinor/status/2135674095065092474",
+      "apply": {
+        "url": "https://x.com/deepinor/status/2135674095065092474"
+      },
+      "listed": "2026-12-23"
+    },
+    {
+      "id": "ev-milktouch-glow-cushion-keyring-rt",
+      "brand": "밀크터치(MILKTOUCH)",
+      "handle": "@milktouch_kor",
+      "platform": "x",
+      "category": "base",
+      "kind": "repost",
+      "product": "밀키 글로우 미니 키링 쿠션 시딩 증정 — 4인 추첨, 팔로우+RT",
+      "start": "2026-12-23",
+      "end": "2026-12-30",
+      "announce": "2026-12-30",
+      "winners": 4,
+      "keywords": [
+        "참여: 밀크터치 계정 팔로우 + RT",
+        "12.30(수) 4인 추첨",
+        "경품: 밀키 글로우 미니 키링 쿠션 시딩",
+        "응모 마감일 미표기 → 추첨일(12/30) 기준",
+        "구매 조건 없음 · 게시 12/23 18:00"
+      ],
+      "origin": "https://x.com/milktouch_kor/status/2135661709054390285",
+      "apply": {
+        "url": "https://x.com/milktouch_kor/status/2135661709054390285"
+      },
+      "listed": "2026-12-23"
+    },
+    {
+      "id": "ev-nature-on-root-barrier-serum-rt",
+      "brand": "네이처리퍼블릭",
+      "handle": "@nature_on",
+      "platform": "x",
+      "category": "skin",
+      "kind": "repost",
+      "product": "루트베리어 리페어 세럼 — RT+팔로우 추첨 3명",
+      "start": "2026-12-23",
+      "end": "2026-12-28",
+      "winners": 3,
+      "keywords": [
+        "참여: #RT + #팔로우",
+        "경품: 루트베리어 리페어 세럼 — 3명",
+        "마감·발표 미표기(12/28 임시)",
+        "구매 조건 없음 · 게시 12/23 18:00"
+      ],
+      "origin": "https://x.com/nature_on/status/2135661704352858290",
+      "apply": {
+        "url": "https://x.com/nature_on/status/2135661704352858290"
+      },
+      "listed": "2026-12-23"
+    },
+    {
+      "id": "ev-nuse-salmon-pink-cheer-quote",
+      "brand": "누즈(nuse)",
+      "handle": "@nuse_official",
+      "platform": "x",
+      "category": "base",
+      "kind": "quote",
+      "product": "누즈 선 쿠션 NEW 컬러 '연어핑크' — 응원 한 마디 인용, 본품 3명",
+      "start": "2026-12-23",
+      "end": "2026-12-27",
+      "announce": "2026-12-28",
+      "winners": 3,
+      "keywords": [
+        "참여: 누즈 공식 계정 팔로우 + 본 게시물 인용해 '연어핑크 쿠션' 응원의 한 마디",
+        "이벤트 기간 12/23(수)~12/27(일) · 당첨자 발표 12/28(월) 개별 DM (본문 '2027.12.28'로 연도 오기)",
+        "경품: 누즈 선 쿠션 NEW 컬러 '연어핑크' 본품 — 총 3명",
+        "12/28 지그재그 라이브 첫 공개 예정",
+        "구매 조건 없음 · 게시 12/23 19:30"
+      ],
+      "origin": "https://x.com/nuse_official/status/2135684343024492595",
+      "apply": {
+        "url": "https://x.com/nuse_official/status/2135684343024492595"
+      },
+      "listed": "2026-12-23"
+    },
+    {
+      "id": "ev-romand-year-end-thanks-quote",
+      "brand": "롬앤(rom&nd)",
+      "handle": "@romand_kr",
+      "platform": "x",
+      "category": "multi",
+      "kind": "quote",
+      "product": "올해 감사 인용 이벤트 — 베러 댄 컨투어 02 그레이 쿨, 5명",
+      "start": "2026-12-23",
+      "end": "2026-12-28",
+      "announce": "2026-12-28",
+      "winners": 5,
+      "keywords": [
+        "참여: #멘션 또는 #인용으로 2027 롬앤에게 바라는 점 남기기",
+        "당첨자 발표 12/28 (5인)",
+        "경품: 베러 댄 컨투어 02 그레이 쿨",
+        "응모 마감일 미표기 → 발표일(12/28) 기준",
+        "구매 조건 없음 · 게시 12/23 18:00"
+      ],
+      "origin": "https://x.com/romand_kr/status/2135661700259188906",
+      "apply": {
+        "url": "https://x.com/romand_kr/status/2135661700259188906"
+      },
+      "listed": "2026-12-23"
+    },
+    {
+      "id": "ev-tfit-year-end-favorite-quote",
+      "brand": "티핏(TFIT)",
+      "handle": "@TFIT_KR",
+      "platform": "x",
+      "category": "base",
+      "kind": "quote",
+      "product": "연말 최애 티핏템 자랑 인용 이벤트 — 직이 최애템+트친 최애템, 2명",
+      "start": "2026-12-23",
+      "end": "2026-12-25",
+      "winners": 2,
+      "keywords": [
+        "참여: 인용으로 올해 최애 티핏템 자랑 (과장된 애정 환영)",
+        "이벤트 12/25까지 · 2분 추첨",
+        "경품: 직이 최애템 + 트친 최애템 함께",
+        "발표일 미표기",
+        "구매 조건 없음 · 게시 12/23 18:00"
+      ],
+      "origin": "https://x.com/TFIT_KR/status/2135661699386470655",
+      "apply": {
+        "url": "https://x.com/TFIT_KR/status/2135661699386470655"
+      },
+      "listed": "2026-12-23"
+    },
+    {
+      "id": "ev-vt-capsule-cream-blister-rt",
+      "brand": "브이티(VT)",
+      "handle": "@VT_cosmetics",
+      "platform": "x",
+      "category": "skin",
+      "kind": "comment",
+      "product": "LET IT SNOW, LET IT GLOW — PDRN 캡슐 크림 100 블리스터 10개씩, 3명",
+      "start": "2026-12-23",
+      "end": "2026-12-29",
+      "announce": "2026-12-29",
+      "winners": 3,
+      "keywords": [
+        "참여: VT 공식 계정 팔로우 + 해당 게시물 좋아요 + RT + 댓글로 캡슐 크림을 받고 싶은 이유",
+        "당첨자 발표 12/29(화) · 총 3명",
+        "경품: PDRN 캡슐 크림 100 블리스터 10개씩",
+        "응모 마감일 미표기 → 발표일(12/29) 기준",
+        "구매 조건 없음 · 게시 12/23 18:01"
+      ],
+      "origin": "https://x.com/VT_cosmetics/status/2135661992694489090",
+      "apply": {
+        "url": "https://x.com/VT_cosmetics/status/2135661992694489090"
+      },
+      "listed": "2026-12-23"
+    },
+    {
+      "id": "ev-wakemake-harrypotter-dessert-seedkit-quote",
+      "brand": "웨이크메이크",
+      "handle": "@wakemake_kr",
+      "platform": "x",
+      "category": "multi",
+      "kind": "quote",
+      "product": "해리포터 × 올리브영 콜라보 — 디저트 셀렉션 시딩 키트, 5명",
+      "start": "2026-12-23",
+      "end": "2026-12-27",
+      "announce": "2026-12-28",
+      "winners": 5,
+      "keywords": [
+        "참여: @wakemake_kr 팔로우 + #인용RT로 기대평 남기기",
+        "참여 기간 12/23~12/27 · 당첨자 발표 12/28",
+        "경품: 해리포터 × 올리브영 웨이크메이크 디저트 셀렉션 시딩 키트 — 5명",
+        "버티보트 젤리·해피 벌스데이 해리 케이크·개구리 초콜릿에서 영감 받은 파스텔 뮤트 컬러",
+        "구매 조건 없음 · 게시 12/23 18:49"
+      ],
+      "origin": "https://x.com/wakemake_kr/status/2135674105693426082",
+      "apply": {
+        "url": "https://x.com/wakemake_kr/status/2135674105693426082"
+      },
+      "listed": "2026-12-23"
+    },
+    {
+      "id": "ev-unleashia-christmas-glitterpedia-rt",
+      "brand": "언리시아(unleashia)",
+      "handle": "@unleashia_00",
+      "platform": "x",
+      "category": "multi",
+      "kind": "repost",
+      "product": "크리스마스 기념 RT 이벤트 — 글리터피디아, 10명",
+      "start": "2026-12-23",
+      "end": "2026-12-28",
+      "announce": "2026-12-28",
+      "winners": 10,
+      "keywords": [
+        "참여: 본 게시물 RT + 팔로우",
+        "당첨 인원 10명 · 당첨자 발표 다음 주 월요일(12/28) 개별 DM",
+        "경품: 언리시아 글리터피디아 (상세 구성 본문 미표기)",
+        "응모 마감일 미표기 → 발표일(12/28) 기준",
+        "구매 조건 없음 · 게시 12/23 20:08 · 키워드 '크리스마스 RT 이벤트'·'팔로우 RT 이벤트'에서 포착한 추적 외 공식 계정"
+      ],
+      "origin": "https://x.com/unleashia_00/status/2135694117711880629",
+      "apply": {
+        "url": "https://x.com/unleashia_00/status/2135694117711880629"
       },
       "listed": "2026-12-23"
     }
