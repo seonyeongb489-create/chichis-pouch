@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "items": [
     {
       "id": "sbedt-greentomato",
@@ -23,30 +23,6 @@
         "url": "https://forms.gle/jGkrWe84BVoSKJtF8"
       },
       "listed": "2026-11-23"
-    },
-    {
-      "id": "glowpick-15477",
-      "brand": "마담래쉬",
-      "handle": null,
-      "platform": "glowpick",
-      "category": "lip",
-      "product": "커브드 노글루 속눈썹 [엘레강스] 25,000원 (35ea) — 'Hello Rookie! Vol 2.마담래쉬' 체험단 30명",
-      "start": "2026-12-14",
-      "end": "2026-12-21",
-      "announce": "2026-12-21",
-      "winners": 30,
-      "keywords": [
-        "회원 누구나 참여가능",
-        "이벤트 신청하기 + 댓글 참여",
-        "모집 12.14~12.21",
-        "당첨 발표 12.21",
-        "사전 리뷰 실적 조건 없음(리뷰 미션은 당첨 후 안내)"
-      ],
-      "origin": "https://www.glowpick.com/events/15477",
-      "apply": {
-        "url": "https://www.glowpick.com/events/15477"
-      },
-      "listed": "2026-12-14"
     },
     {
       "id": "x-intoyou-longwear-cushion-tester-10",
@@ -175,31 +151,6 @@
       "listed": "2026-12-17"
     },
     {
-      "id": "x-sbedt-daiso-greenmeru-tester-50",
-      "brand": "성분에디터",
-      "handle": "@sbedt_kr",
-      "platform": "x",
-      "category": "skin",
-      "product": "겉보속촉 다이소 꿀조합(그린토마토앰플 + 머루포도 파우더) 체험단 50명 — 두 제품 조합 '화잘먹 레시피' 체험",
-      "start": "2026-12-17",
-      "end": "2026-12-21",
-      "announce": "2026-12-22",
-      "winners": 50,
-      "keywords": [
-        "참여: @sbedt_kr 팔로우 + 게시글 RT + 신청 폼 작성 + 간단한 후기 업로드 필수",
-        "당첨 인원 50명",
-        "참여 기간 ~12/21(월)까지",
-        "당첨자 발표 12/22(화)",
-        "구매·자부담 조건 없음",
-        "게시 12/17 16:46"
-      ],
-      "origin": "https://x.com/sbedt_kr/status/2133468773474873377",
-      "apply": {
-        "url": "https://forms.gle/dvNmgwCRk9uUjW"
-      },
-      "listed": "2026-12-17"
-    },
-    {
       "id": "powderroom-hanyul-mugwort-packfoam-curator-80",
       "brand": "한율",
       "handle": "",
@@ -274,78 +225,6 @@
         "url": "https://www.glowpick.com/events/15487"
       },
       "listed": "2026-12-18"
-    },
-    {
-      "id": "x-clio-mystery-train-preround-5",
-      "brand": "클리오",
-      "handle": "@official_CLIO",
-      "platform": "x",
-      "category": "multi",
-      "product": "공식 출시 전 클리오 신제품 사전체험단 — '클리오 특급열차' 선발 탑승객 5명 (제품 비밀)",
-      "start": "2026-12-18",
-      "end": "2026-12-21",
-      "announce": "2026-12-22",
-      "winners": 5,
-      "keywords": [
-        "참여: 구글폼 작성 후 @official_CLIO 팔로우 + RT",
-        "접수 12/18~12/21(월)",
-        "당첨 발표·미션 제품 발송 12/22(화)",
-        "미션 마감 ~12/30(수) · X에 사진과 리뷰 게시 + @official_CLIO 태그",
-        "구매 조건·사전 리뷰 실적 조건 없음 · 게시 12/18 18:00"
-      ],
-      "origin": "https://x.com/official_CLIO/status/2133849767541133818",
-      "apply": {
-        "url": "https://docs.google.com/forms/d/e/1FAIpQLScxuCaVT5kH1I4JgPdgCJHl8VTiDhL-0NXtHrtEYn6XdrmNMA/viewform"
-      },
-      "listed": "2026-12-18"
-    },
-    {
-      "id": "x-nuse-salmon-pink-suncushion-20",
-      "brand": "누즈",
-      "handle": "@nuse_official",
-      "platform": "x",
-      "category": "base",
-      "product": "리쥬 토닝 선 쿠션 [NEW 연어핑크] — X 단독 '무담보' 체험단 20명",
-      "start": "2026-12-18",
-      "end": "2026-12-21",
-      "announce": "2026-12-22",
-      "winners": 20,
-      "keywords": [
-        "참여: 게시글 RT + @nuse_official 팔로우 + 구글폼 접수 (인용 기대평 남기면 당첨 확률 UP)",
-        "신청 12/18(금)~12/21(월)",
-        "당첨자 발표 12/22(화)",
-        "체험단 미션 12/23(수)~12/31(목) · 가이드·초안 검수·2차 활용 없음",
-        "구매 조건·사전 리뷰 실적 조건 없음 · 게시 12/18 19:00"
-      ],
-      "origin": "https://x.com/nuse_official/status/2133864855513796813",
-      "apply": {
-        "url": "https://docs.google.com/forms/d/e/1FAIpQLSddl44eiwsWrzxPQ0i4PvnonsyAfGvcO2VO5tRwWeFIjq59WA/viewform"
-      },
-      "listed": "2026-12-18"
-    },
-    {
-      "id": "x-sampar-lip-oil-trio-15",
-      "brand": "쌍빠(SAMPAR)",
-      "handle": "@sampar_kor",
-      "platform": "x",
-      "category": "lip",
-      "product": "립오일 3종 체험단 15명 — 쌍빠산타의 크리스마스 선물",
-      "start": "2026-12-18",
-      "end": "2026-12-21",
-      "announce": "2026-12-22",
-      "winners": 15,
-      "keywords": [
-        "참여: @sampar_kor 팔로우 + 이벤트 게시글 인용(기대평) + 맘찍",
-        "모집 12/18~12/21 · 당첨자 발표 12/22",
-        "미션: 자유 형식 후기 작성",
-        "립오일 3종 · 15명",
-        "구매 조건·사전 리뷰 실적 조건 없음 · 게시 12/18 16:39"
-      ],
-      "origin": "https://x.com/sampar_kor/status/2133829410356871411",
-      "apply": {
-        "url": "https://x.com/sampar_kor/status/2133829410356871411"
-      },
-      "listed": "2026-12-19"
     },
     {
       "id": "x-feenah-302-shading-brush-tester-30",
@@ -6693,6 +6572,154 @@
         "url": "https://x.com/unleashia_00/status/2135694117711880629"
       },
       "listed": "2026-12-23"
+    },
+    {
+      "id": "ev-hwarang-christmas-lipmask-toner-rt",
+      "brand": "화랑품",
+      "handle": "@hwarangs_kr",
+      "platform": "x",
+      "category": "lip",
+      "kind": "repost",
+      "product": "크리스마스 선물 — 베스트셀러 립마스크 3종 + 오곡 토너, 5명 (팔로우+RT)",
+      "start": "2026-12-24",
+      "end": "2026-12-29",
+      "announce": "2026-12-29",
+      "winners": 5,
+      "keywords": [
+        "참여: 화랑 공식 계정 팔로우 + 본 게시물 RT",
+        "추첨 5명 · 당첨자 발표 12/29(화)",
+        "경품: 화랑품 베스트셀러 립마스크 3종 + 오곡 토너",
+        "응모 마감일 미표기 → 발표일(12/29) 기준",
+        "구매 조건 없음 · 게시 12/24 08:24(12/23 23:24Z)"
+      ],
+      "origin": "https://x.com/hwarangs_kr/status/2135879346112053249",
+      "apply": {
+        "url": "https://x.com/hwarangs_kr/status/2135879346112053249"
+      },
+      "listed": "2026-12-24"
+    },
+    {
+      "id": "ev-dermafirm-daiso-14-items-rt",
+      "brand": "더마펌",
+      "handle": "@dermafirm_kr",
+      "platform": "x",
+      "category": "skin",
+      "kind": "repost",
+      "product": "펌지기 산타의 선물 — 더마펌 다이소 전제품 14종, 팔로우+RT",
+      "start": "2026-12-24",
+      "end": "2026-12-27",
+      "announce": "2026-12-28",
+      "keywords": [
+        "참여: @dermafirm_kr 팔로우 + 게시물 RT",
+        "이벤트 기간 ~12/27(일) · 당첨자 발표 12/28(월)",
+        "경품: 더마펌 다이소 전제품 14종 (품절대란 엑소좀 앰플샷·패치 포함, 스텝별 피부 관리 구성)",
+        "당첨 인원 미표기",
+        "구매 조건 없음 · 게시 12/24 10:39(01:39Z)"
+      ],
+      "origin": "https://x.com/dermafirm_kr/status/2135913141142003904",
+      "apply": {
+        "url": "https://x.com/dermafirm_kr/status/2135913141142003904"
+      },
+      "listed": "2026-12-24"
+    },
+    {
+      "id": "ev-uiq-christmas-barrier-comment",
+      "brand": "유이크(UIQ)",
+      "handle": "@UIQOFFICIAL",
+      "platform": "x",
+      "category": "skin",
+      "kind": "comment",
+      "product": "메리 크리스마스 — '(___) 때 #유이크장벽템이 필요해' 댓글 이벤트, 5명 (미니어처 키트+편백 효소 테라피 이용권)",
+      "start": "2026-12-24",
+      "end": "2026-12-27",
+      "announce": "2026-12-28",
+      "winners": 5,
+      "keywords": [
+        "참여: 유이크 X 계정 팔로우 + 필수 해시태그 #유이크장벽템과 함께 '(___) 때 #유이크장벽템이 필요해' 빈칸 채워 댓글",
+        "이벤트 기간 12/24(목)~12/27(일) · 당첨자 발표 12/28(월) 개별 DM",
+        "경품: 유이크 미니어처 키트 1개 + 빌라드뱅 편백효소 테라피 1회 이용권 (실물 카드 제공) · 총 5명",
+        "빌라드뱅: 서울 강남 소재 · 상세 위치 및 이용 방법 별도 안내",
+        "구매 조건 없음 · 게시 12/24 10:00(01:00Z)"
+      ],
+      "origin": "https://x.com/UIQOFFICIAL/status/2135903285605261485",
+      "apply": {
+        "url": "https://x.com/UIQOFFICIAL/status/2135903285605261485"
+      },
+      "listed": "2026-12-24"
+    },
+    {
+      "id": "ev-byur-pompompurin-christmas-quote",
+      "brand": "바이유어",
+      "handle": "@ByUR_Official",
+      "platform": "x",
+      "category": "multi",
+      "kind": "quote",
+      "product": "바이유어 × 폼폼푸린 에디션 라인업 전 제품 — 1명, 팔로우+맘찍+인용",
+      "start": "2026-12-24",
+      "end": "2026-12-27",
+      "announce": "2027-01-05",
+      "winners": 1,
+      "keywords": [
+        "참여: 바이유어 X 계정 팔로우 + 게시물 맘찍(좋아요) & 인용",
+        "참여기간 12/24(목)~12/27(일) · 당첨자 발표 2027/1/5(화)",
+        "경품: 바이유어 × 폼폼푸린 에디션 라인업 전 제품 (품목별 옵션 랜덤 발송) · 1명",
+        "비공개 계정은 당첨 인원에서 제외",
+        "구매 조건 없음 · 게시 12/24 10:07(01:07Z) · 참여 방법은 이어지는 타래 기준"
+      ],
+      "origin": "https://x.com/ByUR_Official/status/2135905099189006576",
+      "apply": {
+        "url": "https://x.com/ByUR_Official/status/2135905099189006576"
+      },
+      "listed": "2026-12-24"
+    },
+    {
+      "id": "ev-ohgnus-christmas-toktok-blusher-rt",
+      "brand": "오그너스(Ohgnus)",
+      "handle": "@ohgnus_official",
+      "platform": "x",
+      "category": "multi",
+      "kind": "repost",
+      "product": "크리스마스 이브 기념 이벤트 — 005 톡톡블러셔, 5명 (RT+팔로우)",
+      "start": "2026-12-24",
+      "end": "2026-12-27",
+      "announce": "2026-12-28",
+      "winners": 5,
+      "keywords": [
+        "참여: #RT + #팔로우",
+        "이벤트 기간 12/24~12/27 · 당첨자 발표 12/28 개별 DM",
+        "경품: 오그너스 005 톡톡블러셔 · 총 5명",
+        "구매 조건 없음 · 게시 12/24 11:18(02:18Z) · 키워드 'RT 이벤트'에서 포착한 추적 외 공식 계정"
+      ],
+      "origin": "https://x.com/ohgnus_official/status/2135922946330013728",
+      "apply": {
+        "url": "https://x.com/ohgnus_official/status/2135922946330013728"
+      },
+      "listed": "2026-12-24"
+    },
+    {
+      "id": "ev-pongdang-christmas-toner-rt-comment",
+      "brand": "퐁당(PONGDANG)",
+      "handle": "@pongdang_kr",
+      "platform": "x",
+      "category": "skin",
+      "kind": "comment",
+      "product": "크리스마스엔 퐁당지기와 함께 — 토너 2종 중 1개 선택, 5명 (RT+댓글)",
+      "start": "2026-12-24",
+      "end": "2026-12-28",
+      "announce": "2026-12-28",
+      "winners": 5,
+      "keywords": [
+        "참여: #RT + #댓글로 퐁당 토너 2종 중 1개 선택",
+        "당첨자 발표 12/28(월) · 5명 추첨 · 국내 주소만 참여 가능",
+        "경품: 퐁당 토너 2종 중 선택한 1종 (크리스마스 기념 선물)",
+        "응모 마감일 미표기 → 발표일(12/28) 기준",
+        "구매 조건 없음 · 게시 12/24 11:20(02:20Z) · 키워드 '크리스마스 선물 이벤트'에서 포착한 추적 외 공식 계정"
+      ],
+      "origin": "https://x.com/pongdang_kr/status/2135923444957184221",
+      "apply": {
+        "url": "https://x.com/pongdang_kr/status/2135923444957184221"
+      },
+      "listed": "2026-12-24"
     }
   ]
 }
