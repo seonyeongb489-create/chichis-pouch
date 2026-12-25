@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "items": [
     {
       "id": "sbedt-greentomato",
@@ -70,33 +70,6 @@
       "origin": "https://www.glowpick.com/events/15483",
       "apply": {
         "url": "https://www.glowpick.com/events/15483"
-      },
-      "listed": "2026-12-16"
-    },
-    {
-      "id": "x-snature-barrier-serum-tester-30",
-      "brand": "에스네이처",
-      "handle": "@snature_kr",
-      "platform": "x",
-      "category": "skin",
-      "product": "아쿠아 스쿠알란 딥 베리어 세럼(장벽천재세럼) — X 체험단 30명",
-      "start": "2026-12-16",
-      "end": "2026-12-22",
-      "announce": "2026-12-23",
-      "winners": 30,
-      "keywords": [
-        "구글폼 신청서 제출",
-        "X(개인 채널) 리뷰 업로드 필수",
-        "모집 12/16(수)~12/22(화)",
-        "체험단 발표 12/23(수)·제품 발송 12/24(목)",
-        "후기 제출 12/29~1/9",
-        "우수 리뷰어 5명 장벽크림토너 추가 증정",
-        "비공개 계정 참여 불가",
-        "구매 조건 없음"
-      ],
-      "origin": "https://x.com/snature_kr/status/2132992349173416381",
-      "apply": {
-        "url": "https://docs.google.com/forms/d/e/1FAIpQLSfzA_JBhAnnb4MkWGG2QwdwUI9kX34cnSj8XcR0tFrTsnB9cg/viewform"
       },
       "listed": "2026-12-16"
     },
@@ -608,6 +581,32 @@
         "url": "https://docs.google.com/forms/d/e/1FAIpQLSdbwPgDFZQB2djj_bUg_2qXSe3Dwh-rGYwVQx-lnskqCpHl9A/viewform"
       },
       "listed": "2026-12-24"
+    },
+    {
+      "id": "glowpick-15503",
+      "brand": "키엘 (Kiehl's)",
+      "handle": null,
+      "platform": "glowpick",
+      "category": "skin",
+      "product": "(키엘X조앤프렌즈) 울트라 훼이셜 크림 기획 세트 (50ml+150ml+데님 핸들 파우치) — '울트라 훼이셜 크림' 엑스 리뷰어 20명",
+      "start": "2026-12-25",
+      "end": "2026-12-30",
+      "announce": "2026-12-29",
+      "winners": 20,
+      "keywords": [
+        "엑스 이용자 누구나 참여 가능(사전 리뷰 실적 조건 없음)",
+        "엑스 체험단 신청하기",
+        "모집 26.12.25~26.12.30 · 당첨 발표 26.12.29 · 리뷰 마감 27.01.05",
+        "제공: (키엘X조앤프렌즈) 울트라 훼이셜 크림 기획 세트 (50ml+150ml+데님 핸들 파우치)",
+        "미션: 사진 최소 3장 필수(제형 or 사용 컷) + 텍스트 리뷰 필수, 게시글 3개월 유지",
+        "해시태그 #광고 #글로우픽X체험단 #글로우픽X체험단_키엘 #키엘 #키엘 스킨케어 #울트라훼이셜크림 #속보습장벽크림 #키엘수분크림 · 계정태그 @glowpick_x @kiehlskorea",
+        "12/25 개시 확인 — /events 참여가능 목록 진입(16명 참여)"
+      ],
+      "origin": "https://www.glowpick.com/events/15503",
+      "apply": {
+        "url": "https://www.glowpick.com/events/15503"
+      },
+      "listed": "2026-12-25"
     }
   ],
   "events": [
@@ -7552,6 +7551,174 @@
         "url": "https://x.com/isntree_kr/status/2136060113467404417"
       },
       "listed": "2026-12-24"
+    },
+    {
+      "id": "ev-cellfusionc-christmas-wish-comment",
+      "brand": "셀퓨전씨",
+      "handle": "@cellfusionc_kr",
+      "platform": "x",
+      "category": "skin",
+      "kind": "comment",
+      "product": "Merry Christmas 크리스마스 위시 이벤트 — 레이저 리페어 3종(크림·앰플·크림 마스크), 5인 (팔로우+RT+위시 댓글)",
+      "start": "2026-12-25",
+      "end": "2026-12-30",
+      "announce": "2026-12-31",
+      "winners": 5,
+      "keywords": [
+        "참여: 셀퓨전씨 계정 팔로우 + RT + 댓글로 크리스마스 위시 남기기",
+        "이벤트 기간 12/25(금)~12/30(수) · 당첨자 발표 12/31(목) · 5인",
+        "경품: 레이저 리페어 3종 (레이저 리페어 크림·레이저 리페어 앰플·레이저 리페어 크림 마스크)",
+        "구매 조건 없음 · 게시 12/25 09:00(00:00Z) · AI 제작 영상 표기"
+      ],
+      "origin": "https://x.com/cellfusionc_kr/status/2136250582725759042",
+      "apply": {
+        "url": "https://x.com/cellfusionc_kr/status/2136250582725759042"
+      },
+      "listed": "2026-12-25"
+    },
+    {
+      "id": "ev-mude-christmas-tree-gift-set-rt",
+      "brand": "뮤드",
+      "handle": "@mude_kr",
+      "platform": "x",
+      "category": "multi",
+      "kind": "repost",
+      "product": "폭닥폭닥 뮤드 트리 선물 세트 — 드림 허그 블러쉬 + 엔젤 허그 캐시미어 + 램 아이 섀도우 키링 + 램 미니 파우치, 2명 (RT+팔로우)",
+      "start": "2026-12-24",
+      "end": "2026-12-30",
+      "announce": "2026-12-30",
+      "winners": 2,
+      "keywords": [
+        "참여: 뮤드 계정 팔로우 + 본 게시물 RT",
+        "당발 12/30 · 추첨 2명 · 응모 마감일 미표기 → 발표일 기준",
+        "경품: 드림 허그 블러쉬 + 엔젤 허그 캐시미어 + 램 아이 섀도우 키링 + 램 미니 파우치",
+        "구매 조건 없음 · 게시 12/24 21:54(12:54Z)"
+      ],
+      "origin": "https://x.com/mude_kr/status/2136083107686314187",
+      "apply": {
+        "url": "https://x.com/mude_kr/status/2136083107686314187"
+      },
+      "listed": "2026-12-25"
+    },
+    {
+      "id": "ev-huxley-monchichi-christmas-perfumetag-gift",
+      "brand": "헉슬리(HUXLEY)",
+      "handle": "@huxleykorea",
+      "platform": "x",
+      "category": "fragrance",
+      "kind": "gift",
+      "product": "몬치치 크리스마스 스페셜 이벤트 — 몬치치 퍼퓸태그 2종 & 몬치치 캘린더, 5명 (팔로우+좋아요)",
+      "start": "2026-12-25",
+      "end": "2026-12-28",
+      "announce": "2026-12-29",
+      "winners": 5,
+      "keywords": [
+        "참여: @huxleykorea 팔로우 + 본 게시물 좋아요",
+        "이벤트 기간 12/25(금)~12/28(월) · 발표 12/29(화) · 5명",
+        "경품: 몬치치 퍼퓸태그 2종 & 몬치치 캘린더",
+        "몬치치 에디션은 카카오·올리브영 판매 안내 포함(구매 조건 없음) · 게시 12/25 10:00(01:00Z)"
+      ],
+      "origin": "https://x.com/huxleykorea/status/2136265673248563272",
+      "apply": {
+        "url": "https://x.com/huxleykorea/status/2136265673248563272"
+      },
+      "listed": "2026-12-25"
+    },
+    {
+      "id": "ev-vt-santa-wish-comment",
+      "brand": "브이티(VT)",
+      "handle": "@VT_cosmetics",
+      "platform": "x",
+      "category": "skin",
+      "kind": "comment",
+      "product": "VT SANTA IS COMING TO TOWN — 레드 부스터 리들샷 + PDRN 캡슐크림 100, 5명 (산타에게 빌고 싶은 소원 댓글)",
+      "start": "2026-12-25",
+      "end": "2026-12-30",
+      "announce": null,
+      "winners": 5,
+      "keywords": [
+        "참여: 댓글로 산타에게 빌고 싶은 소원 남기기",
+        "당첨 인원 5명 · 응모 기간·발표일 미표기 → 12/30 임시",
+        "경품: 레드 부스터 리들샷 + PDRN 캡슐크림 100",
+        "구매 조건 없음 · 게시 12/25 10:00(01:00Z) · AI 제작 표기"
+      ],
+      "origin": "https://x.com/VT_cosmetics/status/2136265684711616761",
+      "apply": {
+        "url": "https://x.com/VT_cosmetics/status/2136265684711616761"
+      },
+      "listed": "2026-12-25"
+    },
+    {
+      "id": "ev-amuse-harrypotter-perfume-recipe-comment",
+      "brand": "어뮤즈",
+      "handle": "@amuse_kr",
+      "platform": "x",
+      "category": "fragrance",
+      "kind": "comment",
+      "product": "해리포터 율 볼 에디션과 함께하는 시크릿 향기 레시피 — NEW 퍼퓸 기획세트, 5명 (팔로우+RT+궁금한 향 댓글)",
+      "start": "2026-12-25",
+      "end": "2026-12-30",
+      "announce": null,
+      "winners": 5,
+      "keywords": [
+        "참여: 어뮤즈 X 계정 팔로우 + 해당 게시물 RT + 가장 궁금한 향과 그 이유 댓글",
+        "추첨 5명 · 응모 기간·발표일 미표기 → 12/30 임시",
+        "경품: 어뮤즈 NEW 퍼퓸 기획세트 (솔리드 퍼퓸 바 화이트 티·살 복숭아·우유 비누 / 헤어 퍼퓸 미스트 복숭아 솝·애프터 샤워)",
+        "구매 조건 없음 · 게시 12/25 11:00(02:00Z) · 해리포터 율 볼 에디션 12/31 올리브영"
+      ],
+      "origin": "https://x.com/amuse_kr/status/2136280769329021205",
+      "apply": {
+        "url": "https://x.com/amuse_kr/status/2136280769329021205"
+      },
+      "listed": "2026-12-25"
+    },
+    {
+      "id": "ev-afterblow-santa-perfume-wish-comment",
+      "brand": "애프터블로우",
+      "handle": "@afterblow_kr",
+      "platform": "x",
+      "category": "fragrance",
+      "kind": "comment",
+      "product": "애블지기 산타한테 선물 받을래~ — 갖고픈 애블 향기템, 당첨 인원 미표기 (팔로우+RT+댓글)",
+      "start": "2026-12-25",
+      "end": "2026-12-30",
+      "announce": null,
+      "winners": null,
+      "keywords": [
+        "참여: 애블 공식 계정 팔로우 + 해당 게시물 RT + 댓글에 선물 받고픈 애블 향기템 적기",
+        "경품·당첨 인원 미표기(댓글 참여자 중 추첨) · 응모 기간·발표일 미표기 → 12/30 임시",
+        "구매 조건 없음 · 게시 12/25 11:00(02:00Z)",
+        "12/24 02:07Z 예고('신비로운 소식') 본편"
+      ],
+      "origin": "https://x.com/afterblow_kr/status/2136280776270344193",
+      "apply": {
+        "url": "https://x.com/afterblow_kr/status/2136280776270344193"
+      },
+      "listed": "2026-12-25"
+    },
+    {
+      "id": "ev-justsomething-christmas-bunny-lash-rt",
+      "brand": "저스트썸띵",
+      "handle": "@JUSTSOMETHINGKR",
+      "platform": "x",
+      "category": "lip",
+      "kind": "repost",
+      "product": "CHRISTMAS EVENT — 마이타입 노글루 속눈썹 버니, 3명 (팔로우+RT)",
+      "start": "2026-12-25",
+      "end": "2026-12-29",
+      "announce": "2026-12-29",
+      "winners": 3,
+      "keywords": [
+        "참여: 저스트썸띵 팔로우 + 본 게시물 RT",
+        "당첨자 발표 12/29(화) 개별 DM · 3명 · 응모 마감일 미표기 → 발표일 기준",
+        "경품: 마이타입 노글루 속눈썹 버니",
+        "구매 조건 없음 · 게시 12/25 10:00(01:00Z) · 키워드 'RT 이벤트'에서 포착한 추적 외 공식 계정"
+      ],
+      "origin": "https://x.com/JUSTSOMETHINGKR/status/2136265683059257692",
+      "apply": {
+        "url": "https://x.com/JUSTSOMETHINGKR/status/2136265683059257692"
+      },
+      "listed": "2026-12-25"
     }
   ]
 }
