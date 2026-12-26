@@ -1,29 +1,6 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "items": [
-    {
-      "id": "sbedt-greentomato",
-      "brand": "성분에디터",
-      "handle": "@sbedt_kr",
-      "platform": "x",
-      "category": "skin",
-      "product": "그린토마토 모공 앰플 아이디어 챌린지 — 참가 전원 더블기획 증정 + 1~3등 상금 10/5/3만원",
-      "start": "2026-11-23",
-      "end": "2026-12-23",
-      "announce": "2027-01-20",
-      "winners": "전원",
-      "keywords": [
-        "SNS 콘텐츠 업로드",
-        "#나만의그토앰플챌린지",
-        "구글폼",
-        "참가상 전원 증정"
-      ],
-      "origin": "https://x.com/sbedt_kr/status/2124669263063511504",
-      "apply": {
-        "url": "https://forms.gle/jGkrWe84BVoSKJtF8"
-      },
-      "listed": "2026-11-23"
-    },
     {
       "id": "x-intoyou-longwear-cushion-tester-10",
       "brand": "인투유(INTO YOU)",
@@ -48,30 +25,6 @@
         "url": "https://x.com/intoyou_kr/status/2132782698196582829"
       },
       "listed": "2026-12-15"
-    },
-    {
-      "id": "glowpick-15483",
-      "brand": "시아베리어",
-      "handle": null,
-      "platform": "glowpick",
-      "category": "skin",
-      "product": "바이오 리페어 앰플 45ml (40,000원) — 'Hello Rookie! Vol 3.시아베리어' 체험단 30명",
-      "start": "2026-12-16",
-      "end": "2026-12-23",
-      "announce": "2026-12-23",
-      "winners": 30,
-      "keywords": [
-        "회원 누구나 참여가능",
-        "이벤트 신청하기 + 댓글 참여",
-        "모집 12.16~12.23",
-        "당첨 발표 12.23",
-        "사전 리뷰 실적 조건 없음(리뷰 미션은 당첨 후 안내)"
-      ],
-      "origin": "https://www.glowpick.com/events/15483",
-      "apply": {
-        "url": "https://www.glowpick.com/events/15483"
-      },
-      "listed": "2026-12-16"
     },
     {
       "id": "x-theokra-sunscreen-tester-40",
@@ -122,108 +75,6 @@
         "url": "https://naver.me/Ix0ieHaO"
       },
       "listed": "2026-12-17"
-    },
-    {
-      "id": "powderroom-hanyul-mugwort-packfoam-curator-80",
-      "brand": "한율",
-      "handle": "",
-      "platform": "powderroom",
-      "category": "skin",
-      "product": "어린쑥 클렌징 흡착 팩폼 — 올리브영 쇼핑 큐레이터 인스타그램 릴스 체험단 80명",
-      "start": "2026-12-18",
-      "end": "2026-12-23",
-      "announce": "2026-12-28",
-      "winners": 80,
-      "keywords": [
-        "파우더룸 응모",
-        "인스타그램 릴스 후기 + 올리브영 쇼핑 큐레이터 제품 링크 포함 스토리(하이라이트 필수)",
-        "모집 12/18 10:00~12/23 23:59",
-        "당발 12/28 19:00·제품 발송 12/29",
-        "미션 12/30~2027-01-04",
-        "사전 리뷰 실적 조건 없음",
-        "12/18 10:00 개시(PREPARING→RECRUITING) 확인"
-      ],
-      "origin": "https://www.powderroom.co.kr/event/87912363",
-      "apply": {
-        "url": "https://www.powderroom.co.kr/event/87912363"
-      },
-      "listed": "2026-12-18"
-    },
-    {
-      "id": "glowpick-15486",
-      "brand": "보브",
-      "handle": null,
-      "platform": "glowpick",
-      "category": "lip",
-      "product": "캐시미어 립스틱 [03 클래시 레드 & 04 로즈 베이지] & 새틴 슬립 립스틱 [02 루비 레드 & 04 더스트 피치] — 인스타그램 릴스 리뷰어 20명",
-      "start": "2026-12-18",
-      "end": "2026-12-23",
-      "announce": "2026-12-23",
-      "winners": 20,
-      "keywords": [
-        "인스타그램 이용자 누구나 참여 가능(사전 리뷰 실적 조건 없음)",
-        "릴스 체험단 신청하기",
-        "모집 12.18~12.23",
-        "당첨 발표 12.23 · 리뷰 마감 12.30",
-        "미션: 20초 이상 영상 + 텍스트 리뷰, 게시글 3개월 유지",
-        "참여 33명·댓글 2 (12/18 11:10 기준)"
-      ],
-      "origin": "https://www.glowpick.com/events/15486",
-      "apply": {
-        "url": "https://www.glowpick.com/events/15486"
-      },
-      "listed": "2026-12-18"
-    },
-    {
-      "id": "glowpick-15487",
-      "brand": "달바",
-      "handle": null,
-      "platform": "glowpick",
-      "category": "skin",
-      "product": "화이트 트러플 퍼스트 스프레이 세럼 프로 투엑스 펩타이드 120ml (43,000원) — 엑스 리뷰어 20명",
-      "start": "2026-12-18",
-      "end": "2026-12-23",
-      "announce": "2026-12-23",
-      "winners": 20,
-      "keywords": [
-        "엑스 이용자 누구나 참여 가능(사전 리뷰 실적 조건 없음)",
-        "엑스 체험단 신청하기",
-        "모집 12.18~12.23",
-        "당첨 발표 12.23 · 리뷰 마감 12.30",
-        "미션: 사진 3장 이상 + 텍스트 리뷰, 게시글 3개월 유지, @glowpick_x 태그",
-        "참여 36명 (12/18 11:10 기준)"
-      ],
-      "origin": "https://www.glowpick.com/events/15487",
-      "apply": {
-        "url": "https://www.glowpick.com/events/15487"
-      },
-      "listed": "2026-12-18"
-    },
-    {
-      "id": "x-feenah-302-shading-brush-tester-30",
-      "brand": "피나(Feenah)",
-      "handle": "@Feenah_official",
-      "platform": "x",
-      "category": "multi",
-      "product": "302 쉐딩 브러쉬 — '302 윤곽 구조대' X 체험단 30명",
-      "start": "2026-12-20",
-      "end": "2026-12-23",
-      "announce": "2026-12-24",
-      "winners": 30,
-      "keywords": [
-        "참여: @Feenah_official 팔로우 + 게시글 리포스트 + 답글·인용으로 \"구조가 시급한 나의 윤곽 고민\" 한 줄 + 신청 폼 작성",
-        "모집 12/20(일)~12/23(수) · 30명",
-        "당첨자 발표 12/24(목) 개별 DM",
-        "제공: 302 쉐딩 브러쉬",
-        "미션: 수령 후 10일 안에 X 후기 1건(사진 2장 이상 · @Feenah_official 멘션 · #제품제공)",
-        "우수 후기 3명 추가 선물(영상·인스타 동시 업로드 시 확률 UP)",
-        "구매 조건·사전 리뷰 실적 조건 없음 · 게시 12/20 15:47"
-      ],
-      "origin": "https://x.com/Feenah_official/status/2134541079303131496",
-      "apply": {
-        "url": "https://hello.feenah.kr/form/x-302-brush"
-      },
-      "listed": "2026-12-20"
     },
     {
       "id": "glowpick-15494",
@@ -631,6 +482,32 @@
         "url": "https://x.com/tiptoe_kr/status/2136344866653442195"
       },
       "listed": "2026-12-25"
+    },
+    {
+      "id": "powderroom-age20s-first-egg-even-prep-essence-blog-50",
+      "brand": "에이지투웨니스",
+      "handle": "",
+      "platform": "powderroom",
+      "category": "skin",
+      "product": "스킨 퍼스트 에그 이븐 프렙 에센스 30ml (모브 포슬린) — 카페/블로그 체험단 50명",
+      "start": "2026-12-26",
+      "end": "2026-12-29",
+      "announce": "2026-12-31",
+      "winners": 50,
+      "keywords": [
+        "파우더룸 응모",
+        "미션: 파우더룸 카페 및 블로그 후기 작성 (미션 2027-01-06~01-10)",
+        "모집 12/26 10:00~12/29 23:59",
+        "당발 12/31 19:00·제품 발송 2027-01-04 00:00",
+        "제공: 에이지투웨니스 스킨 퍼스트 에그 이븐 프렙 에센스 30ml (모브 포슬린)",
+        "구매 조건·사전 리뷰 실적 조건 없음",
+        "12/26 10:00 개시(RECRUITING) 확인"
+      ],
+      "origin": "https://www.powderroom.co.kr/event/87912378",
+      "apply": {
+        "url": "https://www.powderroom.co.kr/event/87912378"
+      },
+      "listed": "2026-12-26"
     }
   ],
   "events": [
@@ -7960,6 +7837,78 @@
         "url": "https://x.com/mixsoon_kr/status/2136380174677467473"
       },
       "listed": "2026-12-25"
+    },
+    {
+      "id": "ev-etude-santa-christmas-gift-comment",
+      "brand": "에뛰드",
+      "handle": "@etudeplay",
+      "platform": "x",
+      "category": "multi",
+      "kind": "comment",
+      "product": "Merry Christmas — 에산타의 크리스마스 선물 꾸러미, 10명 (팔로우+RT+댓글 '🎄에뛰드 메리크리스마스🎄')",
+      "start": "2026-12-25",
+      "end": "2026-12-29",
+      "announce": "2026-12-30",
+      "winners": 10,
+      "keywords": [
+        "참여: 에뛰드 계정 팔로우 + RT 후 댓글로 '🎄에뛰드 메리크리스마스🎄' 달기",
+        "기간 12/29까지 · 당첨 10명 · 12/30 개별 DM 연락 (국내 주소 한정)",
+        "경품: 진저슈가 립 세럼(컬러 랜덤) · 진저슈가 오버나이트 립마스크 · 듀오 픽싱 틴트(컬러 랜덤) · 포근 픽싱 틴트(컬러 랜덤) · 진주알 비비 크림(21호) · 컬 픽스 마스카라(컬러 랜덤) · 마이 쁘띠 팔레트(컬러 랜덤, 뽀용 아이 메이커로 변경 지급 가능)",
+        "구매 조건 없음 · 게시 12/25 21:25(12:25Z) · 12/25 11:00 회차 'etudeplay 12/25 예고' 후속 본편"
+      ],
+      "origin": "https://x.com/etudeplay/status/2136438082023129212",
+      "apply": {
+        "url": "https://x.com/etudeplay/status/2136438082023129212"
+      },
+      "listed": "2026-12-26"
+    },
+    {
+      "id": "ev-mommycare-rilakkuma-sonic-cleanser-rt",
+      "brand": "마미케어",
+      "handle": "@kakaotalkgift",
+      "platform": "x",
+      "category": "skin",
+      "kind": "repost",
+      "product": "카카오톡 선물하기 × 마미케어 리락쿠마 진동 클렌저 5명, 팔로우+RT",
+      "start": "2026-12-26",
+      "end": "2027-01-02",
+      "announce": "2027-01-04",
+      "winners": 5,
+      "keywords": [
+        "참여: 팔로우 & RT",
+        "기간 1/2(토)까지 · 당첨자 5명 · 당첨 발표 1/4(월)",
+        "경품: 마미케어 리락쿠마 진동 클렌저 (실리콘 페이셜 클렌저)",
+        "구매 조건 없음(본문의 쟁쟁한특가 쿠폰·할인은 별도 판촉) · 게시 12/26 10:00(01:00Z) · 카카오톡 선물하기 계정의 뷰티 제품 RT 이벤트"
+      ],
+      "origin": "https://x.com/kakaotalkgift/status/2136628061911020002",
+      "apply": {
+        "url": "https://x.com/kakaotalkgift/status/2136628061911020002"
+      },
+      "listed": "2026-12-26"
+    },
+    {
+      "id": "ev-anua-one-year-supply-rt",
+      "brand": "아누아(anua)",
+      "handle": "@anua_kr",
+      "platform": "x",
+      "category": "multi",
+      "kind": "repost",
+      "product": "#1년치이벤트 — 2027년 1년치 기초·색조 70만원 상당, 3명 (팔로우+RT)",
+      "start": "2026-12-26",
+      "end": "2026-12-30",
+      "announce": "2026-12-31",
+      "winners": 3,
+      "keywords": [
+        "참여: 아누아 계정 팔로우 + RT",
+        "당첨자 3명 · 당발 12/31",
+        "경품: 2027년 1년치 기초부터 색조까지 모두 — 약 70만원 상당",
+        "응모 마감일 미표기 → 발표 전날 12/30 임시 · 구매 조건 없음 · 게시 12/26 11:00(02:00Z)"
+      ],
+      "origin": "https://x.com/anua_kr/status/2136643162307264587",
+      "apply": {
+        "url": "https://x.com/anua_kr/status/2136643162307264587"
+      },
+      "listed": "2026-12-26"
     }
   ]
 }
