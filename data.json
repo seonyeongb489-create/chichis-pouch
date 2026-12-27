@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "items": [
     {
       "id": "x-intoyou-longwear-cushion-tester-10",
@@ -25,32 +25,6 @@
         "url": "https://x.com/intoyou_kr/status/2132782698196582829"
       },
       "listed": "2026-12-15"
-    },
-    {
-      "id": "x-theokra-sunscreen-tester-40",
-      "brand": "디오크라(theOkra)",
-      "handle": "@theOkra_officia",
-      "platform": "x",
-      "category": "skin",
-      "product": "실키 베리어 톤업 선스크린 20명 + 모이스트 글로우 톤업 선스크린 20명 (각 50ml·SPF50+ PA++++) — X 체험단 40명",
-      "start": "2026-12-16",
-      "end": "2026-12-24",
-      "announce": "2026-12-28",
-      "winners": 40,
-      "keywords": [
-        "참여: @theOkra_officia 팔로우 + 첫 게시물에 희망 제품 + 기대평 댓글",
-        "인스타 업로드 가능하면 당첨 확률 UP(댓글에 인스타 가능 여부 기재)",
-        "미션: 체험 후기 작성(가이드는 당첨 후 전달)",
-        "모집 12/16~12/24",
-        "당첨 발표 12/28 개별 DM",
-        "구매 조건 없음",
-        "게시 12/16 18:03"
-      ],
-      "origin": "https://x.com/theOkra_officia/status/2133125887365451942",
-      "apply": {
-        "url": "https://x.com/theOkra_officia/status/2133125887365451942"
-      },
-      "listed": "2026-12-16"
     },
     {
       "id": "x-onsal-creator-season2",
@@ -508,6 +482,32 @@
         "url": "https://www.powderroom.co.kr/event/87912378"
       },
       "listed": "2026-12-26"
+    },
+    {
+      "id": "powderroom-thefaceshop-migamsu-bright-cleansingfoam-instagram-reels-40",
+      "brand": "더페이스샵",
+      "handle": "",
+      "platform": "powderroom",
+      "category": "skin",
+      "product": "미감수 브라이트 클렌징폼 — 인스타그램 릴스 체험단 40명",
+      "start": "2026-12-27",
+      "end": "2026-12-30",
+      "announce": "2027-01-04",
+      "winners": 40,
+      "keywords": [
+        "파우더룸 응모",
+        "미션: 인스타그램 릴스 작성 (미션 2027-01-07~01-11)",
+        "모집 12/27 10:00~12/30 23:59",
+        "당발 2027-01-04 19:00·제품 발송 2027-01-05 00:00",
+        "제공: 더페이스샵 미감수 브라이트 클렌징폼",
+        "구매 조건·사전 리뷰 실적 조건 없음 — 필수 확인 설문 1문항(인스타그램 릴스 업로드 미션 확인)",
+        "12/27 10:00 개시(RECRUITING) 확인 — 12/26 21:00 PREPARING"
+      ],
+      "origin": "https://www.powderroom.co.kr/event/87912374",
+      "apply": {
+        "url": "https://www.powderroom.co.kr/event/87912374"
+      },
+      "listed": "2026-12-27"
     }
   ],
   "events": [
@@ -7909,6 +7909,32 @@
         "url": "https://x.com/anua_kr/status/2136643162307264587"
       },
       "listed": "2026-12-26"
+    },
+    {
+      "id": "ev-oliveyoung-harrypotter-film-secret-gift-rt",
+      "brand": "올리브영",
+      "handle": "@oliveyoung",
+      "platform": "x",
+      "category": "multi",
+      "kind": "gift",
+      "product": "해리포터 콜라보 필름 공개 기념 — 시크릿 기프트 & 기프트카드 10명 (팔로우+RT)",
+      "start": "2026-12-27",
+      "end": "2027-01-03",
+      "announce": "2027-01-04",
+      "winners": 10,
+      "keywords": [
+        "팔로우 + RT",
+        "응모 마감일 미표기 → 발표 전날(1/3) 임시",
+        "당첨자 발표 1/4(월)",
+        "시크릿 기프트 & 기프트카드 10명",
+        "구매 조건 없음",
+        "게시 12/27 11:00(02:00Z) · 해리포터 × 올리브영 콜라보 필름 영상 공개와 함께 진행"
+      ],
+      "origin": "https://x.com/oliveyoung/status/2137005551103983755",
+      "apply": {
+        "url": "https://x.com/oliveyoung/status/2137005551103983755"
+      },
+      "listed": "2026-12-27"
     }
   ]
 }
