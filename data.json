@@ -8357,6 +8357,58 @@
         "url": "https://arocell.co.kr/meta.html"
       },
       "listed": "2026-12-29"
+    },
+    {
+      "id": "ev-romand-ashpink-blushading-comment",
+      "brand": "롬앤(rom&nd)",
+      "handle": "@romand_kr",
+      "platform": "x",
+      "category": "base",
+      "kind": "comment",
+      "product": "NEW 애쉬핑크 #블러쉐딩 — 베러 댄 컨투어 3종 1SET, 3명 (#블러쉐딩이 필요한 이유와 기대평 댓글 추첨)",
+      "start": "2026-12-28",
+      "end": "2026-12-31",
+      "announce": "2027-01-04",
+      "winners": 3,
+      "keywords": [
+        "참여: 롬앤 공식몰 이벤트 페이지에 #블러쉐딩이 필요한 이유와 기대평을 댓글로 남기기 (회원만 댓글 작성 가능)",
+        "이벤트 참여기간 12/28(월)~12/31(목) · 당첨 인원 3명 · 경품 베러 댄 컨투어 3종 1SET",
+        "당첨자 발표 1/4(월) SMS 발송 및 페이지 내 발표 · 제품 발송 1/7(목) 참여 아이디 입력 주소로",
+        "구매 조건 없음 · 12/29 18:00(09:00Z) X 공지 게시(이벤트 페이지 작성일 12/22) · 댓글 첫 참여 12/28 18:22",
+        "참고: 12/14 등록 ev-romand-pink-shading-quote(12/14~12/21·5명·#멘션/#인용)와는 별건인 자사몰 댓글 이벤트",
+        "원문: https://x.com/romand_kr/status/2137836026685202878 · 이벤트: https://romand.cafe24.com/article/이벤트/13/184637/"
+      ],
+      "origin": "https://x.com/romand_kr/status/2137836026685202878",
+      "apply": {
+        "url": "https://romand.cafe24.com/article/%EC%9D%B4%EB%B2%A4%ED%8A%B8/13/184637/"
+      },
+      "listed": "2026-12-29"
+    },
+    {
+      "id": "ev-whipped-harrypotter-seedkit-rt",
+      "brand": "휩드(WHIPPED)",
+      "handle": "@Whipped_kr",
+      "platform": "x",
+      "category": "multi",
+      "kind": "repost",
+      "product": "해리포터 × 올리브영 콜라보 오픈 기념 — 해리와 휩드의 스토리가 담긴 시딩키트, 5명 (팔로우+RT)",
+      "start": "2026-12-29",
+      "end": "2026-12-30",
+      "announce": "2026-12-31",
+      "winners": 5,
+      "keywords": [
+        "참여: @Whipped_kr 팔로우 + 게시글 RT (댓글로 해리포터 덕후력 인증 시 당첨 확률 UP)",
+        "당발 12/31 · 5명 — 응모 마감일 미표기 → 발표일 전날 12/30 임시",
+        "경품: 해리와 휩드의 스토리가 담긴 시딩키트 ([Thank you from WHIPPED])",
+        "구매 조건 없음 · 게시 12/29 18:16(09:16Z) · 키워드에서 포착한 추적 외 공식 계정 → handles.json 추가",
+        "휩드: 팩클렌저·무화버터 헤어팩·핸드버터&립버터 등 클렌징·헤어·바디 스킨케어 브랜드(올리브영 입점) → multi 분류",
+        "원문: https://x.com/Whipped_kr/status/2137840116597170195"
+      ],
+      "origin": "https://x.com/Whipped_kr/status/2137840116597170195",
+      "apply": {
+        "url": "https://x.com/Whipped_kr/status/2137840116597170195"
+      },
+      "listed": "2026-12-29"
     }
   ]
 }
