@@ -28,32 +28,6 @@
       "listed": "2026-12-21"
     },
     {
-      "id": "glowpick-15496",
-      "brand": "미니어(menear)",
-      "handle": null,
-      "platform": "glowpick",
-      "category": "skin",
-      "product": "Hello Rookie! Vol 4.미니어 — 톤결크림 60ml(32,000원) 평가단 50명",
-      "start": "2026-12-22",
-      "end": "2026-12-29",
-      "announce": "2026-12-30",
-      "winners": 50,
-      "keywords": [
-        "회원 누구나 참여가능",
-        "이벤트 신청 + 댓글 참여",
-        "모집 26.12.22~26.12.29",
-        "당첨 발표 26.12.30",
-        "제공: 미니어 톤결크림 60ml — 바르고 자도 되는 순한 컬러드 스킨케어(판테놀·나이아신아마이드 듀얼 제형)",
-        "사전 리뷰 실적 조건 없음(리뷰 미션은 당첨 후 안내)",
-        "12/22 개시 확인 — /events 참여가능 목록 진입(32명 참여)"
-      ],
-      "origin": "https://www.glowpick.com/events/15496",
-      "apply": {
-        "url": "https://www.glowpick.com/events/15496"
-      },
-      "listed": "2026-12-22"
-    },
-    {
       "id": "x-theokra-eye-patch-tester-20",
       "brand": "디오크라(theOkra)",
       "handle": "@theOkra_officia",
@@ -102,32 +76,6 @@
         "url": "https://www.glowpick.com/events/15503"
       },
       "listed": "2026-12-25"
-    },
-    {
-      "id": "powderroom-age20s-first-egg-even-prep-essence-blog-50",
-      "brand": "에이지투웨니스",
-      "handle": "",
-      "platform": "powderroom",
-      "category": "skin",
-      "product": "스킨 퍼스트 에그 이븐 프렙 에센스 30ml (모브 포슬린) — 카페/블로그 체험단 50명",
-      "start": "2026-12-26",
-      "end": "2026-12-29",
-      "announce": "2026-12-31",
-      "winners": 50,
-      "keywords": [
-        "파우더룸 응모",
-        "미션: 파우더룸 카페 및 블로그 후기 작성 (미션 2027-01-06~01-10)",
-        "모집 12/26 10:00~12/29 23:59",
-        "당발 12/31 19:00·제품 발송 2027-01-04 00:00",
-        "제공: 에이지투웨니스 스킨 퍼스트 에그 이븐 프렙 에센스 30ml (모브 포슬린)",
-        "구매 조건·사전 리뷰 실적 조건 없음",
-        "12/26 10:00 개시(RECRUITING) 확인"
-      ],
-      "origin": "https://www.powderroom.co.kr/event/87912378",
-      "apply": {
-        "url": "https://www.powderroom.co.kr/event/87912378"
-      },
-      "listed": "2026-12-26"
     },
     {
       "id": "powderroom-thefaceshop-migamsu-bright-cleansingfoam-instagram-reels-40",
@@ -380,6 +328,30 @@
       "origin": "https://x.com/senselbeauty_kr/status/2138138811981074812",
       "apply": {
         "url": "https://www.senselbeauty.com/mate.html"
+      },
+      "listed": "2026-12-30"
+    },
+    {
+      "id": "x-danonal-supporter-season1",
+      "brand": "다노날(DANONAL)",
+      "handle": "@danonal_kr",
+      "platform": "x",
+      "category": "hair",
+      "product": "다노날 서포터즈 1기 — 헤어 리추얼 기록, 30명 (인스타그램 신청서)",
+      "start": "2026-12-30",
+      "end": "2027-01-03",
+      "announce": "2027-01-05",
+      "winners": 30,
+      "keywords": [
+        "지원: ① 인스타그램 @danonal.ritual 팔로우 ② 모집 게시물 좋아요 ③ 프로필 링크 내 신청서 작성 ④ 댓글로 '참여 완료'와 함께 친구 태그",
+        "모집 ~1/3(일) · 선정 발표 1/5(화) · 30명",
+        "다노날(DANONAL)은 두피·헤어 리추얼 브랜드(창포 쿨링 스파 헤어팩 · 신라면세점 입점) — '다노날과 함께하는 헤어 리추얼을 자신만의 시선으로 기록할 30분' 모집",
+        "지원 조건: 인스타그램에 나만의 취향과 일상을 기록하는 분이라면 누구나 · 활동 내용·혜택 상세는 인스타그램 신청서 안내(인스타그램 접속 금지 지침으로 미확인) · 구매 조건 언급 없음",
+        "게시 12/30 18:06(09:06Z) · 스레드 18:09(09:09Z) · 원문 https://x.com/danonal_kr/status/2138199995765637279"
+      ],
+      "origin": "https://x.com/danonal_kr/status/2138199995765637279",
+      "apply": {
+        "url": "https://x.com/danonal_kr/status/2138200693874016630"
       },
       "listed": "2026-12-30"
     }
@@ -8381,6 +8353,152 @@
       "origin": "https://x.com/lilybyredkr/status/2138168218527142308",
       "apply": {
         "url": "https://x.com/lilybyredkr/status/2138168218527142308"
+      },
+      "listed": "2026-12-30"
+    },
+    {
+      "id": "ev-cnp-2027-newyear-ampoule-gift",
+      "brand": "CNP 차앤박",
+      "handle": "@CNP_Laboratory",
+      "platform": "x",
+      "category": "skin",
+      "kind": "comment",
+      "product": "2027 새해 깜짝 선물 이벤트 — 새해 앰플 선물, 원하는 양(튼튼한 양·반짝반짝한 양·깨끗한 양) 댓글 추첨 5명 (팔로우+RT)",
+      "start": "2026-12-30",
+      "end": "2027-01-06",
+      "announce": "2027-01-06",
+      "winners": 5,
+      "keywords": [
+        "참여: CNP 팔로우 + RT + 원하는 양 한 마리(💜 튼튼한 양 · 💛 반짝반짝한 양 · 🩷 깨끗한 양)를 댓글로",
+        "이벤트 기간 12/30(수)~1/6(수) · 당첨자 발표 1/6(수) 개별 DM · 총 5명",
+        "경품: 새해 앰플 선물 (본문 표기 '새해 앰플 선물' — 양 3종 중 선택)",
+        "구매 조건 없음 · 게시 12/30 17:22(08:22Z) · 원문 https://x.com/CNP_Laboratory/status/2138188954361110981"
+      ],
+      "origin": "https://x.com/CNP_Laboratory/status/2138188954361110981",
+      "apply": {
+        "url": "https://x.com/CNP_Laboratory/status/2138188954361110981"
+      },
+      "listed": "2026-12-30"
+    },
+    {
+      "id": "ev-curesona-newyear-toningcode-rt",
+      "brand": "큐어소나",
+      "handle": "@CURESONA_korea",
+      "platform": "x",
+      "category": "skin",
+      "kind": "repost",
+      "product": "HAPPY NEW YEAR 새해 RT 이벤트 — 토닝코드 액티브샷 앰플 + 토닝코드 듀얼 레이어 크림 + 케어코드 리커버리 릴렉싱 크림 3종, 5명 (팔로우+RT)",
+      "start": "2026-12-30",
+      "end": "2027-01-06",
+      "announce": "2027-01-07",
+      "winners": 5,
+      "keywords": [
+        "참여: 팔로우 + RT",
+        "당첨 인원 5명 · 당첨 발표 1/7(목)",
+        "제품: 토닝코드 액티브샷 앰플 + 토닝코드 듀얼 레이어 크림 + 케어코드 리커버리 릴렉싱 크림 3종",
+        "응모 마감일 미표기 → 발표일(1/7) 기준 1/6 임시 · 구매 조건 없음",
+        "게시 12/30 16:46(07:46Z) · 원문 https://x.com/CURESONA_korea/status/2138179866532974796"
+      ],
+      "origin": "https://x.com/CURESONA_korea/status/2138179866532974796",
+      "apply": {
+        "url": "https://x.com/CURESONA_korea/status/2138179866532974796"
+      },
+      "listed": "2026-12-30"
+    },
+    {
+      "id": "ev-amplen-2027-worry-quote",
+      "brand": "앰플엔(AMPLE:N)",
+      "handle": "@amplen_kr",
+      "platform": "x",
+      "category": "skin",
+      "kind": "quote",
+      "product": "피부 고민엔 앰플엔! 2027 새해 인용RT 이벤트 — 하이퍼샷 앰플 3종(50ml), 3명",
+      "start": "2026-12-30",
+      "end": "2027-01-04",
+      "announce": "2027-01-05",
+      "winners": 3,
+      "keywords": [
+        "참여: 앰플엔 팔로우 + #앰플엔 태그 후 #인용 작성 (올 한 해 어떤 고민을 했는지)",
+        "참여기간 12/30(수)~1/4(월) · 당첨발표 1/5(화) 개별 DM · 제품배송 1/7(목) 이후 · 3명",
+        "경품: 앰플엔 하이퍼샷 앰플 3종 (50ml)",
+        "구매 조건 없음 · 게시 12/30 17:59(08:59Z) · 원문 https://x.com/amplen_kr/status/2138198350281548233"
+      ],
+      "origin": "https://x.com/amplen_kr/status/2138198350281548233",
+      "apply": {
+        "url": "https://x.com/amplen_kr/status/2138198350281548233"
+      },
+      "listed": "2026-12-30"
+    },
+    {
+      "id": "ev-naming-2027-wish-quote",
+      "brand": "네이밍",
+      "handle": "@naming_cosmetic",
+      "platform": "x",
+      "category": "multi",
+      "kind": "quote",
+      "product": "2027년 네이밍에게 바라는 점 인용RT 이벤트 — 2026 네이밍 인기템 베스트 BOX, 3명",
+      "start": "2026-12-30",
+      "end": "2027-01-03",
+      "announce": "2027-01-04",
+      "winners": 3,
+      "keywords": [
+        "참여: 2027년 네이밍에게 바라는 점을 인용 RT로 남기기 (예: 내년엔 이것 좀 해주세요 / 이건 잘하더라 / OO한 컬러 내주세요 — 어떤 내용이든)",
+        "기간 12/30(수)~1/3(일) · 발표 1/4(월) · 3명",
+        "경품: 2026 네이밍 인기템만 모아둔 네이밍 베스트 BOX",
+        "구매 조건 없음 · 게시 12/30 18:00(09:00Z) · 원문 https://x.com/naming_cosmetic/status/2138198417071612344"
+      ],
+      "origin": "https://x.com/naming_cosmetic/status/2138198417071612344",
+      "apply": {
+        "url": "https://x.com/naming_cosmetic/status/2138198417071612344"
+      },
+      "listed": "2026-12-30"
+    },
+    {
+      "id": "ev-hwarang-arctic-toner-rt",
+      "brand": "화랑품",
+      "handle": "@hwarangs_kr",
+      "platform": "x",
+      "category": "skin",
+      "kind": "repost",
+      "product": "연말 북극토너 이벤트 — 화랑품 오곡토너('북극토너') + 전용 스트레치 패드, 10명 (팔로우+RT)",
+      "start": "2026-12-30",
+      "end": "2027-01-04",
+      "announce": "2027-01-05",
+      "winners": 10,
+      "keywords": [
+        "참여: 팔로우 + RT로 널리 퍼트려 주기",
+        "추첨 10명 · 당발 1/5(화)",
+        "경품: '북극토너'라고 불리는 화랑품 오곡토너 + 전용 스트레치 패드",
+        "응모 마감일 미표기 → 발표일(1/5) 기준 1/4 임시 · 구매 조건 없음",
+        "게시 12/30 20:13(11:13Z) · 원문 https://x.com/hwarangs_kr/status/2138232117750349878"
+      ],
+      "origin": "https://x.com/hwarangs_kr/status/2138232117750349878",
+      "apply": {
+        "url": "https://x.com/hwarangs_kr/status/2138232117750349878"
+      },
+      "listed": "2026-12-30"
+    },
+    {
+      "id": "ev-thesaem-yearend-hitpan-contest",
+      "brand": "더샘(the SAEM)",
+      "handle": "@thesaem",
+      "platform": "x",
+      "category": "multi",
+      "kind": "comment",
+      "product": "더샘 연말 이벤트 힛팬템 자랑대회 — 샘물 싱글 섀도우 4구 케이스 + 샘물 싱글 섀도우 4컬러, 3명",
+      "start": "2026-12-30",
+      "end": "2027-01-03",
+      "announce": "2027-01-04",
+      "winners": 3,
+      "keywords": [
+        "참여: ① 더샘 공식 계정 팔로우 ② 나의 힛팬템(화장품 용기 바닥이 보일 때까지 쓴 제품) 사진을 댓글 혹은 인용으로 업로드(게시글도 가능) ③ #더샘_힛팬템_자랑대회 해시태그 필수",
+        "이벤트 기간 12/30(수)~1/3(일) · 당첨자 발표 1/4(월) · 3명 · 개별 DM",
+        "GIFT: 샘물 싱글 섀도우 4구 케이스 + 갖고 싶은 샘물 싱글 섀도우 4컬러 · 타사 제품 이미지도 참여 가능",
+        "구매 조건 없음 · 게시 12/30 20:30(11:30Z) · 원문 https://x.com/thesaem/status/2138236160535388318"
+      ],
+      "origin": "https://x.com/thesaem/status/2138236160535388318",
+      "apply": {
+        "url": "https://x.com/thesaem/status/2138236160535388318"
       },
       "listed": "2026-12-30"
     }
