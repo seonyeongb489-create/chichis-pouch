@@ -302,6 +302,30 @@
         "url": "https://docs.google.com/forms/d/1JlejN7fOwpBqHxEpGu29NC5fyXnvpSJ-E3aSzM8bJdg/edit"
       },
       "listed": "2026-12-31"
+    },
+    {
+      "id": "x-thetoollab-eyebrow-tester-20",
+      "brand": "더툴랩(THE TOOL LAB)",
+      "handle": "@thetoollab_kr",
+      "platform": "x",
+      "category": "multi",
+      "product": "더툴랩 눈썹 유목민 20인 모집 — 미출시 아이브로우 신제품 1종, 20명 (팔로우+구글폼+인용)",
+      "start": "2026-12-31",
+      "end": "2027-01-04",
+      "announce": "2027-01-05",
+      "winners": 20,
+      "keywords": [
+        "참여: ① 더툴랩 팔로우 + '눈썹 유목민' 구글폼 제출 (https://forms.gle/bbHHeRFtK5Pkr1fTA) ② 인용해서 눈썹 고민을 올리면 당첨 확률 UP",
+        "모집 12/31(목)~1/4(금) · 발표 1/5(화) 개별 연락 · 체험 제품: 더툴랩 미출시 아이브로우 신제품 1종 (20명)",
+        "체험단 미션 완료 시 7만 원 상당 더툴랩 아이 박스 추가 증정 (체험단 활동 완료 혜택은 신제품 출시 이후 증정)",
+        "후기 제출 및 콘텐츠 2차 활용 동의 필수 · 수집된 개인정보는 제품 발송 이후 파기",
+        "구매 조건 없음 · 게시 12/31 14:06(05:06Z) · 원문 https://x.com/thetoollab_kr/status/2138502103597478169"
+      ],
+      "origin": "https://x.com/thetoollab_kr/status/2138502103597478169",
+      "apply": {
+        "url": "https://forms.gle/bbHHeRFtK5Pkr1fTA"
+      },
+      "listed": "2026-12-31"
     }
   ],
   "events": [
@@ -8569,6 +8593,273 @@
       "origin": "https://x.com/oliveyoung/status/2138455101862007273",
       "apply": {
         "url": "https://x.com/oliveyoung/status/2138455101862007273"
+      },
+      "listed": "2026-12-31"
+    },
+    {
+      "id": "ev-8grow-newyear-wish-quote",
+      "brand": "에잇그로우",
+      "handle": "@8grow_official",
+      "platform": "x",
+      "category": "multi",
+      "kind": "quote",
+      "product": "다같이 에잇그로우와 함께 새해 소원을 빌어 보아요 — 에잇그로우 전제품, 3명 (팔로우+인용)",
+      "start": "2026-12-31",
+      "end": "2027-01-03",
+      "announce": "2027-01-04",
+      "winners": 3,
+      "keywords": [
+        "참여: 에잇그로우 팔로우 + 인용으로 새해 소원 남기기",
+        "당첨 인원 3명 · 경품: 에잇그로우 전제품",
+        "당발 1/4(월) 타래 · 응모 마감일 미표기 → 발표 전날(1/3) 임시",
+        "구매 조건 없음 · 게시 12/31 12:00(03:00Z) · 원문 https://x.com/8grow_official/status/2138470208025354408"
+      ],
+      "origin": "https://x.com/8grow_official/status/2138470208025354408",
+      "apply": {
+        "url": "https://x.com/8grow_official/status/2138470208025354408"
+      },
+      "listed": "2026-12-31"
+    },
+    {
+      "id": "ev-dottz-newyear-wish-comment",
+      "brand": "닷츠",
+      "handle": "@DOTTZ_official",
+      "platform": "x",
+      "category": "lip",
+      "kind": "comment",
+      "product": "닷츠 새해 소망 — 트친들 평생 블러셔 걱정없이 살기, 블러셔 5명 (댓글 소망+RT)",
+      "start": "2026-12-31",
+      "end": "2027-01-31",
+      "announce": "2027-02-01",
+      "winners": 5,
+      "keywords": [
+        "참여: 댓글로 새해 소망 적고 해당 게시글 RT",
+        "당첨 인원 5명 · 경품: 블러셔 증정",
+        "당첨자 발표 2/1(월) · 응모 마감일 미표기 → 발표 전날(1/31) 임시",
+        "구매 조건 없음 · 게시 12/31 12:41(03:41Z) · 원문 https://x.com/DOTTZ_official/status/2138480726823850272"
+      ],
+      "origin": "https://x.com/DOTTZ_official/status/2138480726823850272",
+      "apply": {
+        "url": "https://x.com/DOTTZ_official/status/2138480726823850272"
+      },
+      "listed": "2026-12-31"
+    },
+    {
+      "id": "ev-etude-yearend-last-gift-rt",
+      "brand": "에뛰드",
+      "handle": "@etudeplay",
+      "platform": "x",
+      "category": "multi",
+      "kind": "repost",
+      "product": "2026년의 마지막 날 선물 — 사각사각 아이라이터, 5명 (팔로우+RT+좋아요)",
+      "start": "2026-12-31",
+      "end": "2027-01-06",
+      "announce": "2027-01-07",
+      "winners": 5,
+      "keywords": [
+        "참여: 에뛰드 계정 팔로우 + RT + ♥(좋아요)",
+        "기간 1/6(수)까지 · 당첨 1/7(목) 개별 DM 연락 (국내 주소 한정)",
+        "경품: 사각사각 아이라이터 5명",
+        "구매 조건 없음 · 게시 12/31 13:57(04:57Z) · 원문 https://x.com/etudeplay/status/2138499759803613290"
+      ],
+      "origin": "https://x.com/etudeplay/status/2138499759803613290",
+      "apply": {
+        "url": "https://x.com/etudeplay/status/2138499759803613290"
+      },
+      "listed": "2026-12-31"
+    },
+    {
+      "id": "ev-ibodle-newyear-wish-comment",
+      "brand": "아이보들",
+      "handle": "@ibodle_official",
+      "platform": "x",
+      "category": "multi",
+      "kind": "comment",
+      "product": "아이보들 새해 이벤트 — 남유네 BEST 제품 4종, 3명 (팔로우+맘찍+RT+댓글)",
+      "start": "2026-12-31",
+      "end": "2027-01-07",
+      "announce": "2027-01-08",
+      "winners": 3,
+      "keywords": [
+        "참여: 팔로우 + 맘찍(좋아요) + RT + 댓글에 새해에 보들지기에게 바라는 점 적기",
+        "참여기간 12/31~1/7 · 당발 1/8(금) 3인",
+        "경품: 남유네 BEST 제품 4종 (남유네 서리태환, 베리아워 데오 쿨 샴푸, 늘건 오메가 3, 아이보들 CCP 크림)",
+        "구매 조건 없음 · 게시 12/31 11:29(02:29Z) · 원문 https://x.com/ibodle_official/status/2138462573137998217"
+      ],
+      "origin": "https://x.com/ibodle_official/status/2138462573137998217",
+      "apply": {
+        "url": "https://x.com/ibodle_official/status/2138462573137998217"
+      },
+      "listed": "2026-12-31"
+    },
+    {
+      "id": "ev-lowlize-yearend-wrapup-event",
+      "brand": "로우라이즈",
+      "handle": "@lowlize_kr",
+      "platform": "x",
+      "category": "skin",
+      "kind": "comment",
+      "product": "로우라이즈 연말결산 EVENT — 에어리 듀 선세럼 + 퍼스트 밸런싱 토너, 3명 (팔로우+RT+댓글)",
+      "start": "2026-12-31",
+      "end": "2027-01-03",
+      "announce": "2027-01-05",
+      "winners": 3,
+      "keywords": [
+        "참여: 로우라이즈 계정 팔로우 & RT + 댓글로 2026년 로우라이즈와 함께한 순간 또는 2027년 기대평 남기기",
+        "이벤트 기간 12/31(목)~1/3(일) · 당첨자 발표 1/5(화)",
+        "경품: 에어리 듀 선세럼 + 퍼스트 밸런싱 토너 (2026 베스트 아이템 2종) 3명",
+        "구매 조건 없음 · 게시 12/31 13:52(04:52Z) · 원문 https://x.com/lowlize_kr/status/2138498543212232848"
+      ],
+      "origin": "https://x.com/lowlize_kr/status/2138498543212232848",
+      "apply": {
+        "url": "https://x.com/lowlize_kr/status/2138498543212232848"
+      },
+      "listed": "2026-12-31"
+    },
+    {
+      "id": "ev-paparecipe-goodbye2026-comment",
+      "brand": "파파레서피",
+      "handle": "@paparecipe_kr",
+      "platform": "x",
+      "category": "skin",
+      "kind": "comment",
+      "product": "GOODBYE 2026 댓글 이벤트 — 파파레서피 담당자 PICK 시딩박스 (댓글 참여)",
+      "start": "2026-12-31",
+      "end": "2027-01-05",
+      "announce": null,
+      "winners": null,
+      "keywords": [
+        "참여: 댓글로 'GOODBYE 2026' 달기",
+        "경품: 파파레서피 담당자 PICK 시딩박스",
+        "응모 마감일·발표일·당첨 인원 미표기 → 1/5 임시 · 마감일·발표일 추후 안내 시 갱신 필요",
+        "구매 조건 없음 · 게시 12/31 14:30(05:30Z) · 원문 https://x.com/paparecipe_kr/status/2138508032028115029"
+      ],
+      "origin": "https://x.com/paparecipe_kr/status/2138508032028115029",
+      "apply": {
+        "url": "https://x.com/paparecipe_kr/status/2138508032028115029"
+      },
+      "listed": "2026-12-31"
+    },
+    {
+      "id": "ev-peripera-2027-tarot-share",
+      "brand": "페리페라",
+      "handle": "@periperakr",
+      "platform": "x",
+      "category": "lip",
+      "kind": "quote",
+      "product": "2027 D-1 기념 무글틴타로 — 운명의 틴트, 10명 (팔로우+결과카드 공유)",
+      "start": "2026-12-31",
+      "end": "2027-01-03",
+      "announce": null,
+      "winners": 10,
+      "keywords": [
+        "참여: 페리페라 팔로우 + 타로 결과카드 공유(#무글틴타로)",
+        "참여기간 ~1/3(일) · 당발 DM (발표일 미표기)",
+        "경품: 당신의 운명의 틴트 10명",
+        "타로 링크 https://tarot.peripera-event.workers.dev",
+        "구매 조건 없음 · 게시 12/31 12:00(03:00Z) · 원문 https://x.com/periperakr/status/2138470208826421472"
+      ],
+      "origin": "https://x.com/periperakr/status/2138470208826421472",
+      "apply": {
+        "url": "https://x.com/periperakr/status/2138470208826421472"
+      },
+      "listed": "2026-12-31"
+    },
+    {
+      "id": "ev-pongdang-goodbye2026-welcome2027-rt",
+      "brand": "퐁당(PONGDANG)",
+      "handle": "@pongdang_kr",
+      "platform": "x",
+      "category": "skin",
+      "kind": "repost",
+      "product": "GOODBYE 2026, WELCOME 2027! — 퐁당 듀이 크림, 10명 (팔로우+RT)",
+      "start": "2026-12-31",
+      "end": "2027-01-03",
+      "announce": "2027-01-04",
+      "winners": 10,
+      "keywords": [
+        "참여: 본 게시글 RT + 팔로우",
+        "당첨자 발표 1/4(월) · 10명 추첨 · 국내 주소만 참여 가능",
+        "경품: 퐁당 듀이 크림",
+        "응모 마감일 미표기 → 발표 전날(1/3) 임시 · 구매 조건 없음",
+        "게시 12/31 12:00(03:00Z) · 원문 https://x.com/pongdang_kr/status/2138470209333911711"
+      ],
+      "origin": "https://x.com/pongdang_kr/status/2138470209333911711",
+      "apply": {
+        "url": "https://x.com/pongdang_kr/status/2138470209333911711"
+      },
+      "listed": "2026-12-31"
+    },
+    {
+      "id": "ev-skinfood-yearend-carrot-pad-rt",
+      "brand": "스킨푸드",
+      "handle": "@skinfood_kr",
+      "platform": "x",
+      "category": "skin",
+      "kind": "repost",
+      "product": "2026 마지막 이벤트 — 당근 패드 + 당근 PDRN 패드 세트, 6명 (팔로우+RT)",
+      "start": "2026-12-31",
+      "end": "2027-01-03",
+      "announce": null,
+      "winners": 6,
+      "keywords": [
+        "참여: RT + 팔로우",
+        "참여 기간 1/3(일)까지 · 당첨 인원 6명",
+        "경품: 당근 패드 + 당근 PDRN 패드 세트",
+        "발표일 미표기 → 미확인 · 구매 조건 없음",
+        "게시 12/31 15:18(06:18Z) · 원문 https://x.com/skinfood_kr/status/2138520167709884688"
+      ],
+      "origin": "https://x.com/skinfood_kr/status/2138520167709884688",
+      "apply": {
+        "url": "https://x.com/skinfood_kr/status/2138520167709884688"
+      },
+      "listed": "2026-12-31"
+    },
+    {
+      "id": "ev-rijeseo-2027-newyear-luck-comment",
+      "brand": "리제서(RIJE:SEO)",
+      "handle": "@RIJESEO_KR",
+      "platform": "x",
+      "category": "lip",
+      "kind": "comment",
+      "product": "NEW YEAR, NEW LUCK — 글로우 아르코 틴트 원하는 컬러 1종, 5명 (팔로우+RT+댓글)",
+      "start": "2026-12-31",
+      "end": "2027-01-31",
+      "announce": "2027-02-01",
+      "winners": 5,
+      "keywords": [
+        "참여: @RIJESEO_KR 계정 팔로우 + 본 게시물 RT + 댓글로 새해 이루고 싶은 소원 또는 나에게 전하고 싶은 행운의 한마디 남기기",
+        "이벤트 기간 2026.12.31~2027.01.31 · 당첨자 발표 2027.02.01 (개별 DM 안내)",
+        "경품: 리제서 글로우 아르코 틴트 원하는 컬러 1종 · 총 5명",
+        "구매 조건 없음 · 게시 12/31 11:50(02:50Z) · 키워드에서 포착한 추적 외 공식 계정 · 원문 https://x.com/RIJESEO_KR/status/2138467801648246872"
+      ],
+      "origin": "https://x.com/RIJESEO_KR/status/2138467801648246872",
+      "apply": {
+        "url": "https://x.com/RIJESEO_KR/status/2138467801648246872"
+      },
+      "listed": "2026-12-31"
+    },
+    {
+      "id": "ev-mueelab-newyear-bubble-cleanser-comment",
+      "brand": "무이랩(MUEE LAB)",
+      "handle": "@MUEELAB",
+      "platform": "x",
+      "category": "skin",
+      "kind": "comment",
+      "product": "새해 맞이 선물 — 무이랩 페이셜 버블 클렌저, 5명 (팔로우+RT+댓글 소원)",
+      "start": "2026-12-31",
+      "end": "2027-01-31",
+      "announce": "2027-02-01",
+      "winners": 5,
+      "keywords": [
+        "참여: 무이랩 공식 트위터 계정 팔로우 + 해당 게시글 RT + 댓글에 '2027년에 꼭 이루고 싶은 새해 소원' 남기기 (참여 방법은 댓글 타래 확인)",
+        "기간 2026.12.31~2027.01.31 · 발표 2027.02.01 (당첨자 5명 개별 DM 안내)",
+        "경품: 무이랩 페이셜 버블 클렌저",
+        "구매 조건 없음 · 게시 12/31 11:51(02:51Z) · 키워드에서 포착한 추적 외 공식 계정 · 원문 https://x.com/MUEELAB/status/2138468003205591077"
+      ],
+      "origin": "https://x.com/MUEELAB/status/2138468003205591077",
+      "apply": {
+        "url": "https://x.com/MUEELAB/status/2138468003205591077"
       },
       "listed": "2026-12-31"
     }
