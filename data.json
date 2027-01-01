@@ -428,6 +428,31 @@
         "url": "https://forms.gle/jVaJmRX3JwE2gyJo6"
       },
       "listed": "2027-01-01"
+    },
+    {
+      "id": "x-tfit-newyear-base-tester-100",
+      "brand": "티핏(TFIT)",
+      "handle": "@TFIT_KR",
+      "platform": "x",
+      "category": "base",
+      "product": "2027 새해 첫 베이스 체험단 'NEW YEAR, NEW FIT!' — 티핏 인기 베이스 4종(파우더·비비·컨실러·프라이머) 중 선택 1종 증정, 100명 (구글폼)",
+      "start": "2027-01-01",
+      "end": "2027-01-05",
+      "announce": "2027-01-06",
+      "winners": 100,
+      "keywords": [
+        "참여: @TFIT_KR 팔로우 + 인용으로 원하는 제품 1종 + 한마디 남기기 + 구글폼 작성(필수)",
+        "모집 1/1(금)~1/5(화) · 체험단 선정 발표 1/6(수) · 제품 발송 1/8(금) · 100명",
+        "제공: 티핏 인기 베이스 4종 중 선택 1종 — 컨실러(색상 선택)·파우더(종류 선택)·델리케이트 프라이머(핑크)·비비크림(색상 선택)",
+        "미션: 제품 사용 후 X(트위터)에 리뷰 업로드(~1/22 금, 업로드 후 DM 링크 전달 필수) · 우수 리뷰어 3명에게 티핏 제품 랜덤 5종 추가 증정(발표 1/25 월)",
+        "신청 폼 https://forms.gle/kX3R5n2Jk4srE3i86 (제목 '✨NEW YEAR, NEW FIT!✨ 티핏 인기 베이스 4종 체험단 모집') · 구매 조건·사전 리뷰 실적 조건 없음",
+        "게시 1/1 12:00(03:00:10Z) · 원문 https://x.com/TFIT_KR/status/2138832625435644408"
+      ],
+      "origin": "https://x.com/TFIT_KR/status/2138832625435644408",
+      "apply": {
+        "url": "https://forms.gle/kX3R5n2Jk4srE3i86"
+      },
+      "listed": "2027-01-01"
     }
   ],
   "events": [
@@ -9229,6 +9254,150 @@
       "origin": "https://x.com/aesturaofficial/status/2138822666622775573",
       "apply": {
         "url": "https://x.com/aesturaofficial/status/2138822666622775573"
+      },
+      "listed": "2027-01-01"
+    },
+    {
+      "id": "ev-mixsoon-2027-newyear-wish-comment",
+      "brand": "믹순(mixsoon)",
+      "handle": "@mixsoon_kr",
+      "platform": "x",
+      "category": "skin",
+      "kind": "comment",
+      "product": "2027 신년 이벤트 — 인용 또는 답글로 새해 소망, 지기 PICK 믹순 제품 세트, 5명",
+      "start": "2027-01-01",
+      "end": "2027-01-07",
+      "announce": "2027-01-08",
+      "winners": 5,
+      "keywords": [
+        "참여: 인용 또는 답글로 2027 새해 소망 한 가지 적고 가기",
+        "참여 기간 1/1~1/7 · 당첨자 발표 1/8(금) 개별 DM · 5명",
+        "경품: 지기 PICK 믹순 제품 세트",
+        "구매 조건 없음 · 게시 1/1 12:00(03:00:01Z) · 원문 https://x.com/mixsoon_kr/status/2138832588147970263"
+      ],
+      "origin": "https://x.com/mixsoon_kr/status/2138832588147970263",
+      "apply": {
+        "url": "https://x.com/mixsoon_kr/status/2138832588147970263"
+      },
+      "listed": "2027-01-01"
+    },
+    {
+      "id": "ev-cellfusionc-2027-newyear-goal-rt",
+      "brand": "셀퓨전씨",
+      "handle": "@cellfusionc_kr",
+      "platform": "x",
+      "category": "multi",
+      "kind": "repost",
+      "product": "HAPPY NEW YEAR 2027 새해 목표 RT 이벤트 — 레이저 리페어 세트 / 썬 3종 세트 / 비비 3종 세트 중 택 1, 5명 (팔로우+RT)",
+      "start": "2027-01-01",
+      "end": "2027-01-08",
+      "announce": "2027-01-18",
+      "winners": 5,
+      "keywords": [
+        "참여: 팔로우 + RT (한 해 목표·계획을 댓글로 남기기 안내)",
+        "참여 기간 1/1(금)~1/8(금) · 당첨자 발표 1/18(월) · 5명",
+        "경품: 세트 중 택 1 — ① 레이저 리페어 세트(앰플·크림·마스크) ② 썬 3종 세트(레이저 UV·아쿠아티카 쿨링·잡티 토닝) ③ 비비 3종 세트(인텐시브·워터핏·글로우)",
+        "구매 조건 없음 · 게시 1/1 14:03(05:03:16Z) · 원문 https://x.com/cellfusionc_kr/status/2138863607299424369"
+      ],
+      "origin": "https://x.com/cellfusionc_kr/status/2138863607299424369",
+      "apply": {
+        "url": "https://x.com/cellfusionc_kr/status/2138863607299424369"
+      },
+      "listed": "2027-01-01"
+    },
+    {
+      "id": "ev-cosnori-2026-awards-vote-quote",
+      "brand": "코스노리",
+      "handle": "@cosnori",
+      "platform": "x",
+      "category": "skin",
+      "kind": "quote",
+      "product": "코스노리 시상식 2026 연말결산 투표 이벤트 — 투표 결과 저장 후 인용+팔로우, 투표한 제품 모두(최대 3개) 지급",
+      "start": "2027-01-01",
+      "end": "2027-01-05",
+      "announce": "2027-01-06",
+      "winners": null,
+      "keywords": [
+        "참여: 투표 페이지에서 2026년에 잘 썼고 2027년에 잘 쓸 템 투표 → 투표 결과 저장해 #인용 + @cosnori 팔로우",
+        "경품: 투표한 제품을 모두 드려요! (최대 3개)",
+        "당첨자 발표 1/6(수) 개별 DM · 응모 마감일 미표기 → 발표 전날(1/5) 임시 · 당첨 인원 미표기",
+        "구매 조건 없음 · 게시 1/1 14:00(05:00:03Z) · 투표 페이지 https://cosnori-year-end-vote.graceclub-9008.chatgpt.site/ · 원문 https://x.com/cosnori/status/2138862796737491421"
+      ],
+      "origin": "https://x.com/cosnori/status/2138862796737491421",
+      "apply": {
+        "url": "https://x.com/cosnori/status/2138862796737491421"
+      },
+      "listed": "2027-01-01"
+    },
+    {
+      "id": "ev-cosrx-2027-skincare-year-supply-rt",
+      "brand": "코스알엑스(COSRX)",
+      "handle": "@cosrx",
+      "platform": "x",
+      "category": "skin",
+      "kind": "repost",
+      "product": "2027년 스킨케어 1년치 책임 이벤트 — 지기픽 코알 추천템 16종 모두, 1명 (팔로우+RT)",
+      "start": "2027-01-01",
+      "end": "2027-01-07",
+      "announce": "2027-01-08",
+      "winners": 1,
+      "keywords": [
+        "참여: @cosrx 계정 팔로우 + RT (답멘 남기면 맞팔 안내는 별도)",
+        "참여 기간 ~1/7 · 당첨자 발표 1/8 · 1명",
+        "경품: 2027년 한 해 피부 걱정 없도록 지기픽 코알 추천템 16종 모두",
+        "구매 조건 없음 · 새 COSRX 트위터 막내 지기 첫 이벤트 · 게시 1/1 14:06(05:06:31Z) · 원문 https://x.com/cosrx/status/2138864422101885029"
+      ],
+      "origin": "https://x.com/cosrx/status/2138864422101885029",
+      "apply": {
+        "url": "https://x.com/cosrx/status/2138864422101885029"
+      },
+      "listed": "2027-01-01"
+    },
+    {
+      "id": "ev-mediheal-newyear-fortune-quote",
+      "brand": "메디힐",
+      "handle": "@mediheal_kr",
+      "platform": "x",
+      "category": "skin",
+      "kind": "quote",
+      "product": "네모도사 신년 운세 부적 이벤트 — 마데카소사이드 네모 패드 더블 기획, 5명 (팔로우+운세 캡처 인용 인증)",
+      "start": "2027-01-01",
+      "end": "2027-01-10",
+      "announce": "2027-01-11",
+      "winners": 5,
+      "keywords": [
+        "참여: ① @mediheal_kr 팔로우 ② 영상 캡처해 나의 신년 운세 확인 ③ 캡처 이미지와 함께 해당 게시물을 인용하여 운세 인증",
+        "이벤트 기간 2027.01.01(금)~2027.01.10(일) · 당첨자 발표 2027.01.11(월) 개별 DM · 5명",
+        "경품: 마데카소사이드 네모 패드 더블 기획",
+        "구매 조건 없음 · 게시 1/1 15:00(06:00:04Z) · 원문 https://x.com/mediheal_kr/status/2138877899079889055"
+      ],
+      "origin": "https://x.com/mediheal_kr/status/2138877899079889055",
+      "apply": {
+        "url": "https://x.com/mediheal_kr/status/2138877899079889055"
+      },
+      "listed": "2027-01-01"
+    },
+    {
+      "id": "ev-editb-2027-newyear-ample-bb-rt",
+      "brand": "에딧비",
+      "handle": "@editb_official",
+      "platform": "x",
+      "category": "base",
+      "kind": "repost",
+      "product": "HAPPY NEW YEAR 2027 이벤트 — 앰플 비비 기획(비비 본품+토끼퍼프 1매+핑거퍼프 2매), 3명 (팔로우+RT+좋아요)",
+      "start": "2027-01-01",
+      "end": "2027-01-07",
+      "announce": "2027-01-08",
+      "winners": 3,
+      "keywords": [
+        "참여: @editb_official 팔로우 + 게시물 RT + 좋아요",
+        "당첨자 발표 1/8(금) 예정 개별 연락 · 3명 · 응모 마감일 미표기 → 발표 전날(1/7) 임시",
+        "경품: 앰플 비비 기획 (비비 본품 1개 + 토끼퍼프 1매 + 핑거퍼프 2매)",
+        "구매 조건 없음 · 게시 1/1 15:50(06:50:25Z) · 원문 https://x.com/editb_official/status/2138890572689781206"
+      ],
+      "origin": "https://x.com/editb_official/status/2138890572689781206",
+      "apply": {
+        "url": "https://x.com/editb_official/status/2138890572689781206"
       },
       "listed": "2027-01-01"
     }
