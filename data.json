@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "items": [
     {
       "id": "x-sampar-be-my-bm-lip-oil-50",
@@ -200,32 +200,6 @@
       "origin": "https://x.com/celladew_kr/status/2137897727870824614",
       "apply": {
         "url": "https://forms.gle/gH1ex1G6FrR2pjat9"
-      },
-      "listed": "2026-12-30"
-    },
-    {
-      "id": "x-fwee-parked-foundation-rescue-100",
-      "brand": "퓌",
-      "handle": "@fwee_makeup",
-      "platform": "x",
-      "category": "base",
-      "product": "처박파데 구원단 100인 모집 — 퓌 스파베이스 2종(속광/물광) + 부클 파우치, 100명 (구글폼 신청)",
-      "start": "2026-12-30",
-      "end": "2027-01-01",
-      "announce": "2027-01-04",
-      "winners": 100,
-      "keywords": [
-        "참여: 구글폼 제출 (https://forms.gle/XkWkieBiSw7F9KUm8 — '[fwee] 처박파데 구원단 100인 모집') · X 모집 게시물을 인용해 내 처박파데 사연 남기기(선택, 당첨 확률 UP)",
-        "모집 12/30(수)~1/1(금) · 선정 발표 1/4(월) 개별 문자 및 공식 SNS 공지 · 제품 발송 1/5(화)부터 순차 · 리뷰 업로드 1/12(화)까지",
-        "제공(100명): 퓌 스파베이스 2종(속광/물광) + 퓌 부클 파우치(컬러 랜덤) 선물 · 우수리뷰어 선물은 퓌 2027 첫 신제품",
-        "미션: 선정 후 스파베이스 섞발 후기를 신청한 SNS 채널(인스타그램·X·틱톡·유튜브 중 선택)에 1/12까지 업로드 → 선정 문자로 받은 리뷰 제출 폼에 콘텐츠 링크 제출 · '제품제공' 표기",
-        "참여 조건: 한국·공개 계정만 가능 · 개봉 후 사용기한 내 파데만 구원 가능 · 1/12까지 후기 업로드 가능한 분 · 구매 조건·사전 리뷰 실적 조건 없음",
-        "구글폼 문항: 업로드 채널·SNS 링크·처박파데 사연·(선택)인용 게시물 링크·성함·우편번호·주소·전화번호·이메일·리뷰 기간 확인·개인정보 동의",
-        "게시 12/30 15:00(06:00Z) · 원문 https://x.com/fwee_makeup/status/2138153117531169020"
-      ],
-      "origin": "https://x.com/fwee_makeup/status/2138153117531169020",
-      "apply": {
-        "url": "https://forms.gle/XkWkieBiSw7F9KUm8"
       },
       "listed": "2026-12-30"
     },
@@ -453,6 +427,33 @@
         "url": "https://forms.gle/kX3R5n2Jk4srE3i86"
       },
       "listed": "2027-01-01"
+    },
+    {
+      "id": "powderroom-raume365-collagen-pdrn-jelly-mist-50",
+      "brand": "라움365(RAUME365)",
+      "handle": "",
+      "platform": "powderroom",
+      "category": "skin",
+      "product": "라움365 콜라겐 피디알엔 코어플러스 젤리 미스트 — 카페/블로그 후기 체험단 50명",
+      "start": "2027-01-02",
+      "end": "2027-01-05",
+      "announce": "2027-01-07",
+      "winners": 50,
+      "keywords": [
+        "파우더룸 응모 — 앱 내 이벤트 신청 (카페/블로그 체험단)",
+        "모집 2027-01-02 10:00 ~ 01-05 23:59 (1/2 10:00 RECRUITING 전환 확인 · 신청 49명/50명·viewCount 173)",
+        "당발 2027-01-07 19:00 · 제품 발송 2027-01-08 00:00 · 미션 기간 2027-01-12 00:00 ~ 01-16 23:59",
+        "제공: 라움365 콜라겐 피디알엔 코어플러스 젤리 미스트 (RAUME365 COLLAGEN PDRN CORE+ JELLY MIST)",
+        "미션: 파우더룸 카페 및 블로그 후기 작성",
+        "구매 조건·사전 리뷰 실적 조건 없음 (파우더룸 체험단 기본 유의사항: 후기 3개월 유지 등)",
+        "12/30 PREPARING → 1/2 10:00 개시(RECRUITING) 확인 후 등록",
+        "원문: https://www.powderroom.co.kr/event/87912382"
+      ],
+      "origin": "https://www.powderroom.co.kr/event/87912382",
+      "apply": {
+        "url": "https://www.powderroom.co.kr/event/87912382"
+      },
+      "listed": "2027-01-02"
     }
   ],
   "events": [
@@ -9400,6 +9401,175 @@
         "url": "https://x.com/editb_official/status/2138890572689781206"
       },
       "listed": "2027-01-01"
+    },
+    {
+      "id": "ev-skin1004-2027-centella-ampoule-rt",
+      "brand": "스킨1004",
+      "handle": "@SKIN1004_KOR",
+      "platform": "x",
+      "category": "skin",
+      "kind": "repost",
+      "product": "2027 새해 진정템 나눔 — 센텔라 앰플 100ml, 5명 (#RT 추첨)",
+      "start": "2027-01-01",
+      "end": "2027-01-04",
+      "announce": "2027-01-05",
+      "winners": 5,
+      "keywords": [
+        "참여: 게시물 #RT (팔로우 조건 표기 없음)",
+        "당첨자 발표 1/5(화) · 5명",
+        "경품: 센텔라 앰플 100ml",
+        "응모 마감 미표기 → 발표 전날(1/4) 임시 · 이전 이벤트와 중복 참여 가능",
+        "구매 조건 없음 · 1/1~1/31 올리브영 단독 200ml 기획세트 오특 안내 포함 · 게시 1/1 18:00(09:00:01Z) · 원문 https://x.com/SKIN1004_KOR/status/2138923186880393306"
+      ],
+      "origin": "https://x.com/SKIN1004_KOR/status/2138923186880393306",
+      "apply": {
+        "url": "https://x.com/SKIN1004_KOR/status/2138923186880393306"
+      },
+      "listed": "2027-01-02"
+    },
+    {
+      "id": "ev-nature-on-2027-newyear-warmcool-rt",
+      "brand": "네이처리퍼블릭",
+      "handle": "@nature_on",
+      "platform": "x",
+      "category": "multi",
+      "kind": "repost",
+      "product": "2027 새해 이벤트 — 웜/쿨 소원 + RT+팔로우, 우사하나 팔레트 + 새해 파우치 세트 (인원 미표기)",
+      "start": "2027-01-01",
+      "end": "2027-01-06",
+      "announce": null,
+      "winners": null,
+      "keywords": [
+        "참여: #RT + #팔로우 후 올해 꼭 이루고 싶은 소원과 함께 웜/쿨 적어 댓글 남기기",
+        "경품: 우사하나 팔레트 + 새해 파우치 (웜톤·쿨톤별 구성) — 당첨 인원 미표기",
+        "마감·발표 미표기 → 게시일+5일 관례대로 1/6 임시",
+        "구매 조건 없음 · 게시 1/1 18:00(09:00:03Z) · 원문 https://x.com/nature_on/status/2138923192479858814"
+      ],
+      "origin": "https://x.com/nature_on/status/2138923192479858814",
+      "apply": {
+        "url": "https://x.com/nature_on/status/2138923192479858814"
+      },
+      "listed": "2027-01-02"
+    },
+    {
+      "id": "ev-ololalens-linen-1day-launch-rt",
+      "brand": "오로라렌즈",
+      "handle": "@ololalens",
+      "platform": "x",
+      "category": "multi",
+      "kind": "repost",
+      "product": "리넨 원데이 출시 기념 RT 이벤트 — 리넨 원데이 1팩 + 습윤액(코지 베이지/코지 그레이), 6명 (팔로우+RT)",
+      "start": "2027-01-01",
+      "end": "2027-01-03",
+      "announce": "2027-01-04",
+      "winners": 6,
+      "keywords": [
+        "참여: @ololalens 팔로우 + 게시글 RT",
+        "이벤트 기간 ~1/3(일) · 당첨자 발표 1/4(월) DM 개별 안내 · 6명",
+        "경품: 리넨 원데이 1팩(10p) + 습윤액 · G.DIA 13.2mm · 코지 베이지/코지 그레이",
+        "구매 조건 없음 · 렌즈 브랜드 기존 매핑 관례대로 카테고리 multi · 게시 1/1 18:00(09:00:01Z) · 원문 https://x.com/ololalens/status/2138923186708242493"
+      ],
+      "origin": "https://x.com/ololalens/status/2138923186708242493",
+      "apply": {
+        "url": "https://x.com/ololalens/status/2138923186708242493"
+      },
+      "listed": "2027-01-02"
+    },
+    {
+      "id": "ev-fillimilli-yuleball-pick-comment",
+      "brand": "필리밀리",
+      "handle": "@Fillimilli_kr",
+      "platform": "x",
+      "category": "multi",
+      "kind": "comment",
+      "product": "율 볼 에디션 '무도회 필수품 PICK' 댓글 이벤트 — 선택한 율 볼 에디션 1종(브러시 키트 6종 / 미니 탭핑&블러쉬 퍼프 10p / 히팅뷰러 와이드핏 24R / 메이크업 파우치), 총 4명",
+      "start": "2027-01-02",
+      "end": "2027-01-06",
+      "announce": "2027-01-07",
+      "winners": 4,
+      "keywords": [
+        "참여: ①~④ 중 무도회에 가져갈 필수품 번호와 선택 이유를 댓글로 남기기",
+        "이벤트 기간 1/2(토)~1/6(수) · 당첨자 발표 1/7(목) 개별 DM 안내 · 총 4인",
+        "경품: 내가 PICK한 율 볼 에디션 1종 — ① 아이 메이크업 브러시 키트(6종) ② 미니 탭핑 & 블러쉬 퍼프(10p) ③ 히팅뷰러 와이드핏(24R) ④ 메이크업 파우치",
+        "해리포터 × 올리브영 율 볼 에디션 · 구매 조건 없음 · 게시 1/2 09:00(00:00:00Z) · 원문 https://x.com/Fillimilli_kr/status/2139149673994609038"
+      ],
+      "origin": "https://x.com/Fillimilli_kr/status/2139149673994609038",
+      "apply": {
+        "url": "https://x.com/Fillimilli_kr/status/2139149673994609038"
+      },
+      "listed": "2027-01-02"
+    },
+    {
+      "id": "ev-hwarang-2027-first-pinmoney-rt",
+      "brand": "화랑품(hwarang')",
+      "handle": "@hwarangs_kr",
+      "platform": "x",
+      "category": "multi",
+      "kind": "repost",
+      "product": "2027년도 첫 친구비 RT 이벤트 — 오곡 토너 + 복분자 립마스크 + 멀티 립파우치 3종세트, 5명 (팔로우+RT)",
+      "start": "2027-01-02",
+      "end": "2027-01-07",
+      "announce": "2027-01-08",
+      "winners": 5,
+      "keywords": [
+        "참여: #팔로우 + #RT",
+        "경품: 오곡 토너 + 복분자 립마스크 + 멀티 립파우치 3종세트 — 5명",
+        "당첨자 발표 1/8 · 응모 마감 미표기 → 발표 전날(1/7) 임시",
+        "구매 조건 없음 · 게시 1/2 09:31(00:31:06Z) · 원문 https://x.com/hwarangs_kr/status/2139157499022323769"
+      ],
+      "origin": "https://x.com/hwarangs_kr/status/2139157499022323769",
+      "apply": {
+        "url": "https://x.com/hwarangs_kr/status/2139157499022323769"
+      },
+      "listed": "2027-01-02"
+    },
+    {
+      "id": "ev-uiq-2027-newyear-blessing-comment",
+      "brand": "유이크(UIQ)",
+      "handle": "@UIQOFFICIAL",
+      "platform": "x",
+      "category": "skin",
+      "kind": "comment",
+      "product": "2027 새해 덕담 나누기 이벤트 — 베리어 장벽 로션 + 크림 세트, 5명 (팔로우 + 친구 소환 + 새해 덕담 댓글)",
+      "start": "2027-01-02",
+      "end": "2027-01-04",
+      "announce": "2027-01-05",
+      "winners": 5,
+      "keywords": [
+        "참여: ① @UIQOFFICIAL 팔로우 ② 새해 덕담을 전하고 싶은 친구 소환 + 새해 덕담 댓글 남기기",
+        "이벤트 기간 1/2(토)~1/4(월) · 당첨자 발표 1/5(화) 개별 DM 안내 · 5명",
+        "경품: 베리어 장벽 로션 + 크림 세트",
+        "공개 계정만 참여 가능·리워드 국내 발송만 · 구매 조건 없음 · 게시 1/2 10:00(01:00:00Z) · 원문 https://x.com/UIQOFFICIAL/status/2139164775582179556 (참여 방법 https://x.com/UIQOFFICIAL/status/2139164776794341808)"
+      ],
+      "origin": "https://x.com/UIQOFFICIAL/status/2139164775582179556",
+      "apply": {
+        "url": "https://x.com/UIQOFFICIAL/status/2139164775582179556"
+      },
+      "listed": "2027-01-02"
+    },
+    {
+      "id": "ev-muzigae-2027-lucky-color-quote",
+      "brand": "무지개맨션(MUZIGAE MANSION)",
+      "handle": "@Muzigae_Mansion",
+      "platform": "x",
+      "category": "lip",
+      "kind": "quote",
+      "product": "2027 새해 첫 이벤트 '나의 행운의 컬러 찾기' — 영상 정지 화면 컬러 캡처 후 인용, 해당 컬러 1종, 7명 (팔로우+캡처 인용+RT)",
+      "start": "2027-01-02",
+      "end": "2027-01-04",
+      "announce": "2027-01-05",
+      "winners": 7,
+      "keywords": [
+        "참여: 팔로우 + 영상이 멈췄을 때 나온 컬러를 캡처해 인용 + RT",
+        "이벤트 기간 1/2(토)~1/4(월) · 당첨자 발표 1/5(화) · 총 7명",
+        "경품: 캡처 인용으로 남긴 컬러 1종 (립 컬러)",
+        "구매 조건 없음 · 게시 1/2 10:00(01:00:02Z) · 원문 https://x.com/Muzigae_Mansion/status/2139164780434796920"
+      ],
+      "origin": "https://x.com/Muzigae_Mansion/status/2139164780434796920",
+      "apply": {
+        "url": "https://x.com/Muzigae_Mansion/status/2139164780434796920"
+      },
+      "listed": "2027-01-02"
     }
   ]
 }
